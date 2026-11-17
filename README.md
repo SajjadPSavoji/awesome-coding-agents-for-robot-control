@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-128-blue)
+![Entries](https://img.shields.io/badge/entries-129-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-11-17** · [InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://openreview.net/forum?id=ytXuX6Zm6J) (Methods)
 - **2026-11-17** · [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) (Methods)
 - **2026-11-17** · [YanjieZe/awesome-agentic-robotics](https://github.com/YanjieZe/awesome-agentic-robotics) (Position & Foundations)
 - **2026-11-17** · [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) (Methods)
@@ -29,12 +30,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-11-17** · [One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge](https://arxiv.org/abs/2611.14432) (Agents vs Trained Policies)
 - **2026-11-17** · [Embodied First Exam](https://arxiv.org/abs/2611.12177) (Benchmarks)
 - **2026-11-17** · [Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941) (Methods)
-- **2026-11-17** · [World In-Context Learning for Agentic Robot Manipulation](https://arxiv.org/abs/2611.12885) (In-Context Manipulation)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (7)
-- [🛠️ Methods](#-methods) (87)
+- [🛠️ Methods](#-methods) (88)
   - [In-Context Manipulation](#in-context-manipulation) (3)
   - [Force & Physics Grounding](#force--physics-grounding) (2)
 - [📏 Benchmarks](#-benchmarks) (20)
@@ -95,7 +95,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (82)</b></summary>
+<summary><b>General (83)</b></summary>
+
+- **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://openreview.net/forum?id=ytXuX6Zm6J)**  
+  LingwuPro · *GitHub* · 2026-11-17 · `💻 code / results`  
+  [[Paper](https://openreview.net/forum?id=ytXuX6Zm6J)] [[Code](https://github.com/LingwuPro/InteractVLA)] [[Project](https://lingwupro.github.io/InteractVLA/)] ![GitHub stars](https://img.shields.io/github/stars/LingwuPro/InteractVLA?style=social)  
+  Turns a frozen VLA policy into a tool for an agent. The agent specifies an end-effector target, and test-time geometric guidance steers the policy in its native action space. The agent inspects the resulting action chunk, then revises or executes it. Code includes PyTorch and JAX backends. Evaluated on LIBERO-Plus against standalone VLAs and agent baselines.
 
 - **[google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin)**  
   google-deepmind · *GitHub* · 2026-11-16 · `💻 code / results`  
