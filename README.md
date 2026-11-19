@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-131-blue)
+![Entries](https://img.shields.io/badge/entries-132-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-11-19** · [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855) (Benchmarks)
 - **2026-11-18** · [When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291) (Position & Foundations)
 - **2026-11-17** · [InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://openreview.net/forum?id=ytXuX6Zm6J) (Methods)
 - **2026-11-17** · [DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions](https://arxiv.org/abs/2611.22132) (Methods)
@@ -29,7 +30,6 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-11-17** · [Alloy: A Multi-Material Physics Engine for Robot Learning](https://arxiv.org/abs/2611.16312) (Data & Environments)
 - **2026-11-17** · [BWM-Forge: Agentic World Programming for Embodied Intelligence](https://arxiv.org/abs/2611.16221) (Data & Environments)
 - **2026-11-17** · [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115) (Benchmarks)
-- **2026-11-17** · [One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge](https://arxiv.org/abs/2611.14432) (Agents vs Trained Policies)
 
 ## Contents
 
@@ -37,7 +37,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 - [🛠️ Methods](#-methods) (89)
   - [In-Context Manipulation](#in-context-manipulation) (3)
   - [Force & Physics Grounding](#force--physics-grounding) (2)
-- [📏 Benchmarks](#-benchmarks) (20)
+- [📏 Benchmarks](#-benchmarks) (21)
 - [🌍 Data & Environments](#-data--environments) (9)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (5)
 - [Legend](#legend)
@@ -568,7 +568,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>20 entries</b></summary>
+<summary><b>21 entries</b></summary>
+
+- **[RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855)**  
+  Massachusetts Institute of Technology · *Preprint* · 2026-11-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.23855)] [[Project](https://ghadinehme.com/robobuilder.github.io/)] ![GitHub stars](https://img.shields.io/github/stars/ghadinehme/RoboBuilder?style=social)  
+  Benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a 3D-printed part. Designs passing in simulation are built and tested physically. Four frontier coding agents, ten obstacles: 66% of simulated passes hold in the real world; shown a video of a real failure, agents remove 72% of level-1 and level-2 failures.
 
 - **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)**  
   Qinfeng Zhu, Weiguang Zhao, Ke Sun, Xihao Guo, et al. · *Preprint* · 2026-11-10 · `📝 preprint`  
