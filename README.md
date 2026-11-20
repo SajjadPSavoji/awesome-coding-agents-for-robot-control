@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-132-blue)
+![Entries](https://img.shields.io/badge/entries-137-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-11-20** · [di-omics/lab-automation-evals](https://github.com/di-omics/lab-automation-evals) (Benchmarks)
+- **2026-11-20** · [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444) (Benchmarks)
+- **2026-11-20** · [RoboSmith](https://github.com/ZJLi2013/RoboSmith) (Benchmarks)
+- **2026-11-20** · [RoboAgentLab/awesome-agentic-robotics](https://github.com/RoboAgentLab/awesome-agentic-robotics) (Position & Foundations)
+- **2026-11-20** · [Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation) (Methods)
 - **2026-11-19** · [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855) (Benchmarks)
 - **2026-11-18** · [When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291) (Position & Foundations)
 - **2026-11-17** · [InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://openreview.net/forum?id=ytXuX6Zm6J) (Methods)
@@ -25,19 +30,14 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-11-17** · [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) (Methods)
 - **2026-11-17** · [YanjieZe/awesome-agentic-robotics](https://github.com/YanjieZe/awesome-agentic-robotics) (Position & Foundations)
 - **2026-11-17** · [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) (Methods)
-- **2026-11-17** · [Envisioning Agentic Robotics: A New Era of Robotic Systems](https://arxiv.org/abs/2611.18359) (Position & Foundations)
-- **2026-11-17** · [ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872) (Methods)
-- **2026-11-17** · [Alloy: A Multi-Material Physics Engine for Robot Learning](https://arxiv.org/abs/2611.16312) (Data & Environments)
-- **2026-11-17** · [BWM-Forge: Agentic World Programming for Embodied Intelligence](https://arxiv.org/abs/2611.16221) (Data & Environments)
-- **2026-11-17** · [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115) (Benchmarks)
 
 ## Contents
 
-- [🧭 Position & Foundations](#-position--foundations) (8)
-- [🛠️ Methods](#-methods) (89)
+- [🧭 Position & Foundations](#-position--foundations) (9)
+- [🛠️ Methods](#-methods) (90)
   - [In-Context Manipulation](#in-context-manipulation) (3)
   - [Force & Physics Grounding](#force--physics-grounding) (2)
-- [📏 Benchmarks](#-benchmarks) (21)
+- [📏 Benchmarks](#-benchmarks) (24)
 - [🌍 Data & Environments](#-data--environments) (9)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (5)
 - [Legend](#legend)
@@ -51,7 +51,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Paradigm papers and surveys.*
 
 <details>
-<summary><b>8 entries</b></summary>
+<summary><b>9 entries</b></summary>
+
+- **[RoboAgentLab/awesome-agentic-robotics](https://github.com/RoboAgentLab/awesome-agentic-robotics)**  
+  RoboAgentLab · *GitHub* · 2026-11-18 · `💻 code / results`  
+  [[Code](https://github.com/RoboAgentLab/awesome-agentic-robotics)] ![GitHub stars](https://img.shields.io/github/stars/RoboAgentLab/awesome-agentic-robotics?style=social)  
+  Curated list of agentic robotics research, benchmarks and open resources. Works are grouped by what the agent does: Act (policy), Build (infrastructure) and Evolve (self-improvement). Accompanies a forthcoming paper on a unified framework and platform.
 
 - **[When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291)**  
   Kaixin Li, Meng Luo, Yanlin Li, Yuchen Tian, et al. · *Preprint* · 2026-11-17 · `📝 preprint`  
@@ -100,7 +105,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (84)</b></summary>
+<summary><b>General (85)</b></summary>
 
 - **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://openreview.net/forum?id=ytXuX6Zm6J)**  
   LingwuPro · *GitHub* · 2026-11-17 · `💻 code / results`  
@@ -236,6 +241,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Tingwen Du, Haoyu Guo, Hanxue Zhang, Xuanxu Wang, et al. · *Preprint* · 2026-10-21 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.29560)] [[Code](https://github.com/StevenKKXS/SERA)] ![GitHub stars](https://img.shields.io/github/stars/StevenKKXS/SERA?style=social)  
   SERA organizes a high-level VLM as a robotic agent through an editable harness over a fixed VLA executor; self-evolution proposes and evaluates harness revisions from rollouts. On RoboMME it achieves 51.38% overall success with autonomous selection versus 44.38% without self-evolution.
+
+- **[Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation)**  
+  PKU-VaLuE-Lab · *GitHub* · 2026-10-21 · `💻 code / results`  
+  [[Code](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation)] ![GitHub stars](https://img.shields.io/github/stars/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation?style=social)  
+  Failure diagnosis of long-horizon mobile manipulation on RoboCasa365. A pretrained subtask VLA reaches 80% on atomic tasks, while an agentic system built on it succeeds on 19%. Adding in-context planning guidance, visual memory and geometric adjustment raises success from 19.0% to 47.0%. Code not yet released.
 
 - **[AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics](https://arxiv.org/abs/2610.28589)**  
   Xinxin Liu, Bingxin Xu, Wenrui Bao, Ming Li, et al. · *Preprint* · 2026-10-20 · `📝 preprint`  
@@ -568,7 +578,22 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>21 entries</b></summary>
+<summary><b>24 entries</b></summary>
+
+- **[di-omics/lab-automation-evals](https://github.com/di-omics/lab-automation-evals)**  
+  di-omics · *GitHub* · 2026-11-20 · `💻 code / results`  
+  [[Code](https://github.com/di-omics/lab-automation-evals)] ![GitHub stars](https://img.shields.io/github/stars/di-omics/lab-automation-evals?style=social)  
+  Six evaluation tasks for AI agents on liquid handling. In three tasks the agent writes a robot plan that a simulated liquid handler runs and a grader checks, with scripted controls and a plate-reader grader. One blind run per task by Claude Opus 5.5 passed 6 of 6.
+
+- **[Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444)**  
+  Yuzhi Huang, Jie Wu, Fanding Huang, Junchao Lin, et al. · *Preprint* · 2026-11-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.26444)] [[Code](https://github.com/Mind2Act/Mind2Act_World)] ![GitHub stars](https://img.shields.io/github/stars/Mind2Act/Mind2Act_World?style=social)  
+  Benchmark of 30 simulated manipulation tasks in five domains, split into Mind, Act and Mind2Act views, with a diagnosis harness. Evaluates multimodal agents, VLAs and world-action models. The strongest agent succeeds in 52.7% of Mind and 39.0% of Act episodes but only 12.0% of Mind2Act episodes.
+
+- **[RoboSmith](https://github.com/ZJLi2013/RoboSmith)**  
+  ZJLi2013 · *GitHub* · 2026-11-19 · `💻 code / results`  
+  [[Code](https://github.com/ZJLi2013/RoboSmith)] ![GitHub stars](https://img.shields.io/github/stars/ZJLi2013/RoboSmith?style=social)  
+  Turns a scene into simulated exam tasks for agentic robots and VLAs, with a success test hidden from the system under test and contact monitoring, on AMD ROCm. The built-in Franka pick-and-place pipeline is certified 10/10 on die and mug and 9/10 on block in the open-table scene. One external LLM agent certified on that task.
 
 - **[RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855)**  
   Massachusetts Institute of Technology · *Preprint* · 2026-11-18 · `📝 preprint`  
