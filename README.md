@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-137-blue)
+![Entries](https://img.shields.io/badge/entries-143-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,26 +18,26 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-11-23** · [Regrasp or Skip? Tactile Probing for Agentic Robot Manipulation](https://github.com/jhyeong687/tactile-grasp-agent) (Force & Physics Grounding)
+- **2026-11-23** · [Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](https://arxiv.org/abs/2611.27689) (Methods)
+- **2026-11-23** · [$γ$-Scape: An Agent-Centric World for Mobile Embodied Intelligence](https://arxiv.org/abs/2611.27306) (Benchmarks)
+- **2026-11-23** · [Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance](https://arxiv.org/abs/2611.27182) (Methods)
+- **2026-11-23** · [jiaming-ai/awesome-agentic-robotics](https://github.com/jiaming-ai/awesome-agentic-robotics) (Position & Foundations)
+- **2026-11-23** · [CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://arxiv.org/abs/2603.22435) (Benchmarks)
 - **2026-11-20** · [di-omics/lab-automation-evals](https://github.com/di-omics/lab-automation-evals) (Benchmarks)
 - **2026-11-20** · [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444) (Benchmarks)
 - **2026-11-20** · [RoboSmith](https://github.com/ZJLi2013/RoboSmith) (Benchmarks)
 - **2026-11-20** · [RoboAgentLab/awesome-agentic-robotics](https://github.com/RoboAgentLab/awesome-agentic-robotics) (Position & Foundations)
 - **2026-11-20** · [Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation) (Methods)
 - **2026-11-19** · [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855) (Benchmarks)
-- **2026-11-18** · [When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291) (Position & Foundations)
-- **2026-11-17** · [InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://openreview.net/forum?id=ytXuX6Zm6J) (Methods)
-- **2026-11-17** · [DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions](https://arxiv.org/abs/2611.22132) (Methods)
-- **2026-11-17** · [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) (Methods)
-- **2026-11-17** · [YanjieZe/awesome-agentic-robotics](https://github.com/YanjieZe/awesome-agentic-robotics) (Position & Foundations)
-- **2026-11-17** · [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) (Methods)
 
 ## Contents
 
-- [🧭 Position & Foundations](#-position--foundations) (9)
-- [🛠️ Methods](#-methods) (90)
+- [🧭 Position & Foundations](#-position--foundations) (10)
+- [🛠️ Methods](#-methods) (93)
   - [In-Context Manipulation](#in-context-manipulation) (3)
-  - [Force & Physics Grounding](#force--physics-grounding) (2)
-- [📏 Benchmarks](#-benchmarks) (24)
+  - [Force & Physics Grounding](#force--physics-grounding) (3)
+- [📏 Benchmarks](#-benchmarks) (26)
 - [🌍 Data & Environments](#-data--environments) (9)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (5)
 - [Legend](#legend)
@@ -51,7 +51,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Paradigm papers and surveys.*
 
 <details>
-<summary><b>9 entries</b></summary>
+<summary><b>10 entries</b></summary>
 
 - **[RoboAgentLab/awesome-agentic-robotics](https://github.com/RoboAgentLab/awesome-agentic-robotics)**  
   RoboAgentLab · *GitHub* · 2026-11-18 · `💻 code / results`  
@@ -77,6 +77,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Chonghan Qin, Dongming Wu, Kaituo Feng, Jiaxu Wang, et al. · *Preprint* · 2026-10-14 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.20442)] [[Code](https://github.com/chonghanqin/Awesome-Agentic-Robots)]  
   Survey tracing the development from robot policies to agentic systems. Defines the scope of agentic robots and organizes existing research into seventeen categories across four functional domains: Model, Data, Environment and Harness, followed by open challenges.
+
+- **[jiaming-ai/awesome-agentic-robotics](https://github.com/jiaming-ai/awesome-agentic-robotics)**  
+  Jiaming Wang, Yuhua Jiang, Zhengcheng Shen, Harold Soh · *GitHub* · 2026-10-07 · `💻 code / results`  
+  [[Code](https://github.com/jiaming-ai/awesome-agentic-robotics)] ![GitHub stars](https://img.shields.io/github/stars/jiaming-ai/awesome-agentic-robotics?style=social)  
+  Companion repository for the survey "A Survey of Agentic Robotics: Toward Continual Self-Improvement". Organizes foundation-model agent systems by where the model participates (task orchestration, motion generation, fixed-procedure and agent-directed improvement), with a paper list, benchmarks and open challenges.
 
 - **[Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence](https://arxiv.org/abs/2609.35432)**  
   Hongcheng Gao, Jingjing Zhou, Zelin Zheng, Shijia Ge, et al. · *Preprint* · 2026-09-28 · `📝 preprint`  
@@ -105,7 +110,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (85)</b></summary>
+<summary><b>General (87)</b></summary>
+
+- **[Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](https://arxiv.org/abs/2611.27689)**  
+  Zhejiang University · *Preprint* · 2026-11-20 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.27689)]  
+  Dual-agent framework in which an Actor controls the robot through a control interface and a Reflector turns execution evidence into reusable guidance, with hierarchical memory and no parameter updates. Success rates are 82.4%, 76.7% and 94.4% on RoboTwin 2.0, RoboSPA and RMBench, and 96.7% on three real-world tasks.
+
+- **[Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance](https://arxiv.org/abs/2611.27182)**  
+  Sunli Chen, Yun Zong, Qinhong Zhou, Xiaowen Qiu, et al. · *Preprint* · 2026-11-20 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.27182)]  
+  TRIP is a training-free harness in which the agent writes stateful Python tripwires that run alongside a VLA or world action model and return control when fired. On RoboHD (168 RoboCasa365 scenes), safety rises from 61.3% to 81.3% versus a turn-based harness, with task success 38.7% vs. 31.0%. Real-robot tests included.
 
 - **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://openreview.net/forum?id=ytXuX6Zm6J)**  
   LingwuPro · *GitHub* · 2026-11-17 · `💻 code / results`  
@@ -559,7 +574,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="force--physics-grounding"></a>
 
 <details>
-<summary><b>Force & Physics Grounding (2)</b></summary>
+<summary><b>Force & Physics Grounding (3)</b></summary>
+
+- **[Regrasp or Skip? Tactile Probing for Agentic Robot Manipulation](https://github.com/jhyeong687/tactile-grasp-agent)**  
+  jhyeong687 · *GitHub* · 2026-11-22 · `💻 code / results`  
+  [[Code](https://github.com/jhyeong687/tactile-grasp-agent)] ![GitHub stars](https://img.shields.io/github/stars/jhyeong687/tactile-grasp-agent?style=social)  
+  SO-ARM101 with PaXini tactile sensing and MuJoCo pilots where an LLM agent decides whether to regrasp or skip and generates placement waypoints. Reports 33/36 successes for the agent versus 34/36 for a previous rule on three new shell geometries, and 7/8 for a force rule versus 6/8 for the agent on a conveyor pilot.
 
 - **[FORCA: A Force-Aware Coding Agent for Contact-Rich Robot Manipulation](https://arxiv.org/abs/2610.31841)**  
   Xiao Tan, Yixuan Wang, Zhexi Wang, Wenzhen Yuan · *Preprint* · 2026-10-22 · `📝 preprint`  
@@ -578,12 +598,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>24 entries</b></summary>
+<summary><b>26 entries</b></summary>
 
 - **[di-omics/lab-automation-evals](https://github.com/di-omics/lab-automation-evals)**  
   di-omics · *GitHub* · 2026-11-20 · `💻 code / results`  
   [[Code](https://github.com/di-omics/lab-automation-evals)] ![GitHub stars](https://img.shields.io/github/stars/di-omics/lab-automation-evals?style=social)  
   Six evaluation tasks for AI agents on liquid handling. In three tasks the agent writes a robot plan that a simulated liquid handler runs and a grader checks, with scripted controls and a plate-reader grader. One blind run per task by Claude Opus 5.5 passed 6 of 6.
+
+- **[$γ$-Scape: An Agent-Centric World for Mobile Embodied Intelligence](https://arxiv.org/abs/2611.27306)**  
+  Xiaotao Zhang, Lin Qian, Hao Zhang, Xuanrui Cui, et al. · *Preprint* · 2026-11-20 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.27306)]  
+  Simulation and benchmark platform where agents compose motion tools and learned skills for navigation-plus-manipulation tasks. BenchForge builds task instances with reference programs and goal evaluators, and an agentic collection harness records contact-rich demonstrations. Benchmarks representative agent systems and demonstrates trace-informed program revision.
 
 - **[Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444)**  
   Yuzhi Huang, Jie Wu, Fanding Huang, Junchao Lin, et al. · *Preprint* · 2026-11-19 · `📝 preprint`  
@@ -699,6 +724,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Neha Nagaraja, Amisha Bagari, Hayretdin Bahsi · *Preprint* · 2026-08-01 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2608.00747)]  
   Evaluates direct and perception-channel prompt injection against an LLM-based multi-agent robotic system in single- and multi-agent settings. Attacks induce adversarial actions, reduce task completion and propagate across agents through shared prompt structures; also analyzes how architecture changes affect attack success.
+
+- **[CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://arxiv.org/abs/2603.22435)**  
+  NVIDIA, UC Berkeley, Stanford University, Carnegie Mellon University · *ICML 2026* · 2026-03-25 · `💻 code / results`  
+  [[Paper](https://arxiv.org/abs/2603.22435)] [[Code](https://github.com/capgym/cap-x)] [[Project](https://capgym.github.io/)] ![GitHub stars](https://img.shields.io/github/stars/capgym/cap-x?style=social)  
+  Open framework with CaP-Gym (39 tasks across Robosuite, LIBERO-PRO and BEHAVIOR) where agents control robots by generating Python, CaP-Bench (8 tiers, single- and multi-turn), the training-free CaP-Agent0, and CaP-RL, which post-trains the coding model with GRPO.
 
 </details>
 
