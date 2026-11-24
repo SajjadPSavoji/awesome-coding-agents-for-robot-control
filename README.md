@@ -622,7 +622,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855)**  
   Massachusetts Institute of Technology · *Preprint* · 2026-11-18 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2611.23855)] [[Project](https://ghadinehme.com/robobuilder.github.io/)] ![GitHub stars](https://img.shields.io/github/stars/ghadinehme/RoboBuilder?style=social)  
+  [[Paper](https://arxiv.org/abs/2611.23855)] [[Code](https://github.com/ghadinehme/RoboBuilder)] [[Project](https://ghadinehme.com/robobuilder.github.io/)] ![GitHub stars](https://img.shields.io/github/stars/ghadinehme/RoboBuilder?style=social)  
   Benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a 3D-printed part. Designs passing in simulation are built and tested physically. Four frontier coding agents, ten obstacles: 66% of simulated passes hold in the real world; shown a video of a real failure, agents remove 72% of level-1 and level-2 failures.
 
 - **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)**  
