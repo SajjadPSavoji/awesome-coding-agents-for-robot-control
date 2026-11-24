@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-150-blue)
+![Entries](https://img.shields.io/badge/entries-151-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -25,15 +25,15 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-11-24** · [Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](https://arxiv.org/abs/2611.31098) (Data & Environments)
 - **2026-11-24** · [RUIBench: What Makes a Good Robot-Use Interface?](https://arxiv.org/abs/2611.31115) (Benchmarks)
 - **2026-11-24** · [Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation](https://arxiv.org/abs/2611.29377) (Force & Physics Grounding)
+- **2026-11-24** · [机器人智能体:原理、仿真与实战](https://github.com/datawhalechina/agentic-robotics) (Position & Foundations)
 - **2026-11-23** · [Regrasp or Skip? Tactile Probing for Agentic Robot Manipulation](https://github.com/jhyeong687/tactile-grasp-agent) (Force & Physics Grounding)
 - **2026-11-23** · [Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](https://arxiv.org/abs/2611.27689) (Methods)
 - **2026-11-23** · [$γ$-Scape: An Agent-Centric World for Mobile Embodied Intelligence](https://arxiv.org/abs/2611.27306) (Benchmarks)
 - **2026-11-23** · [Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance](https://arxiv.org/abs/2611.27182) (Methods)
-- **2026-11-23** · [jiaming-ai/awesome-agentic-robotics](https://github.com/jiaming-ai/awesome-agentic-robotics) (Position & Foundations)
 
 ## Contents
 
-- [🧭 Position & Foundations](#-position--foundations) (10)
+- [🧭 Position & Foundations](#-position--foundations) (11)
 - [🛠️ Methods](#-methods) (97)
   - [In-Context Manipulation](#in-context-manipulation) (3)
   - [Force & Physics Grounding](#force--physics-grounding) (4)
@@ -51,7 +51,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Paradigm papers and surveys.*
 
 <details>
-<summary><b>10 entries</b></summary>
+<summary><b>11 entries</b></summary>
+
+- **[机器人智能体:原理、仿真与实战](https://github.com/datawhalechina/agentic-robotics)**  
+  datawhalechina · *GitHub* · 2026-11-22 · `💻 code / results`  
+  [[Code](https://github.com/datawhalechina/agentic-robotics)] ![GitHub stars](https://img.shields.io/github/stars/datawhalechina/agentic-robotics?style=social)  
+  Open tutorial on how LLM agents command robots through tools. The 13 theory chapters cover capability interfaces, orchestration, monitoring and recovery, memory, skills, evaluation, and agent-driven policy training, data collection and simulation. Simulation and real-robot parts are still under construction (Alpha).
 
 - **[RoboAgentLab/awesome-agentic-robotics](https://github.com/RoboAgentLab/awesome-agentic-robotics)**  
   RoboAgentLab · *GitHub* · 2026-11-18 · `💻 code / results`  
