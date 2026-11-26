@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-159-blue)
+![Entries](https://img.shields.io/badge/entries-165-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,28 +18,28 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-11-26** · [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778) (Agents vs Trained Policies)
+- **2026-11-26** · [SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](https://arxiv.org/abs/2611.33915) (Methods)
+- **2026-11-26** · [RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675) (Methods)
+- **2026-11-26** · [DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](https://arxiv.org/abs/2611.34671) (Data & Environments)
+- **2026-11-26** · [RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills](https://arxiv.org/abs/2611.33739) (Methods)
+- **2026-11-26** · [RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://arxiv.org/abs/2611.33390) (Benchmarks)
 - **2026-11-25** · [EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation](https://arxiv.org/abs/2611.32534) (Data & Environments)
 - **2026-11-25** · [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](https://arxiv.org/abs/2611.31894) (Methods)
 - **2026-11-25** · [Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning](https://arxiv.org/abs/2611.32813) (Methods)
 - **2026-11-25** · [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016) (Methods)
 - **2026-11-25** · [ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds](https://arxiv.org/abs/2611.32649) (Benchmarks)
 - **2026-11-25** · [Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533) (Methods)
-- **2026-11-25** · [EvoMisty: Building, Optimizing, and Evolving Capabilities on a Social Robot](https://arxiv.org/abs/2611.31341) (Methods)
-- **2026-11-25** · [Regrasp or Skip? Tactile Probing for Agentic Robot Manipulation](https://github.com/jhyeong687/regrasp-or-skip) (Force & Physics Grounding)
-- **2026-11-24** · [RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments](https://arxiv.org/abs/2611.31002) (Data & Environments)
-- **2026-11-24** · [Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997) (Methods)
-- **2026-11-24** · [ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205) (Methods)
-- **2026-11-24** · [Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness](https://arxiv.org/abs/2611.31201) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (11)
-- [🛠️ Methods](#-methods) (103)
+- [🛠️ Methods](#-methods) (106)
   - [In-Context Manipulation](#in-context-manipulation) (3)
   - [Force & Physics Grounding](#force--physics-grounding) (5)
-- [📏 Benchmarks](#-benchmarks) (28)
-- [🌍 Data & Environments](#-data--environments) (12)
-- [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (5)
+- [📏 Benchmarks](#-benchmarks) (29)
+- [🌍 Data & Environments](#-data--environments) (13)
+- [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -115,7 +115,22 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (95)</b></summary>
+<summary><b>General (98)</b></summary>
+
+- **[SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](https://arxiv.org/abs/2611.33915)**  
+  Nanyang Technological University; Microsoft Research; National University of Singapore · *Preprint* · 2026-11-25 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.33915)] [[Code](https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation)] [[Project](https://zeyangguan.github.io/SEEK-Agentic-Robot-Manipulation/)] ![GitHub stars](https://img.shields.io/github/stars/ZeyangGuan/SEEK-Agentic-Robot-Manipulation?style=social)  
+  Agentic framework with a Self-Evolving Programmatic Policy and a Persistent Action-Effect Bank that keeps the model fixed. On RoboDojo, ten attempts raise average task score from 27.0 to 54.4 and success from 19.7% to 48.0% across 42 tasks. On 34 tasks with GPT-6.2 Astra it reaches 80.1 versus 49.6 for direct acting, with 77.6% fewer model requests.
+
+- **[RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675)**  
+  Chenzhi Liu, Jiehong Lin, Wei Huang, Xuzhao Huang, et al. · *Preprint* · 2026-11-25 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.34675)] [[Code](https://github.com/kaiknower/RoboEvo2)] [[Project](https://kaiknower.github.io/RoboEvo2/)] ![GitHub stars](https://img.shields.io/github/stars/kaiknower/RoboEvo2?style=social)  
+  Recursive co-evolution where a coding agent searches Code, Code+ICL and Code+Policy routes and consolidates verified skills, routing and memory, then verified trajectories train the policy via Counterfactual Preference Distillation. On LIBERO-PRO, standalone success rises from 11.0% to 84.1% and hybrid from 30.4% to 90.5%. Hybrid success is 95.0% on Unitree G1-D.
+
+- **[RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills](https://arxiv.org/abs/2611.33739)**  
+  Shengming Liu, Yunyi Gao, Xinyi Wang, Jianyong Sun, et al. · *Preprint* · 2026-11-25 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.33739)]  
+  Two-level harness for the RATs agent team: run-time governance with a verifier and LLM auditor, plus between-run refinement of skills, primitives and rules by a coding agent. With one low-cost model it reaches 87.8% (158/180) on paired LIBERO-PRO trials versus 39.4% for RATs, and 72.0% on MolmoSpaces, without a VLA policy or demonstrations.
 
 - **[RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](https://arxiv.org/abs/2611.31894)**  
   Zheng Sun, Zhuo Li, Zhihao Li, Hengyi Sim, et al. · *Preprint* · 2026-11-24 · `📝 preprint`  
@@ -653,12 +668,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>28 entries</b></summary>
+<summary><b>29 entries</b></summary>
 
 - **[ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds](https://arxiv.org/abs/2611.32649)**  
   Qingle Liu, Jieming Li, Pei-lin Li, Shenghan Zheng, et al. · *Preprint* · 2026-11-24 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.32649)] [[Code](https://github.com/ICLWorld/ICLWorld)] [[Project](https://iclworld.github.io)] ![GitHub stars](https://img.shields.io/github/stars/ICLWorld/ICLWorld?style=social)  
   Online benchmark with 30 environments, 630 demonstration videos and 160 tasks with counter-intuitive rules, plus the UIverse harness, covering computer use and robot use. Across six frontier models, the strongest agents succeed on 82% and 76% of computer-use runs but 27% and 26% of robot-use runs.
+
+- **[RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://arxiv.org/abs/2611.33390)**  
+  Qineng Wang, Jianwen Lyu, Pingyue Zhang, Reuben Tan, et al. · *Preprint* · 2026-11-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.33390)] [[Project](https://roboarc.embodied-first-exam.ai)]  
+  Benchmark of 90 tasks in six constraint types on three robots in MuJoCo, with Privileged and Standard regimes. Seven coding agents and four VLA policies are evaluated. The best agent, GPT-6 Astra in Codex, solves 86% of tasks in the Privileged regime and 43% in the Standard regime. The four zero-shot VLA policies solve none of their 18 one-arm puzzles.
 
 - **[RUIBench: What Makes a Good Robot-Use Interface?](https://arxiv.org/abs/2611.31115)**  
   Yanzhe Chen, Zhijun Cao, Zechen Bai, Wenzheng Zeng, et al. · *Preprint* · 2026-11-23 · `📝 preprint`  
@@ -802,7 +822,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Resources for agentic robots.*
 
 <details>
-<summary><b>12 entries</b></summary>
+<summary><b>13 entries</b></summary>
+
+- **[DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](https://arxiv.org/abs/2611.34671)**  
+  Ruixiang Wang, Xinyue Yao, Xuanning Zhou, Yueci Deng, et al. · *Preprint* · 2026-11-25 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.34671)] [[Project](https://robbinw.github.io/DemoFoundry-Web)]  
+  Coding agents build real-proxy video pairs to train a video renderer and write executable interaction programs that run in a physics simulator to produce proxy videos with aligned actions. The renderer converts these into photorealistic observations. Policies trained on the generated demonstrations outperform raw-simulation training and approach training on an equal number of real demonstrations.
 
 - **[EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation](https://arxiv.org/abs/2611.32534)**  
   Yang Zhao, Xubo Yang · *Preprint* · 2026-11-24 · `📝 preprint`  
@@ -871,7 +896,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Head-to-head studies.*
 
 <details>
-<summary><b>5 entries</b></summary>
+<summary><b>6 entries</b></summary>
+
+- **[Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778)**  
+  Yuxiang Lai, Jike Zhong, Yu-Jhe Li, Lan Wang, et al. · *Preprint* · 2026-11-25 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.34778)]  
+  Evaluates over 470,000 rollouts across eight simulation benchmarks, six VLMs and 15 VLA/WAM checkpoints in seven controlled studies of policy-harness design for VLM robot-use agents. The reference recipe X-Harness lifts base policies by up to +42.8 points across memory, reasoning and domain shifts without weight updates.
 
 - **[One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge](https://arxiv.org/abs/2611.14432)**  
   Ilia Larchenko, Gleb Zarin, Atindra Nair, Keerti Manney, et al. · *Preprint* · 2026-11-10 · `📝 preprint`  
