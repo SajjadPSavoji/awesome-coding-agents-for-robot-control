@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-166-blue)
+![Entries](https://img.shields.io/badge/entries-167-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-11-27** · [jackbjed/agentic-robotics](https://github.com/jackbjed/agentic-robotics) (Methods)
 - **2026-11-26** · [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778) (Agents vs Trained Policies)
 - **2026-11-26** · [SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](https://arxiv.org/abs/2611.33915) (Methods)
 - **2026-11-26** · [RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675) (Methods)
@@ -29,12 +30,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-11-25** · [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](https://arxiv.org/abs/2611.31894) (Methods)
 - **2026-11-25** · [Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning](https://arxiv.org/abs/2611.32813) (Methods)
 - **2026-11-25** · [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016) (Methods)
-- **2026-11-25** · [ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds](https://arxiv.org/abs/2611.32649) (Benchmarks)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (11)
-- [🛠️ Methods](#-methods) (107)
+- [🛠️ Methods](#-methods) (108)
   - [In-Context Manipulation](#in-context-manipulation) (3)
   - [Force & Physics Grounding](#force--physics-grounding) (5)
 - [📏 Benchmarks](#-benchmarks) (29)
@@ -115,7 +115,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (99)</b></summary>
+<summary><b>General (100)</b></summary>
 
 - **[SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](https://arxiv.org/abs/2611.33915)**  
   Nanyang Technological University; Microsoft Research; National University of Singapore · *Preprint* · 2026-11-25 · `📝 preprint`  
@@ -151,6 +151,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Jiayi Liu, Ke Ye, Jiaming Zhou, Yufei Huang, et al. · *Preprint* · 2026-11-24 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.32533)]  
   Framework combining a multimodal agent with a learned policy, using an Agent Invocation Controller (a lightweight classifier) to allocate control and Task Dynamics Context built from in-context examples. Evaluated on two simulation benchmarks and real-world experiments, reporting state-of-the-art performance with reduced agent inference cost.
+
+- **[jackbjed/agentic-robotics](https://github.com/jackbjed/agentic-robotics)**  
+  jackbjed · *GitHub* · 2026-11-24 · `💻 code / results`  
+  [[Code](https://github.com/jackbjed/agentic-robotics)] ![GitHub stars](https://img.shields.io/github/stars/jackbjed/agentic-robotics?style=social)  
+  Research system in which a headless Claude Code session revises robot skill programs through budgeted simulated practice. The setting is a MuJoCo twin of a Franka Panda table. Milestone 1 reproduces the original clutter-pick skill with identical verdicts on 300/300 test episodes, at 0.950 success. Planned comparisons cover simulator fidelity and direct VLM control versus VLM planning with skills.
 
 - **[Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997)**  
   Xinxin Liu, Anh Dao, Wenrui Bao, Rafid Ahmed, et al. · *Preprint* · 2026-11-23 · `📝 preprint`  
