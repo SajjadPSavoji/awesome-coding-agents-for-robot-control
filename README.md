@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-165-blue)
+![Entries](https://img.shields.io/badge/entries-166-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -24,17 +24,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-11-26** · [DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](https://arxiv.org/abs/2611.34671) (Data & Environments)
 - **2026-11-26** · [RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills](https://arxiv.org/abs/2611.33739) (Methods)
 - **2026-11-26** · [RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://arxiv.org/abs/2611.33390) (Benchmarks)
+- **2026-11-26** · [jasgcode/e_repl](https://github.com/jasgcode/e_repl) (Methods)
 - **2026-11-25** · [EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation](https://arxiv.org/abs/2611.32534) (Data & Environments)
 - **2026-11-25** · [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](https://arxiv.org/abs/2611.31894) (Methods)
 - **2026-11-25** · [Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning](https://arxiv.org/abs/2611.32813) (Methods)
 - **2026-11-25** · [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016) (Methods)
 - **2026-11-25** · [ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds](https://arxiv.org/abs/2611.32649) (Benchmarks)
-- **2026-11-25** · [Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (11)
-- [🛠️ Methods](#-methods) (106)
+- [🛠️ Methods](#-methods) (107)
   - [In-Context Manipulation](#in-context-manipulation) (3)
   - [Force & Physics Grounding](#force--physics-grounding) (5)
 - [📏 Benchmarks](#-benchmarks) (29)
@@ -115,7 +115,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (98)</b></summary>
+<summary><b>General (99)</b></summary>
 
 - **[SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](https://arxiv.org/abs/2611.33915)**  
   Nanyang Technological University; Microsoft Research; National University of Singapore · *Preprint* · 2026-11-25 · `📝 preprint`  
@@ -191,6 +191,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   East China Normal University; Shanghai Jiaotong University · *Preprint* · 2026-11-17 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.22132)] [[Project](https://SpatialAgent.github.io/DailyBrick/)]  
   Multi-stage agentic system that has LLMs write programs building LEGO models from user requests. A versioned construction SDK compiles decisions into operations, and a Meta-Reviewer agent replays and verifies the output and routes failures to repairs. Reports better results than recent agentic systems and demonstrates robot assembly from the instructions.
+
+- **[jasgcode/e_repl](https://github.com/jasgcode/e_repl)**  
+  jasgcode · *GitHub* · 2026-11-17 · `💻 code / results`  
+  [[Code](https://github.com/jasgcode/e_repl)] ![GitHub stars](https://img.shields.io/github/stars/jasgcode/e_repl?style=social)  
+  Framework for studying language-model agents that control robots. The agent's only action is running Python cells against tools in a persistent namespace. It records each run with its recipe. It separates refuse() from give_up(), grades claimed success with a world grader, supports multi-agent runs, and audits loop judges on held-out rounds.
 
 - **[google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin)**  
   google-deepmind · *GitHub* · 2026-11-16 · `💻 code / results`  
