@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-167-blue)
+![Entries](https://img.shields.io/badge/entries-169-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-11-28** · [TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://github.com/FVL-Repo/TouchMem) (Force & Physics Grounding)
+- **2026-11-28** · [Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](https://arxiv.org/abs/2611.33560) (Methods)
 - **2026-11-27** · [jackbjed/agentic-robotics](https://github.com/jackbjed/agentic-robotics) (Methods)
 - **2026-11-26** · [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778) (Agents vs Trained Policies)
 - **2026-11-26** · [SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](https://arxiv.org/abs/2611.33915) (Methods)
@@ -28,15 +30,13 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-11-26** · [jasgcode/e_repl](https://github.com/jasgcode/e_repl) (Methods)
 - **2026-11-25** · [EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation](https://arxiv.org/abs/2611.32534) (Data & Environments)
 - **2026-11-25** · [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](https://arxiv.org/abs/2611.31894) (Methods)
-- **2026-11-25** · [Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning](https://arxiv.org/abs/2611.32813) (Methods)
-- **2026-11-25** · [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (11)
-- [🛠️ Methods](#-methods) (108)
+- [🛠️ Methods](#-methods) (110)
   - [In-Context Manipulation](#in-context-manipulation) (3)
-  - [Force & Physics Grounding](#force--physics-grounding) (5)
+  - [Force & Physics Grounding](#force--physics-grounding) (6)
 - [📏 Benchmarks](#-benchmarks) (29)
 - [🌍 Data & Environments](#-data--environments) (13)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (6)
@@ -115,7 +115,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (100)</b></summary>
+<summary><b>General (101)</b></summary>
+
+- **[Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](https://arxiv.org/abs/2611.33560)**  
+  Wenfang Sun, Jianghao Deng, Wenzhe Yin, Yingjun Du, et al. · *Preprint* · 2026-11-26 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.33560)] [[Code](https://github.com/lmsdss/Skeptic)] [[Project](https://wenfangsun.cn/Skeptic/)] ![GitHub stars](https://img.shields.io/github/stars/lmsdss/Skeptic?style=social)  
+  Training-free protocol for robot skill discovery. It diagnoses failures from measured action outcomes. It admits a skill only if its program meets a development-success threshold and an independent verifier reproduces the repair. On 80 LIBERO-Pro tasks, held-out success rose from 63.4% to 78.3% with the same frozen model and revision budget.
 
 - **[SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](https://arxiv.org/abs/2611.33915)**  
   Nanyang Technological University; Microsoft Research; National University of Singapore · *Preprint* · 2026-11-25 · `📝 preprint`  
@@ -644,7 +649,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="force--physics-grounding"></a>
 
 <details>
-<summary><b>Force & Physics Grounding (5)</b></summary>
+<summary><b>Force & Physics Grounding (6)</b></summary>
+
+- **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://github.com/FVL-Repo/TouchMem)**  
+  FVL-Repo · *GitHub* · 2026-11-26 · `💻 code / results`  
+  [[Code](https://github.com/FVL-Repo/TouchMem)] ![GitHub stars](https://img.shields.io/github/stars/FVL-Repo/TouchMem?style=social)  
+  Code-as-Policies framework for VLM-based robotic coding agents to acquire, remember and reuse tactile manipulation skills. It converts optical tactile inputs into a 7D per-fingertip feature vector. It compresses interactions into contact-event records and a tactile skill library (66 skills). It runs 18 tactile tasks in OpenViTac simulation. The README gives no results.
 
 - **[Regrasp or Skip? Tactile Probing for Agentic Robot Manipulation](https://github.com/jhyeong687/regrasp-or-skip)**  
   jhyeong687 · *GitHub* · 2026-11-23 · `💻 code / results`  
