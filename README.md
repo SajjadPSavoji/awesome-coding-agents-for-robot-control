@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-169-blue)
+![Entries](https://img.shields.io/badge/entries-170-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-11-28** · [so101-amp: an agentic manipulation policy for the SO-101](https://github.com/AtharvaBhorpe/so101-amp) (In-Context Manipulation)
 - **2026-11-28** · [TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://github.com/FVL-Repo/TouchMem) (Force & Physics Grounding)
 - **2026-11-28** · [Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](https://arxiv.org/abs/2611.33560) (Methods)
 - **2026-11-27** · [jackbjed/agentic-robotics](https://github.com/jackbjed/agentic-robotics) (Methods)
@@ -29,13 +30,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-11-26** · [RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://arxiv.org/abs/2611.33390) (Benchmarks)
 - **2026-11-26** · [jasgcode/e_repl](https://github.com/jasgcode/e_repl) (Methods)
 - **2026-11-25** · [EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation](https://arxiv.org/abs/2611.32534) (Data & Environments)
-- **2026-11-25** · [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](https://arxiv.org/abs/2611.31894) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (11)
-- [🛠️ Methods](#-methods) (110)
-  - [In-Context Manipulation](#in-context-manipulation) (3)
+- [🛠️ Methods](#-methods) (111)
+  - [In-Context Manipulation](#in-context-manipulation) (4)
   - [Force & Physics Grounding](#force--physics-grounding) (6)
 - [📏 Benchmarks](#-benchmarks) (29)
 - [🌍 Data & Environments](#-data--environments) (13)
@@ -627,7 +627,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="in-context-manipulation"></a>
 
 <details>
-<summary><b>In-Context Manipulation (3)</b></summary>
+<summary><b>In-Context Manipulation (4)</b></summary>
+
+- **[so101-amp: an agentic manipulation policy for the SO-101](https://github.com/AtharvaBhorpe/so101-amp)**  
+  AtharvaBhorpe · *GitHub* · 2026-11-28 · `💻 code / results`  
+  [[Code](https://github.com/AtharvaBhorpe/so101-amp)] ![GitHub stars](https://img.shields.io/github/stars/AtharvaBhorpe/so101-amp?style=social)  
+  A coding agent drives a LeRobot SO-101 arm by writing Python against a robot SDK. It uses RGB-D perception, SAM3 masks, previews of each plan on the camera image and a Rerun viewer. It follows Apple's AMP1 design. Scripted pick and place on the real arm: 8/8 trials, median place error 3.5 mm. Agent-driven demos are also reported.
 
 - **[World In-Context Learning for Agentic Robot Manipulation](https://arxiv.org/abs/2611.12885)**  
   Heng Fang, Zehui Guo, Yuehan Zhang, Mingyang Du, et al. · *Preprint* · 2026-11-09 · `📝 preprint`  
