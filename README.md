@@ -194,7 +194,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016)**  
   Liyang Li, Mingyu Liu, Xiaoman Li, Zhiyue Zhao, et al. · *Preprint* · 2026-11-24 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2611.32016)] [[Project](https://aim-uofa.github.io/RoboHarness-RL/)]  
+  [[Paper](https://arxiv.org/abs/2611.32016)] [[Code](https://github.com/aim-uofa/RoboHarness-RL)] [[Project](https://aim-uofa.github.io/RoboHarness-RL/)] ![GitHub stars](https://img.shields.io/github/stars/aim-uofa/RoboHarness-RL?style=social)  
   Agentic RL framework improving VLM manipulation through tool calls, using supervised fine-tuning then multi-turn RL with task-outcome rewards and a LiteHarness with hierarchical memory. With Qwen3.5-9B, success rises from 31.2% to 44.0% on RoboTwin 2.0 and from 57.8% to 73.3% on LIBERO-Pro.
 
 - **[Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533)**  
@@ -931,7 +931,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](https://arxiv.org/abs/2611.34671)**  
   Ruixiang Wang, Xinyue Yao, Xuanning Zhou, Yueci Deng, et al. · *Preprint* · 2026-11-25 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2611.34671)] [[Project](https://robbinw.github.io/DemoFoundry-Web)]  
+  [[Paper](https://arxiv.org/abs/2611.34671)] [[Code](https://github.com/RobbinW/DemoFoundry)] [[Project](https://robbinw.github.io/DemoFoundry-Web)] ![GitHub stars](https://img.shields.io/github/stars/RobbinW/DemoFoundry?style=social)  
   Coding agents build real-proxy video pairs to train a video renderer and write executable interaction programs that run in a physics simulator to produce proxy videos with aligned actions. The renderer converts these into photorealistic observations. Policies trained on the generated demonstrations outperform raw-simulation training and approach training on an equal number of real demonstrations.
 
 - **[EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation](https://arxiv.org/abs/2611.32534)**  
@@ -946,7 +946,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](https://arxiv.org/abs/2611.31098)**  
   Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen, et al. · *Preprint* · 2026-11-23 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2611.31098)]  
+  [[Paper](https://arxiv.org/abs/2611.31098)] [[Code](https://github.com/real2worlds2real/real2worlds2real)] ![GitHub stars](https://img.shields.io/github/stars/real2worlds2real/real2worlds2real?style=social)  
   A tool-orchestration harness in which an agent builds digital twins and digital cousins from limited visual observations, then coordinates data generation, policy learning and refinement from rollout feedback. Validated procedures are distilled into reusable skills. Reports real-world policy transfer and improved world-building efficiency with skill reuse.
 
 - **[Alloy: A Multi-Material Physics Engine for Robot Learning](https://arxiv.org/abs/2611.16312)**  
