@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-175-blue)
+![Entries](https://img.shields.io/badge/entries-176-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-11-30** · [Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision](https://arxiv.org/abs/2611.38632) (Force & Physics Grounding)
 - **2026-11-30** · [RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](https://arxiv.org/abs/2611.37041) (Benchmarks)
 - **2026-11-30** · [RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2611.37700) (Data & Environments)
 - **2026-11-30** · [Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676) (Methods)
@@ -29,14 +30,13 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-11-27** · [jackbjed/agentic-robotics](https://github.com/jackbjed/agentic-robotics) (Methods)
 - **2026-11-26** · [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778) (Agents vs Trained Policies)
 - **2026-11-26** · [SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](https://arxiv.org/abs/2611.33915) (Methods)
-- **2026-11-26** · [RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (11)
-- [🛠️ Methods](#-methods) (113)
+- [🛠️ Methods](#-methods) (114)
   - [In-Context Manipulation](#in-context-manipulation) (4)
-  - [Force & Physics Grounding](#force--physics-grounding) (6)
+  - [Force & Physics Grounding](#force--physics-grounding) (7)
 - [📏 Benchmarks](#-benchmarks) (31)
 - [🌍 Data & Environments](#-data--environments) (14)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (6)
@@ -664,7 +664,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="force--physics-grounding"></a>
 
 <details>
-<summary><b>Force & Physics Grounding (6)</b></summary>
+<summary><b>Force & Physics Grounding (7)</b></summary>
+
+- **[Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision](https://arxiv.org/abs/2611.38632)**  
+  Zhuoran Li, Yizhe Wu, Rui Li, Hao Ma, et al. · *Preprint* · 2026-11-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.38632)] [[Project](https://iairplane.github.io/tactile_agent_page/)]  
+  CaTS is an agentic framework that analyzes a single human RGB-D demonstration. It uses tactile patterns as priors to synthesize stage-specific supervisors, then compiles them into a program that runs locally without further foundation-model calls. Across six real-robot and twenty simulated tasks, it outperforms all evaluated baselines in average success rate.
 
 - **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://github.com/FVL-Repo/TouchMem)**  
   FVL-Repo · *GitHub* · 2026-11-26 · `💻 code / results`  
