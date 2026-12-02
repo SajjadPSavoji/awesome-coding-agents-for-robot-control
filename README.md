@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-187-blue)
+![Entries](https://img.shields.io/badge/entries-194-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,27 +18,27 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-02** · [Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches](https://arxiv.org/abs/2612.01746) (Position & Foundations)
+- **2026-12-02** · [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290) (Methods)
+- **2026-12-02** · [TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109) (Force & Physics Grounding)
+- **2026-12-02** · [RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957) (Benchmarks)
+- **2026-12-02** · [ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis](https://arxiv.org/abs/2612.00846) (Data & Environments)
+- **2026-12-02** · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) (In-Context Manipulation)
+- **2026-12-02** · [InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://github.com/InSync-robotics/InSync) (Methods)
 - **2026-12-01** · [HenryLiu0405/robo-pi](https://sleek-shrine-z3v7.here.now/) (Methods)
 - **2026-12-01** · [Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://arxiv.org/abs/2611.41846) (Methods)
 - **2026-12-01** · [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) (Data & Environments)
 - **2026-12-01** · [RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?](https://arxiv.org/abs/2611.41314) (Benchmarks)
 - **2026-12-01** · [LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics](https://arxiv.org/abs/2611.40568) (Methods)
-- **2026-12-01** · [Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations](https://arxiv.org/abs/2611.40331) (Agents vs Trained Policies)
-- **2026-12-01** · [WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception](https://arxiv.org/abs/2611.41697) (Methods)
-- **2026-12-01** · [Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware](https://arxiv.org/abs/2611.39816) (Methods)
-- **2026-12-01** · [Agentic Robotics: A Functional Perspective](https://arxiv.org/abs/2611.39572) (Position & Foundations)
-- **2026-12-01** · [ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video](https://arxiv.org/abs/2611.39194) (Methods)
-- **2026-12-01** · [Robo-SWE: An Executable Issue-Resolution Dataset Mined from Robot Software Repositories](https://arxiv.org/abs/2611.16116) (Benchmarks)
-- **2026-11-30** · [Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision](https://arxiv.org/abs/2611.38632) (Force & Physics Grounding)
 
 ## Contents
 
-- [🧭 Position & Foundations](#-position--foundations) (12)
-- [🛠️ Methods](#-methods) (120)
-  - [In-Context Manipulation](#in-context-manipulation) (4)
-  - [Force & Physics Grounding](#force--physics-grounding) (7)
-- [📏 Benchmarks](#-benchmarks) (33)
-- [🌍 Data & Environments](#-data--environments) (15)
+- [🧭 Position & Foundations](#-position--foundations) (13)
+- [🛠️ Methods](#-methods) (124)
+  - [In-Context Manipulation](#in-context-manipulation) (5)
+  - [Force & Physics Grounding](#force--physics-grounding) (8)
+- [📏 Benchmarks](#-benchmarks) (34)
+- [🌍 Data & Environments](#-data--environments) (16)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (7)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -51,7 +51,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Paradigm papers and surveys.*
 
 <details>
-<summary><b>12 entries</b></summary>
+<summary><b>13 entries</b></summary>
+
+- **[Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches](https://arxiv.org/abs/2612.01746)**  
+  Zurich University of Applied Sciences · *Preprint* · 2026-12-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.01746)]  
+  Classifies 21 agentic robot frameworks along five design dimensions. Eight compare against a VLA on the same tasks, and most report higher success. Eleven use a foundation model to judge step success, but only one reports that judge's accuracy. No two share a benchmark. Proposes a protocol that changes one design dimension at a time.
 
 - **[Agentic Robotics: A Functional Perspective](https://arxiv.org/abs/2611.39572)**  
   Shaoli Hu, Kaichen Zhou, Xuan Qi, Yuhong Zhao, et al. · *Preprint* · 2026-11-29 · `📝 preprint`  
@@ -120,12 +125,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (109)</b></summary>
+<summary><b>General (111)</b></summary>
 
 - **[HenryLiu0405/robo-pi](https://sleek-shrine-z3v7.here.now/)**  
   HenryLiu0405 · *GitHub* · 2026-12-01 · `💻 code / results`  
   [[Post](https://sleek-shrine-z3v7.here.now/)] [[Code](https://github.com/HenryLiu0405/robo-pi)] ![GitHub stars](https://img.shields.io/github/stars/HenryLiu0405/robo-pi?style=social)  
   Runs a Pi agent on Embodied First Exam simulator tasks with a persistent Python tool, 35 bundled Skills and registrable Tools such as VLA, WAM, VLN or RL policies. On 79 matched tasks, Gemini used 43-68% as many input tokens per attempt as three coding harnesses. Robo-Pi had 67 successes in 237 attempts and Codex 66 in 237.
+
+- **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**  
+  Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov, Aleksei Staroverov et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.02290)] [[Project](https://gigaevo-robotics.github.io)]  
+  An agentic evolutionary framework that combines coding agents, rollout-driven program refinement and quality-diversity search to evolve robot controllers, then distills them into a persistent skill library. Reports a mean Q-score of 0.689 on 14 BEHAVIOR-1K tasks, 98.36% success on 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original.
 
 - **[Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://arxiv.org/abs/2611.41846)**  
   Zekai Li, Jiayi Yu, Jinlu Zhang, Leyao Wei, et al. · *Preprint* · 2026-11-30 · `📝 preprint`  
@@ -151,6 +161,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Junli Ren, Kaixiang Yao, Junfeng Long, Tao Huang, et al. · *Preprint* · 2026-11-29 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.39194)] [[Project](https://atlas-humanoid.github.io)]  
   An agentic harness edits human motion for humanoid loco-manipulation from one human video and one prompt, with no VLA or WAM training. Online correction raises real floor-pick success from 25% to 63%. On three SIMPLE whole-body pick tasks it succeeds in 29, 28 and 30 of 30 episodes, competitive with policies fine-tuned on 100 demonstrations per task.
+
+- **[InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://github.com/InSync-robotics/InSync)**  
+  UC Berkeley · *GitHub* · 2026-11-29 · `💻 code / results`  
+  [[Code](https://github.com/InSync-robotics/InSync)] ![GitHub stars](https://img.shields.io/github/stars/InSync-robotics/InSync?style=social)  
+  Trains a VLM System 2 planner with reinforcement learning. During training only, a rule-based world-state verifier checks each command against the world state before and after execution and penalizes inconsistencies. Evaluated on EB-ALFRED, zero-shot on EB-Habitat, RoboLab-120 and LIBERO-PRO, with task success and planning-inconsistency metrics.
 
 - **[Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676)**  
   Hanjun Yoo, Kelvin Li, Kian Hosseinkhani, Kaito Suzuki, et al. · *Preprint* · 2026-11-27 · `📝 preprint`  
@@ -672,7 +687,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="in-context-manipulation"></a>
 
 <details>
-<summary><b>In-Context Manipulation (4)</b></summary>
+<summary><b>In-Context Manipulation (5)</b></summary>
+
+- **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**  
+  Chunyang Zhang, Chenxu Wang, Yehang Zhang, Haojian Huang et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.01893)]  
+  A harness in which a coding agent controls two arms through short Python programs, using a fixed VLM with no demonstrations or weight updates. Skills are edited during practice and then frozen. On 270 RoboDojo episodes with GPT-6 Astra it scores 87.60/100 (82.8% success). It reaches 95.0% average success on 10 RoboTwin 2.0 tasks.
 
 - **[so101-amp: an agentic manipulation policy for the SO-101](https://github.com/AtharvaBhorpe/so101-amp)**  
   AtharvaBhorpe · *GitHub* · 2026-11-28 · `💻 code / results`  
@@ -699,7 +719,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="force--physics-grounding"></a>
 
 <details>
-<summary><b>Force & Physics Grounding (7)</b></summary>
+<summary><b>Force & Physics Grounding (8)</b></summary>
+
+- **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109)**  
+  Jizhong Li, Mufan Shi, Nan Min, DaLi Zhou et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.01109)]  
+  Built on CaP-X. VLM coding agents encode tactile readings into compact physical features, compress interaction histories into contact records and skills, and retrieve them with checks against live sensor feedback. Evaluated on an eight-task benchmark (TouchMem-Bench) and two real-robot tasks. Reports 86.3% and 77.5% average success in the representation and memory evaluations.
 
 - **[Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision](https://arxiv.org/abs/2611.38632)**  
   Zhuoran Li, Yizhe Wu, Rui Li, Hao Ma, et al. · *Preprint* · 2026-11-28 · `📝 preprint`  
@@ -743,7 +768,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>33 entries</b></summary>
+<summary><b>34 entries</b></summary>
+
+- **[RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957)**  
+  University of Illinois Urbana-Champaign · *Preprint* · 2026-12-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.00957)] [[Project](https://robosimready.github.io)]  
+  A benchmark with three tracks (Scene, Object and Demonstration Real2Sim) in two simulators. Coding agents build simulator assets from real observations, and executable tests check loading, contact stability, articulation, grasping and replay. Across six coding agents, the highest composite score is 43 out of 100.
 
 - **[RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?](https://arxiv.org/abs/2611.41314)**  
   Junhao Wu, Haoyun Yang, Yixiao Huo, Alex Zhou, et al. · *Preprint* · 2026-11-30 · `📝 preprint`  
@@ -917,7 +947,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Resources for agentic robots.*
 
 <details>
-<summary><b>15 entries</b></summary>
+<summary><b>16 entries</b></summary>
+
+- **[ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis](https://arxiv.org/abs/2612.00846)**  
+  The University of Tokyo; NVIDIA Japan · *Preprint* · 2026-12-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.00846)]  
+  Coding agents build and repair TAMP experts from language instructions and simulator state, without source demonstrations. Reports 92.7% mean program success on LIBERO-PRO and higher success than CaP-Agent0 and RATs on four tasks. Generates 1,000 demos per task in 110 min on average. Policies trained on this data reach 85% across two real tasks.
 
 - **[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)**  
   Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, et al. · *Preprint* · 2026-11-30 · `📝 preprint`  
