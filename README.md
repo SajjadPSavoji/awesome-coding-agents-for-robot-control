@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-194-blue)
+![Entries](https://img.shields.io/badge/entries-197-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,23 +18,23 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-02** · [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) (Methods)
+- **2026-12-02** · [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) (Methods)
 - **2026-12-02** · [Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches](https://arxiv.org/abs/2612.01746) (Position & Foundations)
 - **2026-12-02** · [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290) (Methods)
 - **2026-12-02** · [TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109) (Force & Physics Grounding)
 - **2026-12-02** · [RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957) (Benchmarks)
 - **2026-12-02** · [ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis](https://arxiv.org/abs/2612.00846) (Data & Environments)
 - **2026-12-02** · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) (In-Context Manipulation)
+- **2026-12-02** · [Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557) (Methods)
 - **2026-12-02** · [InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://github.com/InSync-robotics/InSync) (Methods)
 - **2026-12-01** · [HenryLiu0405/robo-pi](https://sleek-shrine-z3v7.here.now/) (Methods)
 - **2026-12-01** · [Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://arxiv.org/abs/2611.41846) (Methods)
-- **2026-12-01** · [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) (Data & Environments)
-- **2026-12-01** · [RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?](https://arxiv.org/abs/2611.41314) (Benchmarks)
-- **2026-12-01** · [LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics](https://arxiv.org/abs/2611.40568) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (124)
+- [🛠️ Methods](#-methods) (127)
   - [In-Context Manipulation](#in-context-manipulation) (5)
   - [Force & Physics Grounding](#force--physics-grounding) (8)
 - [📏 Benchmarks](#-benchmarks) (34)
@@ -125,7 +125,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (111)</b></summary>
+<summary><b>General (114)</b></summary>
+
+- **[ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952)**  
+  CSIRO Technology; The University of Adelaide; The University of Queensland · *Preprint* · 2026-12-02 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.02952)]  
+  Framework in which an MLLM planner builds a semi-formal task graph at run time and acts only through a tool interface. Background reflexes driven by a fast decision model and an OS-style interrupt hierarchy halt, preempt or redirect the robot in code. New reflexes come from one sentence without training. Shown with the Razmo sensor head on a Unitree G1 humanoid.
+
+- **[ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981)**  
+  Purdue University; Cisco Systems · *Preprint* · 2026-12-02 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.02981)]  
+  Verify-before-commit harness in which stateless VLM planners act through typed semantic primitives, with programmatic state tracking, visual gates and whole-body IK. Zero-shot, it raises R2R-CE navigation success from 48.0% to 63.0% over a matched-backbone tool-calling agent. On five OmniGibson tasks it raises mean q-score from 26.6% to 67.3% over the 2025 BEHAVIOR Challenge winner.
 
 - **[HenryLiu0405/robo-pi](https://sleek-shrine-z3v7.here.now/)**  
   HenryLiu0405 · *GitHub* · 2026-12-01 · `💻 code / results`  
@@ -136,6 +146,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov, Aleksei Staroverov et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.02290)] [[Project](https://gigaevo-robotics.github.io)]  
   An agentic evolutionary framework that combines coding agents, rollout-driven program refinement and quality-diversity search to evolve robot controllers, then distills them into a persistent skill library. Reports a mean Q-score of 0.689 on 14 BEHAVIOR-1K tasks, 98.36% success on 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original.
+
+- **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)**  
+  Kehan Li, Kun Xiang, Zesen Cheng, Pengchong Qiao, et al. · *Preprint* · 2026-12-01 · `💻 code / results`  
+  [[Paper](https://arxiv.org/abs/2612.02557)] [[Code](https://github.com/molinx-ai/Neso)] ![GitHub stars](https://img.shields.io/github/stars/molinx-ai/Neso?style=social)  
+  Open-weight 4B and 27B LLM robot-use agents that issue end-effector commands. They are trained by RL in simulation without demonstrations, using a tree curriculum, progress rewards and context annealing. On LIBERO-Spatial, Neso-27B rises from 0.2% to 70.6% success and Neso-4B reaches 71.6%. They succeed in 12 of 40 trials on four unseen real-robot tasks.
 
 - **[Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://arxiv.org/abs/2611.41846)**  
   Zekai Li, Jiayi Yu, Jinlu Zhang, Leyao Wei, et al. · *Preprint* · 2026-11-30 · `📝 preprint`  
