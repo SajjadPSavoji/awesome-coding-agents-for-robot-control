@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-197-blue)
+![Entries](https://img.shields.io/badge/entries-198-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-03** · [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://arxiv.org/abs/2612.03411) (Data & Environments)
 - **2026-12-02** · [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) (Methods)
 - **2026-12-02** · [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) (Methods)
 - **2026-12-02** · [Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches](https://arxiv.org/abs/2612.01746) (Position & Foundations)
@@ -29,7 +30,6 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-02** · [Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557) (Methods)
 - **2026-12-02** · [InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://github.com/InSync-robotics/InSync) (Methods)
 - **2026-12-01** · [HenryLiu0405/robo-pi](https://sleek-shrine-z3v7.here.now/) (Methods)
-- **2026-12-01** · [Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://arxiv.org/abs/2611.41846) (Methods)
 
 ## Contents
 
@@ -38,7 +38,7 @@ Robot control by frontier coding or agentic models that write code, call percept
   - [In-Context Manipulation](#in-context-manipulation) (5)
   - [Force & Physics Grounding](#force--physics-grounding) (8)
 - [📏 Benchmarks](#-benchmarks) (34)
-- [🌍 Data & Environments](#-data--environments) (16)
+- [🌍 Data & Environments](#-data--environments) (17)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (7)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -962,7 +962,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Resources for agentic robots.*
 
 <details>
-<summary><b>16 entries</b></summary>
+<summary><b>17 entries</b></summary>
+
+- **[USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://arxiv.org/abs/2612.03411)**  
+  Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, et al. · *Preprint* · 2026-12-02 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.03411)] [[Project](https://nvlabs.github.io/USDCraft/v2/)]  
+  A coding agent writes executable part programs that type each object part as a rigid body, rod, shell or volume. A self-improving loop keeps fixes for simulation failures as stability rules and validation checks. Introduces the DailyAct benchmark. Reports more stable and functional objects than prior generators, and sim-trained policies on generated deformables transfer to a real robot.
 
 - **[ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis](https://arxiv.org/abs/2612.00846)**  
   The University of Tokyo; NVIDIA Japan · *Preprint* · 2026-12-01 · `📝 preprint`  
