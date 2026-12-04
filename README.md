@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-198-blue)
+![Entries](https://img.shields.io/badge/entries-203-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-04** · [CADRE: Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning](https://github.com/huiyang0613/CADRE) (Methods)
+- **2026-12-04** · [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) (Methods)
+- **2026-12-04** · [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833) (Methods)
+- **2026-12-04** · [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021) (Methods)
+- **2026-12-04** · [Robots Should Not Start Over](https://arxiv.org/abs/2612.05284) (In-Context Manipulation)
 - **2026-12-03** · [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://arxiv.org/abs/2612.03411) (Data & Environments)
 - **2026-12-02** · [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) (Methods)
 - **2026-12-02** · [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) (Methods)
@@ -25,17 +30,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-02** · [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290) (Methods)
 - **2026-12-02** · [TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109) (Force & Physics Grounding)
 - **2026-12-02** · [RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957) (Benchmarks)
-- **2026-12-02** · [ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis](https://arxiv.org/abs/2612.00846) (Data & Environments)
-- **2026-12-02** · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) (In-Context Manipulation)
-- **2026-12-02** · [Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557) (Methods)
-- **2026-12-02** · [InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://github.com/InSync-robotics/InSync) (Methods)
-- **2026-12-01** · [HenryLiu0405/robo-pi](https://sleek-shrine-z3v7.here.now/) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (127)
-  - [In-Context Manipulation](#in-context-manipulation) (5)
+- [🛠️ Methods](#-methods) (132)
+  - [In-Context Manipulation](#in-context-manipulation) (6)
   - [Force & Physics Grounding](#force--physics-grounding) (8)
 - [📏 Benchmarks](#-benchmarks) (34)
 - [🌍 Data & Environments](#-data--environments) (17)
@@ -125,7 +125,27 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (114)</b></summary>
+<summary><b>General (118)</b></summary>
+
+- **[CADRE: Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning](https://github.com/huiyang0613/CADRE)**  
+  Hunan University; National University of Singapore · *GitHub* · 2026-12-04 · `💻 code / results`  
+  [[Code](https://github.com/huiyang0613/CADRE)] [[Project](https://huiyang0613.github.io/CADRE-page/)] ![GitHub stars](https://img.shields.io/github/stars/huiyang0613/CADRE?style=social)  
+  LLM agents (Claude Code or Codex CLI) build RL curricula, diagnose stalled stages and repair rewards while physical milestones stay fixed. Tested on Isaac Lab, over 4,096 held-out states averaged across three runs. Stack Two Cubes reaches 92.0%, Insert-Drawer 98.1% and Insert-Microwave 97.6%. CurricuLLM and HARBOR score 0.0 on all three.
+
+- **[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)**  
+  Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo et al. · *Preprint* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.06252)]  
+  Coding agents write the privileged code that generates demonstrations, then train policies, analyze failures and refine the code. They find data flaws such as long pauses and ambiguous strategies. Across 25 tasks on nine benchmarks, average success on eleven single tasks rises from 34.5% to 98.0%. Policies range from BC-RNN to SmolVLA and π0.5. Some transfer zero-shot to real robots.
+
+- **[ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833)**  
+  Georgia Institute of Technology · *Preprint* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.05833)] [[Project](https://dnjsxor999.github.io/Agentic-Motion-Adaptation/)]  
+  A language agent picks motions from a library. A non-generative VLM decision model edits each motion to fit the scene, re-edits it as the scene changes, and asks the agent to rethink only when no edit fits. It uses onboard RGB-D and no task-specific training. It succeeds in 80.7% of episodes on 15 simulated tasks, versus at most 36.7% for two agentic baselines. Also demonstrated on a real humanoid.
+
+- **[Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021)**  
+  RobotEra RUA Team · *Preprint* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.06021)]  
+  A Qwen-based robot-use agent calls 3D perception tools. It is trained with SFT on concise expert traces, then RL in simulation, and makes tool calls in under one second. On LIBERO it reaches 88.76% after 30 RL updates (about 10 hours), above GPT-6 Astra's 80.6%. On held-out RoboLab, zero-shot success rises from 42.1% after SFT to 50.8%.
 
 - **[ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952)**  
   CSIRO Technology; The University of Adelaide; The University of Queensland · *Preprint* · 2026-12-02 · `📝 preprint`  
@@ -702,7 +722,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="in-context-manipulation"></a>
 
 <details>
-<summary><b>In-Context Manipulation (5)</b></summary>
+<summary><b>In-Context Manipulation (6)</b></summary>
+
+- **[Robots Should Not Start Over](https://arxiv.org/abs/2612.05284)**  
+  Zeyu Lou, Yanhong Zeng, Shaohan Yu, Yong Wang et al. · *Preprint* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.05284)]  
+  SnowBall: a memory agent turns execution records into conditional cases and knowledge. A frozen VLM uses these in context to adapt its actions, and the feedback revises the memory. Reports 56.50% average success on RoboDojo. Fixed libraries raise held-out task-averaged success from 27.3% to 35.5%. Also shows reuse across tasks and embodiments on a real Franka.
 
 - **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**  
   Chunyang Zhang, Chenxu Wang, Yehang Zhang, Haojian Huang et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
