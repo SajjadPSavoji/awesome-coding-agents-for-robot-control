@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-203-blue)
+![Entries](https://img.shields.io/badge/entries-204-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -19,6 +19,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 ## 🔥 Recently Added
 
 - **2026-12-04** · [CADRE: Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning](https://github.com/huiyang0613/CADRE) (Methods)
+- **2026-12-04** · [Embodied Olympics: benchmarking agentic robots in real-time competition](https://github.com/mll-lab-nu/embodied-olympics) (Benchmarks)
 - **2026-12-04** · [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) (Methods)
 - **2026-12-04** · [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833) (Methods)
 - **2026-12-04** · [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021) (Methods)
@@ -29,7 +30,6 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-02** · [Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches](https://arxiv.org/abs/2612.01746) (Position & Foundations)
 - **2026-12-02** · [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290) (Methods)
 - **2026-12-02** · [TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109) (Force & Physics Grounding)
-- **2026-12-02** · [RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957) (Benchmarks)
 
 ## Contents
 
@@ -37,7 +37,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 - [🛠️ Methods](#-methods) (132)
   - [In-Context Manipulation](#in-context-manipulation) (6)
   - [Force & Physics Grounding](#force--physics-grounding) (8)
-- [📏 Benchmarks](#-benchmarks) (34)
+- [📏 Benchmarks](#-benchmarks) (35)
 - [🌍 Data & Environments](#-data--environments) (17)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (7)
 - [Legend](#legend)
@@ -808,7 +808,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>34 entries</b></summary>
+<summary><b>35 entries</b></summary>
+
+- **[Embodied Olympics: benchmarking agentic robots in real-time competition](https://github.com/mll-lab-nu/embodied-olympics)**  
+  mll-lab-nu · *GitHub* · 2026-12-04 · `💻 code / results`  
+  [[Code](https://github.com/mll-lab-nu/embodied-olympics)] ![GitHub stars](https://img.shields.io/github/stars/mll-lab-nu/embodied-olympics?style=social)  
+  A benchmark where coding agents build, run and improve robot control programs in simulated sports matches against opponents that also revise their systems. It has 18 sports across six embodiments, from humanoids to a racing drone and a race car. Matches run in real time with vendor torque and speed limits, onboard sensors only and low-level commands. A medal table ranks seven agents.
 
 - **[RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957)**  
   University of Illinois Urbana-Champaign · *Preprint* · 2026-12-01 · `📝 preprint`  
