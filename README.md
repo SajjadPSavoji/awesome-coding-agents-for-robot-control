@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-204-blue)
+![Entries](https://img.shields.io/badge/entries-205-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-05** · [RoboVerify: A Self-Verification Framework for Agentic Robotics](https://github.com/yzliu84/RoboVerify) (Methods)
 - **2026-12-04** · [CADRE: Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning](https://github.com/huiyang0613/CADRE) (Methods)
 - **2026-12-04** · [Embodied Olympics: benchmarking agentic robots in real-time competition](https://github.com/mll-lab-nu/embodied-olympics) (Benchmarks)
 - **2026-12-04** · [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) (Methods)
@@ -29,12 +30,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-02** · [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) (Methods)
 - **2026-12-02** · [Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches](https://arxiv.org/abs/2612.01746) (Position & Foundations)
 - **2026-12-02** · [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290) (Methods)
-- **2026-12-02** · [TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109) (Force & Physics Grounding)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (132)
+- [🛠️ Methods](#-methods) (133)
   - [In-Context Manipulation](#in-context-manipulation) (6)
   - [Force & Physics Grounding](#force--physics-grounding) (8)
 - [📏 Benchmarks](#-benchmarks) (35)
@@ -125,7 +125,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (118)</b></summary>
+<summary><b>General (119)</b></summary>
 
 - **[CADRE: Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning](https://github.com/huiyang0613/CADRE)**  
   Hunan University; National University of Singapore · *GitHub* · 2026-12-04 · `💻 code / results`  
@@ -206,6 +206,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Hanjun Yoo, Kelvin Li, Kian Hosseinkhani, Kaito Suzuki, et al. · *Preprint* · 2026-11-27 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.37676)] [[Project](https://rally-robot.github.io/)]  
   RALLY: a second agent (Alice) reads a harness's code policy and proposes environment variations or related tasks for refinement. Refined on LIBERO, adversarial Alice raises zero-shot success for ASPIRE (+19.9%), RHO (+15.0%) and GaP (+13.7%). Collaborative Alice gives 62.8% on the suite's other tasks versus 11.7% without. Simulation-refined policies succeed in 92.5% of real-robot trials.
+
+- **[RoboVerify: A Self-Verification Framework for Agentic Robotics](https://github.com/yzliu84/RoboVerify)**  
+  Stanford University, NVIDIA · *Preprint* · 2026-11-27 · `💻 code / results`  
+  [[Code](https://github.com/yzliu84/RoboVerify)] ![GitHub stars](https://img.shields.io/github/stars/yzliu84/RoboVerify?style=social)  
+  When a VLA policy fails at a manipulation task, an LLM agent takes over. It samples K candidate actions per round, and the same model, in a fresh context, picks one using a geometric check table computed in code and pooled perception measurements. Training-free, with no separate verifier model. Evaluated on RoboDojo; releases the TakeOver-520 benchmark.
 
 - **[Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](https://arxiv.org/abs/2611.33560)**  
   Wenfang Sun, Jianghao Deng, Wenzhe Yin, Yingjun Du, et al. · *Preprint* · 2026-11-26 · `📝 preprint`  
