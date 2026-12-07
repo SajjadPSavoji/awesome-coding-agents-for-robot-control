@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-205-blue)
+![Entries](https://img.shields.io/badge/entries-206-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-06** · [Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution](https://arxiv.org/abs/2612.06597) (Methods)
 - **2026-12-05** · [RoboVerify: A Self-Verification Framework for Agentic Robotics](https://github.com/yzliu84/RoboVerify) (Methods)
 - **2026-12-04** · [CADRE: Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning](https://github.com/huiyang0613/CADRE) (Methods)
 - **2026-12-04** · [Embodied Olympics: benchmarking agentic robots in real-time competition](https://github.com/mll-lab-nu/embodied-olympics) (Benchmarks)
@@ -29,12 +30,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-02** · [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) (Methods)
 - **2026-12-02** · [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) (Methods)
 - **2026-12-02** · [Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches](https://arxiv.org/abs/2612.01746) (Position & Foundations)
-- **2026-12-02** · [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (133)
+- [🛠️ Methods](#-methods) (134)
   - [In-Context Manipulation](#in-context-manipulation) (6)
   - [Force & Physics Grounding](#force--physics-grounding) (8)
 - [📏 Benchmarks](#-benchmarks) (35)
@@ -125,7 +125,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (119)</b></summary>
+<summary><b>General (120)</b></summary>
 
 - **[CADRE: Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning](https://github.com/huiyang0613/CADRE)**  
   Hunan University; National University of Singapore · *GitHub* · 2026-12-04 · `💻 code / results`  
@@ -146,6 +146,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   RobotEra RUA Team · *Preprint* · 2026-12-03 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.06021)]  
   A Qwen-based robot-use agent calls 3D perception tools. It is trained with SFT on concise expert traces, then RL in simulation, and makes tool calls in under one second. On LIBERO it reaches 88.76% after 30 RL updates (about 10 hours), above GPT-6 Astra's 80.6%. On held-out RoboLab, zero-shot success rises from 42.1% after SFT to 50.8%.
+
+- **[Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution](https://arxiv.org/abs/2612.06597)**  
+  KAIST · *Preprint* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.06597)]  
+  Combines VLM task planning, symbolic plan validation, primitive actions and a unified recovery model for planning and execution failures. Reports 87.0% overall accuracy at 0.025 s per sample on a 100-sample recovery evaluation. Validated on a real mobile manipulator across three tasks, including multi-floor delivery.
 
 - **[ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952)**  
   CSIRO Technology; The University of Adelaide; The University of Queensland · *Preprint* · 2026-12-02 · `📝 preprint`  
