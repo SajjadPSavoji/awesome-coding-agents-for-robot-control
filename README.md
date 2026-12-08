@@ -209,7 +209,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676)**  
   Hanjun Yoo, Kelvin Li, Kian Hosseinkhani, Kaito Suzuki, et al. · *Preprint* · 2026-11-27 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2611.37676)] [[Project](https://rally-robot.github.io/)]  
+  [[Paper](https://arxiv.org/abs/2611.37676)] [[Code](https://github.com/rally-robot/rally)] [[Project](https://rally-robot.github.io/)] ![GitHub stars](https://img.shields.io/github/stars/rally-robot/rally?style=social)  
   RALLY: a second agent (Alice) reads a harness's code policy and proposes environment variations or related tasks for refinement. Refined on LIBERO, adversarial Alice raises zero-shot success for ASPIRE (+19.9%), RHO (+15.0%) and GaP (+13.7%). Collaborative Alice gives 62.8% on the suite's other tasks versus 11.7% without. Simulation-refined policies succeed in 92.5% of real-robot trials.
 
 - **[RoboVerify: A Self-Verification Framework for Agentic Robotics](https://github.com/yzliu84/RoboVerify)**  
@@ -736,12 +736,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[Robots Should Not Start Over](https://arxiv.org/abs/2612.05284)**  
   Zeyu Lou, Yanhong Zeng, Shaohan Yu, Yong Wang et al. · *Preprint* · 2026-12-03 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.05284)]  
+  [[Paper](https://arxiv.org/abs/2612.05284)] [[Code](https://github.com/robbyant-research/Agentic-SnowBall)] ![GitHub stars](https://img.shields.io/github/stars/robbyant-research/Agentic-SnowBall?style=social)  
   SnowBall: a memory agent turns execution records into conditional cases and knowledge. A frozen VLM uses these in context to adapt its actions, and the feedback revises the memory. Reports 56.50% average success on RoboDojo. Fixed libraries raise held-out task-averaged success from 27.3% to 35.5%. Also shows reuse across tasks and embodiments on a real Franka.
 
 - **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**  
   Chunyang Zhang, Chenxu Wang, Yehang Zhang, Haojian Huang et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.01893)]  
+  [[Paper](https://arxiv.org/abs/2612.01893)] [[Code](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo)] ![GitHub stars](https://img.shields.io/github/stars/Robo-Harness/KnowinAgent-for-RoboDojo?style=social)  
   A harness in which a coding agent controls two arms through short Python programs, using a fixed VLM with no demonstrations or weight updates. Skills are edited during practice and then frozen. On 270 RoboDojo episodes with GPT-6 Astra it scores 87.60/100 (82.8% success). It reaches 95.0% average success on 10 RoboTwin 2.0 tasks.
 
 - **[so101-amp: an agentic manipulation policy for the SO-101](https://github.com/AtharvaBhorpe/so101-amp)**  
@@ -827,7 +827,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957)**  
   University of Illinois Urbana-Champaign · *Preprint* · 2026-12-01 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.00957)] [[Project](https://robosimready.github.io)]  
+  [[Paper](https://arxiv.org/abs/2612.00957)] [[Code](https://github.com/RoboSimReady/code)] [[Project](https://robosimready.github.io)] ![GitHub stars](https://img.shields.io/github/stars/RoboSimReady/code?style=social)  
   A benchmark with three tracks (Scene, Object and Demonstration Real2Sim) in two simulators. Coding agents build simulator assets from real observations, and executable tests check loading, contact stability, articulation, grasping and replay. Across six coding agents, the highest composite score is 43 out of 100.
 
 - **[RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?](https://arxiv.org/abs/2611.41314)**  
@@ -1006,7 +1006,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://arxiv.org/abs/2612.03411)**  
   Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, et al. · *Preprint* · 2026-12-02 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.03411)] [[Project](https://nvlabs.github.io/USDCraft/v2/)]  
+  [[Paper](https://arxiv.org/abs/2612.03411)] [[Code](https://github.com/NVlabs/USDCraft)] [[Project](https://nvlabs.github.io/USDCraft/v2/)] ![GitHub stars](https://img.shields.io/github/stars/NVlabs/USDCraft?style=social)  
   A coding agent writes executable part programs that type each object part as a rigid body, rod, shell or volume. A self-improving loop keeps fixes for simulation failures as stability rules and validation checks. Introduces the DailyAct benchmark. Reports more stable and functional objects than prior generators, and sim-trained policies on generated deformables transfer to a real robot.
 
 - **[ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis](https://arxiv.org/abs/2612.00846)**  
@@ -1016,7 +1016,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)**  
   Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, et al. · *Preprint* · 2026-11-30 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2611.41797)] [[Project](https://vlm-as-policy.github.io/RoMA)]  
+  [[Paper](https://arxiv.org/abs/2611.41797)] [[Code](https://github.com/vlm-as-policy/RoMA)] [[Project](https://vlm-as-policy.github.io/RoMA)] ![GitHub stars](https://img.shields.io/github/stars/vlm-as-policy/RoMA?style=social)  
   A VLM coding agent synthesizes 5,000 executable simulation environments with verified success checks. RoMA-27B is post-trained in them and plans primitive actions. Scaling from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%. It reaches 39.3% on RoboLab-120 and 76.7% over 30 real-world trials.
 
 - **[RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2611.37700)**  
@@ -1105,7 +1105,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778)**  
   Yuxiang Lai, Jike Zhong, Yu-Jhe Li, Lan Wang, et al. · *Preprint* · 2026-11-25 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2611.34778)]  
+  [[Paper](https://arxiv.org/abs/2611.34778)] [[Code](https://github.com/google-research/x-as-policies)] ![GitHub stars](https://img.shields.io/github/stars/google-research/x-as-policies?style=social)  
   Evaluates over 470,000 rollouts across eight simulation benchmarks, six VLMs and 15 VLA/WAM checkpoints in seven controlled studies of policy-harness design for VLM robot-use agents. The reference recipe X-Harness lifts base policies by up to +42.8 points across memory, reasoning and domain shifts without weight updates.
 
 - **[One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge](https://arxiv.org/abs/2611.14432)**  
