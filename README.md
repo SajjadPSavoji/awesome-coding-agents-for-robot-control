@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-219-blue)
+![Entries](https://img.shields.io/badge/entries-225-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,27 +18,27 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-09** · [Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682) (Methods)
+- **2026-12-09** · [Dataset as Policy: Generalizing Dexterity through Agentic Composition](https://arxiv.org/abs/2612.14378) (Force & Physics Grounding)
+- **2026-12-09** · [The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real](https://arxiv.org/abs/2612.14294) (Data & Environments)
+- **2026-12-09** · [MobileRUA: An Agent Framework for Household Mobile Manipulation](https://arxiv.org/abs/2612.14377) (Methods)
+- **2026-12-09** · [CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs](https://arxiv.org/abs/2612.13899) (Benchmarks)
+- **2026-12-09** · [Agentic Progress Estimation for Robotic Tasks](https://arxiv.org/abs/2612.13848) (Methods)
 - **2026-12-08** · [Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193) (Methods)
 - **2026-12-08** · [Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448) (Methods)
 - **2026-12-08** · [PhysGuide: Steering Robotic Actions through Active Physical Perception](https://arxiv.org/abs/2612.13239) (Force & Physics Grounding)
 - **2026-12-08** · [Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation](https://arxiv.org/abs/2612.12633) (Methods)
 - **2026-12-08** · [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498) (Data & Environments)
 - **2026-12-08** · [CARIO: Coding Agents for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2612.10357) (Methods)
-- **2026-12-08** · [RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design](https://arxiv.org/abs/2612.11103) (Methods)
-- **2026-12-08** · [R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents](https://arxiv.org/abs/2612.11024) (Methods)
-- **2026-12-08** · [e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents](https://arxiv.org/abs/2612.10501) (Benchmarks)
-- **2026-12-08** · [PhysicalHarm: Safety Testing of Foundation Models for Robotics](https://arxiv.org/abs/2612.10080) (Benchmarks)
-- **2026-12-08** · [SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control](https://arxiv.org/abs/2612.09664) (Methods)
-- **2026-12-08** · [Mixed-Initiative Hierarchical Robot Control with Procedural Memory](https://arxiv.org/abs/2612.08595) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (143)
+- [🛠️ Methods](#-methods) (147)
   - [In-Context Manipulation](#in-context-manipulation) (6)
-  - [Force & Physics Grounding](#force--physics-grounding) (9)
-- [📏 Benchmarks](#-benchmarks) (38)
-- [🌍 Data & Environments](#-data--environments) (18)
+  - [Force & Physics Grounding](#force--physics-grounding) (10)
+- [📏 Benchmarks](#-benchmarks) (39)
+- [🌍 Data & Environments](#-data--environments) (19)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (7)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -125,7 +125,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (128)</b></summary>
+<summary><b>General (131)</b></summary>
+
+- **[Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682)**  
+  NTU, ACE Robotics, CUHK · *Preprint* · 2026-12-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.14682)]  
+  PACE gives a coding agent three embodied priors as executable tools: manipulation phase structure, counterfactual probes and paired verification. The agent guides continual fine-tuning of a π0.5 policy on four LIBERO-Spatial tasks. A replay rule derived from the diagnosis learns the new task while keeping 53 of 68 old-task episodes that naive fine-tuning forgets.
+
+- **[MobileRUA: An Agent Framework for Household Mobile Manipulation](https://arxiv.org/abs/2612.14377)**  
+  Zetian Song, Yijin Wang, Qize Yu, Yue Chen, et al. · *Preprint* · 2026-12-09 · `💻 code / results`  
+  [[Paper](https://arxiv.org/abs/2612.14377)] [[Code](https://github.com/kaname-madoka18/MobileRUA)] [[Project](https://kaname-madoka18.github.io/mobilerua-page/)] ![GitHub stars](https://img.shields.io/github/stars/kaname-madoka18/MobileRUA?style=social)  
+  A robot-use agent framework that combines reachability-mask spatial prompts, offline language task priors, an online TSDF map, and goal-level and motion-level primitives. Without per-task training it reaches a 0.5485 Q-score and 42.00% success on 100 BEHAVIOR-1K tasks, against 0.4572 and 26.00% for RoboHarness V2, and averages 70.5 on 37 RobotAgentBench tasks.
 
 - **[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)**  
   Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, et al. · *Preprint* · 2026-12-08 · `📝 preprint`  
@@ -141,6 +151,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Huacong Xu, Guang Qi, Haobo Tan, Yunyi Ding, et al. · *Preprint* · 2026-12-08 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.12633)]  
   Building on HexaShell, a code-writing planner coordinates geometric tools and a local VLA policy, with a visual monitor gating handoffs. Across 50 RoboCasa tasks with 30 episodes each, success is 85.60% with adapted skills and 66.13% without task-specific notes.
+
+- **[Agentic Progress Estimation for Robotic Tasks](https://arxiv.org/abs/2612.13848)**  
+  Minha Lee, Jonghoon Lee, Byungwoo Jeon, Seong Hyeon Park, et al. · *Preprint* · 2026-12-08 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.13848)]  
+  Three VLM agents track gripper motion, object states and physical contact. Their evidence is fused into a structured progress state covering when a failure happened, why, and where to resume. On RoboCasa365 APE improves diagnosis F1 by up to 28.5 points over the strongest baseline. It also gives a 70% relative success-rate gain for a robot foundation model without any training.
 
 - **[CARIO: Coding Agents for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2612.10357)**  
   Honglei Jin, Haoyang Yu, Wenshuo Chen, Haozhe Jia, et al. · *Preprint* · 2026-12-07 · `📝 preprint`  
@@ -809,7 +824,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="force--physics-grounding"></a>
 
 <details>
-<summary><b>Force & Physics Grounding (9)</b></summary>
+<summary><b>Force & Physics Grounding (10)</b></summary>
+
+- **[Dataset as Policy: Generalizing Dexterity through Agentic Composition](https://arxiv.org/abs/2612.14378)**  
+  Sharpa Robotics, Nanyang Technological University · *Preprint* · 2026-12-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.14378)] [[Project](https://jingliangli.com/DaP/)]  
+  A coding agent plans paths over a graph of contact snippets taken from a 300-hour teleoperation dataset of two 22-DoF tactile hands. It fits snippets with stereo vision and fingertip touch and writes the missing motions. On real-robot tasks it succeeds in 80% of trials, compared with 18% for a coding agent without snippets and 0% for a fine-tuned VLA.
 
 - **[PhysGuide: Steering Robotic Actions through Active Physical Perception](https://arxiv.org/abs/2612.13239)**  
   Xiyu Zhu, Yunfan Lou, Boxian Yao, Weile Li, et al. · *Preprint* · 2026-12-08 · `📝 preprint`  
@@ -863,7 +883,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>38 entries</b></summary>
+<summary><b>39 entries</b></summary>
+
+- **[CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs](https://arxiv.org/abs/2612.13899)**  
+  University of Wisconsin-Milwaukee, IBM Research · *Preprint* · 2026-12-08 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.13899)]  
+  Eleven Isaac Sim manipulation tasks, each paired with an ISO-12100 safety property, tested with no attack, development-time attacks and deployment-time attacks. Across eight agentic models from three providers, mean safety score falls by 28% under development attacks and 32% under deployment attacks. Defects pass to a VLA through generated training data.
 
 - **[e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents](https://arxiv.org/abs/2612.10501)**  
   Bohua Zhang, Weimin Ouyang, Yi Zhang, Xiaobao Wei, et al. · *Preprint* · 2026-12-07 · `📝 preprint`  
@@ -1062,7 +1087,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Resources for agentic robots.*
 
 <details>
-<summary><b>18 entries</b></summary>
+<summary><b>19 entries</b></summary>
+
+- **[The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real](https://arxiv.org/abs/2612.14294)**  
+  Sookwan Han, Junsu Kim, Sihun Lim, Hoseung Choi, et al. · *Preprint* · 2026-12-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.14294)]  
+  Room cameras record people interacting without wearables for sessions of up to 13.8 hours. Each session is rebuilt as a physics twin with posed 3D bodies and objects. A coding agent writes humanoid controllers that pick the box people point at. On a physical humanoid the policy greets a person in every trial and picks the pointed-at box in two of five.
 
 - **[Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498)**  
   MARS Lab, Nanyang Technological University · *Preprint* · 2026-12-07 · `📝 preprint`  
