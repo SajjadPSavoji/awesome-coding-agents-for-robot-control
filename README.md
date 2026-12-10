@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-226-blue)
+![Entries](https://img.shields.io/badge/entries-230-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -19,6 +19,10 @@ Robot control by frontier coding or agentic models that write code, call percept
 ## 🔥 Recently Added
 
 - **2026-12-10** · [RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/abs/2612.15093) (Methods)
+- **2026-12-10** · [OmniSyntax: Code as a Unified Multimodal Representation for Agents](https://arxiv.org/abs/2612.15424) (Methods)
+- **2026-12-10** · [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470) (Methods)
+- **2026-12-10** · [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352) (Benchmarks)
+- **2026-12-10** · [RoboVerify: A Self-Verification Harness for Agentic Robotics](https://github.com/roboverify/roboverify) (Methods)
 - **2026-12-09** · [Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682) (Methods)
 - **2026-12-09** · [Dataset as Policy: Generalizing Dexterity through Agentic Composition](https://arxiv.org/abs/2612.14378) (Force & Physics Grounding)
 - **2026-12-09** · [The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real](https://arxiv.org/abs/2612.14294) (Data & Environments)
@@ -26,18 +30,14 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-09** · [CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs](https://arxiv.org/abs/2612.13899) (Benchmarks)
 - **2026-12-09** · [Agentic Progress Estimation for Robotic Tasks](https://arxiv.org/abs/2612.13848) (Methods)
 - **2026-12-08** · [Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193) (Methods)
-- **2026-12-08** · [Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448) (Methods)
-- **2026-12-08** · [PhysGuide: Steering Robotic Actions through Active Physical Perception](https://arxiv.org/abs/2612.13239) (Force & Physics Grounding)
-- **2026-12-08** · [Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation](https://arxiv.org/abs/2612.12633) (Methods)
-- **2026-12-08** · [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498) (Data & Environments)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (148)
+- [🛠️ Methods](#-methods) (151)
   - [In-Context Manipulation](#in-context-manipulation) (6)
   - [Force & Physics Grounding](#force--physics-grounding) (10)
-- [📏 Benchmarks](#-benchmarks) (39)
+- [📏 Benchmarks](#-benchmarks) (40)
 - [🌍 Data & Environments](#-data--environments) (19)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (7)
 - [Legend](#legend)
@@ -125,7 +125,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (132)</b></summary>
+<summary><b>General (135)</b></summary>
 
 - **[Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682)**  
   NTU, ACE Robotics, CUHK · *Preprint* · 2026-12-09 · `📝 preprint`  
@@ -141,6 +141,16 @@ Robot control by frontier coding or agentic models that write code, call percept
   University of Illinois Urbana-Champaign · *Preprint* · 2026-12-09 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.15093)] [[Project](https://robolive-latent2target.github.io)]  
   Latent2Target uses a lightweight probe on a frozen VLM's attention maps to read continuous action targets, running 17 times faster than decoded boxes. RoboLive has the VLM compose motion blocks, run by a multi-rate harness with 20 Hz control. On LIBERO-PRO without pausing the simulator, it succeeds 6 times faster than the strongest robot-use agent baseline. It transfers zero-shot to a real robot.
+
+- **[OmniSyntax: Code as a Unified Multimodal Representation for Agents](https://arxiv.org/abs/2612.15424)**  
+  Yuanhao Ban, Hengguang Zhou, Jiaqi Feng, Xiaohuan Pei, et al. · *Preprint* · 2026-12-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.15424)] [[Project](https://banyuanhao.github.io/OmniSyntax-Page/)]  
+  Training-free framework where a coding agent writes and revises programs that reconstruct images, video, audio, 3D scans and robot scenes. A solver agent reads these programs to answer questions or control a robot. Introduces the OmniRead benchmark. For GPT-6-Astra, beats the original context by 16.7 points on image-robot-state fusion.
+
+- **[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470)**  
+  Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang, et al. · *Preprint* · 2026-12-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.15470)]  
+  Trains a Qwen3.8-27B base model with the SPARK RL framework on binary simulation rewards, with zero demonstrations, to compile live RGB views into executable 6-DoF motion chunks. Reaches 75.0% on LIBERO versus 74.4% for PEAR, using 3.1k H100 GPU-hours. Scores 72.5% zero-shot on LIBERO-Plus.
 
 - **[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)**  
   Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, et al. · *Preprint* · 2026-12-08 · `📝 preprint`  
@@ -276,6 +286,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Stanford University, NVIDIA · *Preprint* · 2026-11-27 · `💻 code / results`  
   [[Code](https://github.com/yzliu84/RoboVerify)] ![GitHub stars](https://img.shields.io/github/stars/yzliu84/RoboVerify?style=social)  
   When a VLA policy fails at a manipulation task, an LLM agent takes over. It samples K candidate actions per round, and the same model, in a fresh context, picks one using a geometric check table computed in code and pooled perception measurements. Training-free, with no separate verifier model. Evaluated on RoboDojo; releases the TakeOver-520 benchmark.
+
+- **[RoboVerify: A Self-Verification Harness for Agentic Robotics](https://github.com/roboverify/roboverify)**  
+  Stanford University, NVIDIA · *GitHub* · 2026-11-27 · `💻 code / results`  
+  [[Code](https://github.com/roboverify/roboverify)] ![GitHub stars](https://img.shields.io/github/stars/roboverify/roboverify?style=social)  
+  Training-free harness in which an LLM agent takes over when a VLA policy fails at manipulation. Each round it samples K candidate actions; the same model, in a fresh context, picks one using geometric checks computed in code and pooled perception measurements. Comes with the TakeOver-520 benchmark.
 
 - **[Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](https://arxiv.org/abs/2611.33560)**  
   Wenfang Sun, Jianghao Deng, Wenzhe Yin, Yingjun Du, et al. · *Preprint* · 2026-11-26 · `📝 preprint`  
@@ -888,7 +903,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>39 entries</b></summary>
+<summary><b>40 entries</b></summary>
+
+- **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)**  
+  Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, et al. · *Preprint* · 2026-12-09 · `💻 code / results`  
+  [[Paper](https://arxiv.org/abs/2612.15352)] [[Code](https://github.com/tapeo-ai/robot-daily-exam)] ![GitHub stars](https://img.shields.io/github/stars/tapeo-ai/robot-daily-exam?style=social)  
+  Benchmark in which agents work 10 consecutive workdays in six workplaces with stateful user simulators. Agents build up workspace notes and control code. Frontier MLLMs are evaluated in the same Codex harness. In motor-only mode, GPT-6.2 Astra scores 31.7% and other models 0.3%-6.6%. Cross-day memory adds +13.2%.
 
 - **[CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs](https://arxiv.org/abs/2612.13899)**  
   University of Wisconsin-Milwaukee, IBM Research · *Preprint* · 2026-12-08 · `📝 preprint`  
