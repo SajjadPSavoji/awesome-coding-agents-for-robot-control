@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-225-blue)
+![Entries](https://img.shields.io/badge/entries-226-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-10** · [RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/abs/2612.15093) (Methods)
 - **2026-12-09** · [Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682) (Methods)
 - **2026-12-09** · [Dataset as Policy: Generalizing Dexterity through Agentic Composition](https://arxiv.org/abs/2612.14378) (Force & Physics Grounding)
 - **2026-12-09** · [The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real](https://arxiv.org/abs/2612.14294) (Data & Environments)
@@ -29,12 +30,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-08** · [PhysGuide: Steering Robotic Actions through Active Physical Perception](https://arxiv.org/abs/2612.13239) (Force & Physics Grounding)
 - **2026-12-08** · [Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation](https://arxiv.org/abs/2612.12633) (Methods)
 - **2026-12-08** · [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498) (Data & Environments)
-- **2026-12-08** · [CARIO: Coding Agents for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2612.10357) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (147)
+- [🛠️ Methods](#-methods) (148)
   - [In-Context Manipulation](#in-context-manipulation) (6)
   - [Force & Physics Grounding](#force--physics-grounding) (10)
 - [📏 Benchmarks](#-benchmarks) (39)
@@ -125,7 +125,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (131)</b></summary>
+<summary><b>General (132)</b></summary>
 
 - **[Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682)**  
   NTU, ACE Robotics, CUHK · *Preprint* · 2026-12-09 · `📝 preprint`  
@@ -136,6 +136,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Zetian Song, Yijin Wang, Qize Yu, Yue Chen, et al. · *Preprint* · 2026-12-09 · `💻 code / results`  
   [[Paper](https://arxiv.org/abs/2612.14377)] [[Code](https://github.com/kaname-madoka18/MobileRUA)] [[Project](https://kaname-madoka18.github.io/mobilerua-page/)] ![GitHub stars](https://img.shields.io/github/stars/kaname-madoka18/MobileRUA?style=social)  
   A robot-use agent framework that combines reachability-mask spatial prompts, offline language task priors, an online TSDF map, and goal-level and motion-level primitives. Without per-task training it reaches a 0.5485 Q-score and 42.00% success on 100 BEHAVIOR-1K tasks, against 0.4572 and 26.00% for RoboHarness V2, and averages 70.5 on 37 RobotAgentBench tasks.
+
+- **[RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/abs/2612.15093)**  
+  University of Illinois Urbana-Champaign · *Preprint* · 2026-12-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.15093)] [[Project](https://robolive-latent2target.github.io)]  
+  Latent2Target uses a lightweight probe on a frozen VLM's attention maps to read continuous action targets, running 17 times faster than decoded boxes. RoboLive has the VLM compose motion blocks, run by a multi-rate harness with 20 Hz control. On LIBERO-PRO without pausing the simulator, it succeeds 6 times faster than the strongest robot-use agent baseline. It transfers zero-shot to a real robot.
 
 - **[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)**  
   Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, et al. · *Preprint* · 2026-12-08 · `📝 preprint`  
