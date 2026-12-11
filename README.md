@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-230-blue)
+![Entries](https://img.shields.io/badge/entries-236-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,27 +18,27 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-11** · [PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324) (Data & Environments)
+- **2026-12-11** · [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072) (Methods)
+- **2026-12-11** · [CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies](https://arxiv.org/abs/2612.16912) (Methods)
+- **2026-12-11** · [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172) (Methods)
+- **2026-12-11** · [FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources](https://arxiv.org/abs/2612.16809) (Methods)
+- **2026-12-11** · [dorobot-org/arp-sdk](https://github.com/dorobot-org/arp-sdk) (Data & Environments)
 - **2026-12-10** · [RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/abs/2612.15093) (Methods)
 - **2026-12-10** · [OmniSyntax: Code as a Unified Multimodal Representation for Agents](https://arxiv.org/abs/2612.15424) (Methods)
 - **2026-12-10** · [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470) (Methods)
 - **2026-12-10** · [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352) (Benchmarks)
 - **2026-12-10** · [RoboVerify: A Self-Verification Harness for Agentic Robotics](https://github.com/roboverify/roboverify) (Methods)
 - **2026-12-09** · [Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682) (Methods)
-- **2026-12-09** · [Dataset as Policy: Generalizing Dexterity through Agentic Composition](https://arxiv.org/abs/2612.14378) (Force & Physics Grounding)
-- **2026-12-09** · [The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real](https://arxiv.org/abs/2612.14294) (Data & Environments)
-- **2026-12-09** · [MobileRUA: An Agent Framework for Household Mobile Manipulation](https://arxiv.org/abs/2612.14377) (Methods)
-- **2026-12-09** · [CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs](https://arxiv.org/abs/2612.13899) (Benchmarks)
-- **2026-12-09** · [Agentic Progress Estimation for Robotic Tasks](https://arxiv.org/abs/2612.13848) (Methods)
-- **2026-12-08** · [Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (151)
+- [🛠️ Methods](#-methods) (155)
   - [In-Context Manipulation](#in-context-manipulation) (6)
   - [Force & Physics Grounding](#force--physics-grounding) (10)
 - [📏 Benchmarks](#-benchmarks) (40)
-- [🌍 Data & Environments](#-data--environments) (19)
+- [🌍 Data & Environments](#-data--environments) (21)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (7)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -125,7 +125,27 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (135)</b></summary>
+<summary><b>General (139)</b></summary>
+
+- **[From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072)**  
+  Peiyan Li, Tianyi Xia, Yunfan Lou, Yutao Wang et al. · *Preprint* · 2026-12-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.17072)] [[Project](https://robot-opensauce.github.io/)]  
+  OpenSauce separates platform-agnostic task skills, which coding agents distill, from platform-bound environment MCPs. It is tested across eight simulation platforms and two real embodiments. Skills raise mean test success from 30.0% to 89.4% sim-to-real and from 30.0% to 94.4% real-to-real. Cross-platform success is 100%, against at most 61.3% for VLA and world action models.
+
+- **[CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies](https://arxiv.org/abs/2612.16912)**  
+  The University of Sydney · *Preprint* · 2026-12-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.16912)] [[Project](https://123qwedsa123.github.io/CodeScaff/)]  
+  Programs written by a coding agent act as temporary scaffolds for an RL teacher. The teacher imitates a program action only when the critic predicts a higher return, and a visuomotor student is then distilled from it. Across ten simulated tasks under physical randomization, teachers reach 95.9% mean success, against 21.9% for the original programs. The students are deployed zero-shot on a mobile bimanual robot.
+
+- **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**  
+  DAGroup, Peking University; NVIDIA; Magenta Labs, Impossible Inc. · *Preprint* · 2026-12-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.17172)] [[Project](https://dagroup-pku.github.io/PyRUA-Lean/coder/)]  
+  Residual Contextual Reasoning replaces standalone reasoning with line-level annotations on executable code actions. It is used to train an open 27B robot-use agent in simulation with distillation and RL. The agent uses 18-45x fewer tokens than a reasoning agent of the same size, at about 1 s per turn. It reaches 57.1% on RoboTwin 2.0, 3.8x the strongest VLA or world action model, and runs zero-shot on a dual-arm Franka.
+
+- **[FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources](https://arxiv.org/abs/2612.16809)**  
+  Rabea Rogge, Ahmed Abdelgayed, Erik Liu, Markus Fossdal et al. · *Preprint* · 2026-12-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.16809)]  
+  A two-layer architecture. A coordination layer merges vehicle states and sensor data into one fleet representation. A retrieval-augmented layer of LLM agents proposes missions and checks them with signal temporal logic verification. It was evaluated in a two-week ocean field campaign in Frohavet, Norway, with six vehicles of three types.
 
 - **[Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682)**  
   NTU, ACE Robotics, CUHK · *Preprint* · 2026-12-09 · `📝 preprint`  
@@ -1112,7 +1132,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Resources for agentic robots.*
 
 <details>
-<summary><b>19 entries</b></summary>
+<summary><b>21 entries</b></summary>
+
+- **[PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324)**  
+  Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han et al. · *Preprint* · 2026-12-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.17324)]  
+  From online procedural guides, a coding agent writes the simulation scene, subgoals with safety constraints, and interaction rules. It revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. Over 90% of environments are physically valid, and the method yields PhysHow-Studio, 500 environments. Frontier agentic policies reach at most 28.9%. Practice raises success on unseen tasks from 25.0% to 37.5%.
+
+- **[dorobot-org/arp-sdk](https://github.com/dorobot-org/arp-sdk)**  
+  dorobot-org · *GitHub* · 2026-12-10 · `💻 code / results`  
+  [[Code](https://github.com/dorobot-org/arp-sdk)] ![GitHub stars](https://img.shields.io/github/stars/dorobot-org/arp-sdk?style=social)  
+  Experimental prototype of the Agentic Robot Protocol (ARP). It provides a Rust/Python execution SDK and fail-closed robot-gateway, MCP adapter and WebSocket adapter services for mobile bases and robot arms. Demos cover Isaac Sim, AgiBot X2/A2, Unitree G1, SO-101 and ReBot B601-RS. Its wire contracts are working drafts that may change.
 
 - **[The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real](https://arxiv.org/abs/2612.14294)**  
   Sookwan Han, Junsu Kim, Sihun Lim, Hoseung Choi, et al. · *Preprint* · 2026-12-09 · `📝 preprint`  
