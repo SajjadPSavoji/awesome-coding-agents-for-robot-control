@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-236-blue)
+![Entries](https://img.shields.io/badge/entries-237-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-13** · [What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?](https://arxiv.org/abs/2612.17522) (Agents vs Trained Policies)
 - **2026-12-11** · [PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324) (Data & Environments)
 - **2026-12-11** · [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072) (Methods)
 - **2026-12-11** · [CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies](https://arxiv.org/abs/2612.16912) (Methods)
@@ -29,7 +30,6 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-10** · [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470) (Methods)
 - **2026-12-10** · [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352) (Benchmarks)
 - **2026-12-10** · [RoboVerify: A Self-Verification Harness for Agentic Robotics](https://github.com/roboverify/roboverify) (Methods)
-- **2026-12-09** · [Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682) (Methods)
 
 ## Contents
 
@@ -39,7 +39,7 @@ Robot control by frontier coding or agentic models that write code, call percept
   - [Force & Physics Grounding](#force--physics-grounding) (10)
 - [📏 Benchmarks](#-benchmarks) (40)
 - [🌍 Data & Environments](#-data--environments) (21)
-- [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (7)
+- [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (8)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -1246,7 +1246,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Head-to-head studies.*
 
 <details>
-<summary><b>7 entries</b></summary>
+<summary><b>8 entries</b></summary>
+
+- **[What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?](https://arxiv.org/abs/2612.17522)**  
+  StarVLA Community · *Preprint* · 2026-12-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.17522)] [[Code](https://github.com/starVLA/starRoboEval)] [[Project](https://starvla.github.io/blogs/starRoboEval/)]  
+  starRoboEval runs each simulation benchmark as a service on a separate host. The agent receives instructions, camera images and robot state. The GPT-6-Astra policy, with one prompt and no tuning, was tested on 14 benchmarks. It scored below the published reference on 11 of 12, including 34.5% vs 99.9% on LIBERO. On VLN-CE it reached 84.2% (314 of 373 routes).
 
 - **[Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations](https://arxiv.org/abs/2611.40331)**  
   Columbia University, University of Illinois Urbana-Champaign · *Preprint* · 2026-11-30 · `📝 preprint`  
