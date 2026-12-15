@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-242-blue)
+![Entries](https://img.shields.io/badge/entries-256-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,28 +18,28 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
-- **2026-12-14** · [DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills](https://arxiv.org/abs/2612.19550) (Methods)
-- **2026-12-14** · [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](https://arxiv.org/abs/2612.18668) (Methods)
-- **2026-12-14** · [Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627) (Methods)
-- **2026-12-14** · [Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice](https://arxiv.org/abs/2612.18043) (Methods)
-- **2026-12-14** · [mll-lab-nu/embodied-first-exam-realrobot](https://github.com/mll-lab-nu/embodied-first-exam-realrobot) (Benchmarks)
-- **2026-12-13** · [What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?](https://arxiv.org/abs/2612.17522) (Agents vs Trained Policies)
-- **2026-12-11** · [PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324) (Data & Environments)
-- **2026-12-11** · [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072) (Methods)
-- **2026-12-11** · [CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies](https://arxiv.org/abs/2612.16912) (Methods)
-- **2026-12-11** · [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172) (Methods)
-- **2026-12-11** · [FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources](https://arxiv.org/abs/2612.16809) (Methods)
-- **2026-12-11** · [dorobot-org/arp-sdk](https://github.com/dorobot-org/arp-sdk) (Data & Environments)
+- **2026-12-15** · [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959) (Methods)
+- **2026-12-15** · [Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment](https://arxiv.org/abs/2612.22941) (Agents vs Trained Policies)
+- **2026-12-15** · [Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation](https://arxiv.org/abs/2612.22108) (Force & Physics Grounding)
+- **2026-12-15** · [InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation](https://arxiv.org/abs/2612.21930) (Data & Environments)
+- **2026-12-15** · [Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954) (Methods)
+- **2026-12-15** · [PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation](https://arxiv.org/abs/2612.22936) (Methods)
+- **2026-12-15** · [Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents](https://arxiv.org/abs/2612.22791) (Methods)
+- **2026-12-15** · [Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System](https://arxiv.org/abs/2612.22178) (Methods)
+- **2026-12-15** · [Emerge-ICL: A Unified Interaction Context for Robot Use Agent System](https://arxiv.org/abs/2612.22199) (In-Context Manipulation)
+- **2026-12-15** · [Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents](https://arxiv.org/abs/2612.21840) (Agents vs Trained Policies)
+- **2026-12-15** · [AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](https://arxiv.org/abs/2612.20951) (Methods)
+- **2026-12-15** · [RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching](https://arxiv.org/abs/2612.20904) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (159)
-  - [In-Context Manipulation](#in-context-manipulation) (6)
-  - [Force & Physics Grounding](#force--physics-grounding) (10)
+- [🛠️ Methods](#-methods) (170)
+  - [In-Context Manipulation](#in-context-manipulation) (8)
+  - [Force & Physics Grounding](#force--physics-grounding) (11)
 - [📏 Benchmarks](#-benchmarks) (41)
-- [🌍 Data & Environments](#-data--environments) (21)
-- [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (8)
+- [🌍 Data & Environments](#-data--environments) (22)
+- [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (10)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -125,7 +125,47 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (143)</b></summary>
+<summary><b>General (151)</b></summary>
+
+- **[AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959)**  
+  Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.22959)]  
+  An LLM planner splits a task into atomic actions. Each atom runs on an analytic primitive or a frozen VLA, and an LLM agent is called only to recover from failures. It raises frozen π0.5 by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0. It matches Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens.
+
+- **[Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954)**  
+  Wenxuan Hu, Zhiguo Zeng · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.22954)]  
+  A planner (System 2) sends object and target identities and offsets to a frozen VLA wrapped in a test-time kinematic re-anchoring layer. On LIBERO-PRO position shifts of 7-28 cm, pi0.5 rises from 335 to 713 of 750 scenes with synthesized views. On an agentic harness's scenes, a two-call harness solves 10 of a step-by-step planner's 17 at a twentieth of its LLM cost.
+
+- **[PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation](https://arxiv.org/abs/2612.22936)**  
+  Yuanzhe Ni, Zhangzheng Tu, Yao Mu · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.22936)]  
+  PRIORA is a robot-use-agent harness around an MLLM. Motion proposals from an action foundation model serve as executable trajectories and as material for the agent's own action reasoning. The agent uses tools and skills to retain, refine or replace proposals. With GPT-6.3 Astra and WALL-OSS 1.0 Lite, PRIORA-Full averages 85.28% across RoboDojo's five capability dimensions.
+
+- **[Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents](https://arxiv.org/abs/2612.22791)**  
+  Xiaojun Wu, Cehao Yang, Chengjin Xu, Jia Li, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.22791)] [[Code](https://github.com/DataArcTech/Bayesian-RUA)] ![GitHub stars](https://img.shields.io/github/stars/DataArcTech/Bayesian-RUA?style=social)  
+  A model-agnostic epistemic control layer for robot-use agents. Phase 1 adds depth calibration, failure tracking, Bayesian experimental design and GP-UCB grasp search without training. Phase 2 is optional post-training. Across 1,992 paired simulation episodes on LIBERO-PRO and RoboCasa 365, it raises 27B-RL Hard-Drift success from 45.8% to 79.2%.
+
+- **[Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System](https://arxiv.org/abs/2612.22178)**  
+  Peixuan Song, Qingchi Yu, Yezhen Wang, Ruping Chen, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.22178)]  
+  Skill4Harness is a robot-use-agent system that organizes capabilities into callable skill-specific harnesses, each backed by a dedicated VLA expert. A main agent decomposes the task and invokes the experts. Skill segments collected during rollouts are used to update the experts. It is evaluated in simulation (LIBERO, LIBERO-Plus, RoboDojo) and on real robots.
+
+- **[AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](https://arxiv.org/abs/2612.20951)**  
+  Zixuan Liu, Mingkai Jia, Ziyue Zhu, Lizhi Bi, et al. · *Preprint* · 2026-12-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.20951)]  
+  VLM-based coding agents generate candidate policy scripts, run them on training instances, and revise the code from execution feedback, with web search and collaboration. The frozen closed-loop code policies are tested on held-out instances of five tasks. These are dexterous grasping, bimanual lifting, in-hand manipulation, and two humanoid control tasks. Some tasks are also tested on real robots.
+
+- **[RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching](https://arxiv.org/abs/2612.20904)**  
+  Wonjun Jo, Yohan Park, Nam Hyeon-Woo, In So Kweon, et al. · *Preprint* · 2026-12-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.20904)] [[Project](https://rtgr-robot.github.io/)]  
+  An agentic framework in which a coding agent requests kinesthetic teaching for failed task segments after repeated planning refusals. It converts the measured robot motion into callable skill functions that are validated and stored for reuse. Real-world experiments show improved task success under physical constraints and reuse across novel placements and objects.
+
+- **[Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks](https://arxiv.org/abs/2612.20497)**  
+  Lei Zhang · *Preprint* · 2026-12-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.20497)]  
+  A training-free robot-use-agent harness that runs four navigation behaviors on one frozen VLM (DeepSeek-V4.1-Flash) over an MCP tool server and a persistent scene atlas. Zero-shot, it reaches 63.0% SR / 40.2 SPL on R2R-CE OpenNav-100 and 58.0% SR / 24.8 SPL on 100 MP3D ObjectNav episodes under a custom subset protocol.
 
 - **[DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills](https://arxiv.org/abs/2612.19550)**  
   Xin Chen, Bohang He, Tianyu Huang, Zipeng Ye, et al. · *Preprint* · 2026-12-12 · `📝 preprint`  
@@ -847,7 +887,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="in-context-manipulation"></a>
 
 <details>
-<summary><b>In-Context Manipulation (6)</b></summary>
+<summary><b>In-Context Manipulation (8)</b></summary>
+
+- **[Emerge-ICL: A Unified Interaction Context for Robot Use Agent System](https://arxiv.org/abs/2612.22199)**  
+  Ziyang Chen, Longfei Li, Fan Du, Qingchi Yu, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.22199)]  
+  RUA-ICL records observations, proposed and executed actions, and outcomes in a unified interaction context. A multimodal agent reviews a trajectory preview drawn on the image, then chooses how much to execute or corrects locally. Both the agent and the VLA stay frozen. On ten RoboDojo tasks it reaches a mean progress score of 69.90 versus 62.60 for GPT-as-Policy Hybrid, and 98.3% success over 2,000 LIBERO episodes.
+
+- **[Self-Shot In-Context Learning for Robot-Use Agents](https://arxiv.org/abs/2612.20074)**  
+  Qihao Zhao, Zeyang Guan, Yangyu Huang, Yalun Dai, et al. · *Preprint* · 2026-12-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.20074)] [[Code](https://github.com/ai-nuts/self-shot-code)] [[Project](https://ai-nuts.github.io/self-shot/)] ![GitHub stars](https://img.shields.io/github/stars/ai-nuts/self-shot-code?style=social)  
+  Self-Shot starts without a demonstration and alternates between execution and review. It builds its own in-context demonstration from gripper interactions, with no expert data, reward or weight updates. With GPT-6.2 Astra (medium) on all 42 RoboDojo tasks, it raises the mean progress score of zero-shot RoboICL from 40.9 to 53.8.
 
 - **[Robots Should Not Start Over](https://arxiv.org/abs/2612.05284)**  
   Zeyu Lou, Yanhong Zeng, Shaohan Yu, Yong Wang et al. · *Preprint* · 2026-12-03 · `📝 preprint`  
@@ -884,7 +934,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="force--physics-grounding"></a>
 
 <details>
-<summary><b>Force & Physics Grounding (10)</b></summary>
+<summary><b>Force & Physics Grounding (11)</b></summary>
+
+- **[Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation](https://arxiv.org/abs/2612.22108)**  
+  Dexmal · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.22108)] [[Code](https://github.com/dexmal/Auto-Insert)] ![GitHub stars](https://img.shields.io/github/stars/dexmal/Auto-Insert?style=social)  
+  A coding-agent Code-as-Policies framework that uses only proven methods and only calibrated data. With Codex (gpt-6-astra), unseen success on simulated brick assembly rises from 6/10 to 10/10 in 58% less active time. Flexible-connector insertion rises from 0/10 to 4/10 in 75% fewer rollouts. Controllers are also synthesized on a physical Dexmal Mint arm.
 
 - **[Dataset as Policy: Generalizing Dexterity through Agentic Composition](https://arxiv.org/abs/2612.14378)**  
   Sharpa Robotics, Nanyang Technological University · *Preprint* · 2026-12-09 · `📝 preprint`  
@@ -1157,7 +1212,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Resources for agentic robots.*
 
 <details>
-<summary><b>21 entries</b></summary>
+<summary><b>22 entries</b></summary>
+
+- **[InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation](https://arxiv.org/abs/2612.21930)**  
+  InSpatio Team, Bo Xu, Buqing Nie, Chupeng Liu, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.21930)]  
+  An open-source real-to-sim-to-real system that builds calibrated workcell twins and physics-checked assets. Simulated demonstrations train VLA and world action models, while coding agents write and verify training-free control policies in simulation. All three paradigms are deployed on a real dual-arm robot without real demonstrations. It releases a library of over 1,000 supermarket product assets.
 
 - **[PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324)**  
   Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han et al. · *Preprint* · 2026-12-10 · `📝 preprint`  
@@ -1271,7 +1331,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Head-to-head studies.*
 
 <details>
-<summary><b>8 entries</b></summary>
+<summary><b>10 entries</b></summary>
+
+- **[Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment](https://arxiv.org/abs/2612.22941)**  
+  Manyuan Zhang, Pingrui Zhang, Jinjia Lin, Guanglu Wan, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.22941)] [[Code](https://github.com/manyuan97/spar)] ![GitHub stars](https://img.shields.io/github/stars/manyuan97/spar?style=social)  
+  SPAR trains a VLM from Qwen3.5-9B as a native robot-use agent. The stages are continual pre-training, multi-task co-SFT, multi-turn agentic RL, and edge deployment. SPAR-9B reaches 99.55% on LIBERO (zero-CoT) and 80.25% on OOD LIBERO-Pro (+27.0 pp over pi_0.5). It scores 12.27% on dual-arm RoboDojo and runs at 92.0 ms/step on one RTX 5090D.
+
+- **[Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents](https://arxiv.org/abs/2612.21840)**  
+  Dengming Zhang, Jun-Tao Tang, Kengyi Wang, Xiru Hu, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.21840)]  
+  TurboRUA scales down tool-free robot-use agents using SFT on teacher, expert and student trajectories, online RL with progress and efficiency signals, and test-time context management. The 4B model uses 344 A100 GPU-hours and reaches 74.7% on LIBERO, against 74.4% for 27B PEAR, while running 3.6x faster on a single consumer GPU. It also compares tool-free with tool-augmented agents.
 
 - **[What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?](https://arxiv.org/abs/2612.17522)**  
   StarVLA Community · *Preprint* · 2026-12-10 · `📝 preprint`  
