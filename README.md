@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-237-blue)
+![Entries](https://img.shields.io/badge/entries-242-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-14** · [DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills](https://arxiv.org/abs/2612.19550) (Methods)
+- **2026-12-14** · [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](https://arxiv.org/abs/2612.18668) (Methods)
+- **2026-12-14** · [Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627) (Methods)
+- **2026-12-14** · [Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice](https://arxiv.org/abs/2612.18043) (Methods)
+- **2026-12-14** · [mll-lab-nu/embodied-first-exam-realrobot](https://github.com/mll-lab-nu/embodied-first-exam-realrobot) (Benchmarks)
 - **2026-12-13** · [What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?](https://arxiv.org/abs/2612.17522) (Agents vs Trained Policies)
 - **2026-12-11** · [PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324) (Data & Environments)
 - **2026-12-11** · [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072) (Methods)
@@ -25,19 +30,14 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-11** · [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172) (Methods)
 - **2026-12-11** · [FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources](https://arxiv.org/abs/2612.16809) (Methods)
 - **2026-12-11** · [dorobot-org/arp-sdk](https://github.com/dorobot-org/arp-sdk) (Data & Environments)
-- **2026-12-10** · [RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/abs/2612.15093) (Methods)
-- **2026-12-10** · [OmniSyntax: Code as a Unified Multimodal Representation for Agents](https://arxiv.org/abs/2612.15424) (Methods)
-- **2026-12-10** · [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470) (Methods)
-- **2026-12-10** · [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352) (Benchmarks)
-- **2026-12-10** · [RoboVerify: A Self-Verification Harness for Agentic Robotics](https://github.com/roboverify/roboverify) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (155)
+- [🛠️ Methods](#-methods) (159)
   - [In-Context Manipulation](#in-context-manipulation) (6)
   - [Force & Physics Grounding](#force--physics-grounding) (10)
-- [📏 Benchmarks](#-benchmarks) (40)
+- [📏 Benchmarks](#-benchmarks) (41)
 - [🌍 Data & Environments](#-data--environments) (21)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (8)
 - [Legend](#legend)
@@ -125,7 +125,27 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (139)</b></summary>
+<summary><b>General (143)</b></summary>
+
+- **[DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills](https://arxiv.org/abs/2612.19550)**  
+  Xin Chen, Bohang He, Tianyu Huang, Zipeng Ye, et al. · *Preprint* · 2026-12-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.19550)]  
+  Initializes a robot program from one teleoperated demonstration in a reconstructed simulator. A coding agent revises it across layouts, first with ground-truth poses and then RGB-D. The vision-only program succeeds on 96% of held-out letter layouts. Distilled skills raise an online agent's success from 25% to 70%.
+
+- **[Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](https://arxiv.org/abs/2612.18668)**  
+  Thinker Team, Peng Gao, Jichao Jiao, Wenhao Li, et al. · *Preprint* · 2026-12-11 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.18668)]  
+  Agentic robot harness with a three-system architecture: a reasoning agent (S2), a heterogeneous skill library (S1) and a real-time controller (S0). A dual-loop mechanism refines task strategies (Harness RSI) and the underlying models (Policy RSI). Evaluated on RoboDojo, RoboColiseum, DexJoCo and a UBTECH humanoid.
+
+- **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)**  
+  Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, et al. · *Preprint* · 2026-12-11 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.18627)]  
+  Studies the agent-robot interface between a VLM and robot hardware and identifies a Minimal-Complete interface. Lento 1.0 is an open-weight robot-use agent trained by closed-loop SFT on 6.6k simulated trajectories. It reaches 0.89s network-excluded real-world latency, over 10x faster than GPT-6 Astra, on eight simulation benchmarks and three physical robots.
+
+- **[Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice](https://arxiv.org/abs/2612.18043)**  
+  Zhiling Chen, Jingzhan Ge, Guanxiang Jing, Ruimin Chen, et al. · *Preprint* · 2026-12-11 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.18043)]  
+  RePract is a real-to-sim-to-real framework. Independent coding agents refine recovery programs from simulated failure states, and a practice generator adapts using deployment failures. It reaches 71.7% sim-to-sim success across six assembly tasks versus 52.3% for the strongest baseline. Real robots: 8/10 on Gear Mesh Insertion, 10/10 on Dual-Shaft Cover Assembly.
 
 - **[From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072)**  
   Peiyan Li, Tianyi Xia, Yunfan Lou, Yutao Wang et al. · *Preprint* · 2026-12-10 · `📝 preprint`  
@@ -923,7 +943,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>40 entries</b></summary>
+<summary><b>41 entries</b></summary>
 
 - **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)**  
   Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, et al. · *Preprint* · 2026-12-09 · `💻 code / results`  
@@ -1014,6 +1034,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Massachusetts Institute of Technology · *Preprint* · 2026-11-18 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.23855)] [[Code](https://github.com/ghadinehme/RoboBuilder)] [[Project](https://ghadinehme.com/robobuilder.github.io/)] ![GitHub stars](https://img.shields.io/github/stars/ghadinehme/RoboBuilder?style=social)  
   Benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a 3D-printed part. Designs passing in simulation are built and tested physically. Four frontier coding agents, ten obstacles: 66% of simulated passes hold in the real world; shown a video of a real failure, agents remove 72% of level-1 and level-2 failures.
+
+- **[mll-lab-nu/embodied-first-exam-realrobot](https://github.com/mll-lab-nu/embodied-first-exam-realrobot)**  
+  mll-lab-nu · *GitHub* · 2026-11-14 · `💻 code / results`  
+  [[Code](https://github.com/mll-lab-nu/embodied-first-exam-realrobot)] ![GitHub stars](https://img.shields.io/github/stars/mll-lab-nu/embodied-first-exam-realrobot?style=social)  
+  Protocol and SOP-backed tasks for evaluating AI coding agents such as Claude Code and Codex on real robots. Within a time limit the agent writes a program and controls the robot through an HTTP API (eai-standard/3.0). Labs supply one robot driver file. The same tasks run in simulation in Embodied First Exam.
 
 - **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)**  
   Qinfeng Zhu, Weiguang Zhao, Ke Sun, Xihao Guo, et al. · *Preprint* · 2026-11-10 · `📝 preprint`  
