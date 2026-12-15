@@ -234,7 +234,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)**  
   Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, et al. · *Preprint* · 2026-12-08 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.13193)] [[Project](https://robota-ai.github.io/robota-rsi/)]  
+  [[Paper](https://arxiv.org/abs/2612.13193)] [[Code](https://github.com/robota-ai/robota)] [[Project](https://robota-ai.github.io/robota-rsi/)] ![GitHub stars](https://img.shields.io/github/stars/robota-ai/robota?style=social)  
   Coding agents revise harness instructions and executable tools from execution feedback with fixed model weights, through pre-training, consolidation and post-training. On 34 RoboDojo configurations, Robota-Harness raises Opus 5.5 success from 9.1% to 49.4%. Includes real dual-arm transfer.
 
 - **[Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448)**  
@@ -319,7 +319,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**  
   Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov, Aleksei Staroverov et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.02290)] [[Project](https://gigaevo-robotics.github.io)]  
+  [[Paper](https://arxiv.org/abs/2612.02290)] [[Code](https://github.com/CognitiveAISystems/GigaEvo-Robotics)] [[Project](https://gigaevo-robotics.github.io)] ![GitHub stars](https://img.shields.io/github/stars/CognitiveAISystems/GigaEvo-Robotics?style=social)  
   An agentic evolutionary framework that combines coding agents, rollout-driven program refinement and quality-diversity search to evolve robot controllers, then distills them into a persistent skill library. Reports a mean Q-score of 0.689 on 14 BEHAVIOR-1K tasks, 98.36% success on 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original.
 
 - **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)**  
@@ -1221,7 +1221,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324)**  
   Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han et al. · *Preprint* · 2026-12-10 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.17324)]  
+  [[Paper](https://arxiv.org/abs/2612.17324)] [[Code](https://github.com/PhysHow/PhysHow)] ![GitHub stars](https://img.shields.io/github/stars/PhysHow/PhysHow?style=social)  
   From online procedural guides, a coding agent writes the simulation scene, subgoals with safety constraints, and interaction rules. It revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. Over 90% of environments are physically valid, and the method yields PhysHow-Studio, 500 environments. Frontier agentic policies reach at most 28.9%. Practice raises success on unseen tasks from 25.0% to 37.5%.
 
 - **[dorobot-org/arp-sdk](https://github.com/dorobot-org/arp-sdk)**  
