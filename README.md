@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-256-blue)
+![Entries](https://img.shields.io/badge/entries-257-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -28,13 +28,13 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-15** · [Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System](https://arxiv.org/abs/2612.22178) (Methods)
 - **2026-12-15** · [Emerge-ICL: A Unified Interaction Context for Robot Use Agent System](https://arxiv.org/abs/2612.22199) (In-Context Manipulation)
 - **2026-12-15** · [Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents](https://arxiv.org/abs/2612.21840) (Agents vs Trained Policies)
+- **2026-12-15** · [AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://arxiv.org/abs/2612.23116) (Methods)
 - **2026-12-15** · [AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](https://arxiv.org/abs/2612.20951) (Methods)
-- **2026-12-15** · [RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching](https://arxiv.org/abs/2612.20904) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (170)
+- [🛠️ Methods](#-methods) (171)
   - [In-Context Manipulation](#in-context-manipulation) (8)
   - [Force & Physics Grounding](#force--physics-grounding) (11)
 - [📏 Benchmarks](#-benchmarks) (41)
@@ -125,7 +125,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (151)</b></summary>
+<summary><b>General (152)</b></summary>
 
 - **[AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959)**  
   Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
@@ -151,6 +151,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Peixuan Song, Qingchi Yu, Yezhen Wang, Ruping Chen, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.22178)]  
   Skill4Harness is a robot-use-agent system that organizes capabilities into callable skill-specific harnesses, each backed by a dedicated VLA expert. A main agent decomposes the task and invokes the experts. Skill segments collected during rollouts are used to update the experts. It is evaluated in simulation (LIBERO, LIBERO-Plus, RoboDojo) and on real robots.
+
+- **[AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://arxiv.org/abs/2612.23116)**  
+  University of California, Berkeley · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.23116)]  
+  Agentic framework that designs a single-actuator parallel-jaw gripper mechanism and its closed-loop control code from a task description. It uses a harness with 28 parametric mechanisms, CAD components, physics simulation and mechanical verification, and traces failures to causes. In preliminary simulation it completes all six tasks. Stock fingers succeed only on Ethernet cable unplugging, where throughput improves 446%. Finite-element-guided revisions cut peak stress by a median of 91%. A physical robot demo is included.
 
 - **[AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](https://arxiv.org/abs/2612.20951)**  
   Zixuan Liu, Mingkai Jia, Ziyue Zhu, Lizhi Bi, et al. · *Preprint* · 2026-12-13 · `📝 preprint`  
