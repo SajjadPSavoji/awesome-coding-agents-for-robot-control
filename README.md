@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-257-blue)
+![Entries](https://img.shields.io/badge/entries-259-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-16** · [BART: A Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit) (Methods)
+- **2026-12-16** · [RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](https://arxiv.org/abs/2612.24939) (Methods)
 - **2026-12-15** · [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959) (Methods)
 - **2026-12-15** · [Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment](https://arxiv.org/abs/2612.22941) (Agents vs Trained Policies)
 - **2026-12-15** · [Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation](https://arxiv.org/abs/2612.22108) (Force & Physics Grounding)
@@ -28,13 +30,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-15** · [Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System](https://arxiv.org/abs/2612.22178) (Methods)
 - **2026-12-15** · [Emerge-ICL: A Unified Interaction Context for Robot Use Agent System](https://arxiv.org/abs/2612.22199) (In-Context Manipulation)
 - **2026-12-15** · [Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents](https://arxiv.org/abs/2612.21840) (Agents vs Trained Policies)
-- **2026-12-15** · [AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://arxiv.org/abs/2612.23116) (Methods)
-- **2026-12-15** · [AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](https://arxiv.org/abs/2612.20951) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (171)
+- [🛠️ Methods](#-methods) (173)
   - [In-Context Manipulation](#in-context-manipulation) (8)
   - [Force & Physics Grounding](#force--physics-grounding) (11)
 - [📏 Benchmarks](#-benchmarks) (41)
@@ -125,7 +125,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (152)</b></summary>
+<summary><b>General (154)</b></summary>
+
+- **[BART: A Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit)**  
+  BerkeleyAutomation · *GitHub* · 2026-12-16 · `💻 code / results`  
+  [[Code](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit)] ![GitHub stars](https://img.shields.io/github/stars/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit?style=social)  
+  Toolkit that a coding agent sets up from AGENTS.md. It links modules for real-to-sim (RoboSimStudio), code generation (Graph-as-Policy), self-improvement (ARISE, shown rising from 24.7% to 95.0% over 36 policy versions), data curation, gripper design and benchmarking (VABAR, six task classes).
+
+- **[RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](https://arxiv.org/abs/2612.24939)**  
+  Northwestern University · *Preprint* · 2026-12-15 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.24939)]  
+  Multi-agent framework that reconstructs observed scenes into physical sandboxes where a robot rehearses a program, predicts the outcome and gets feedback before acting. On eight long-horizon tasks it reaches 75% task success versus 40% for the strongest baseline. On ManiGuard it reaches 68.3% safe success versus 11.7% for the best fine-tuned policy.
 
 - **[AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959)**  
   Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
