@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-260-blue)
+![Entries](https://img.shields.io/badge/entries-263-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-17** · [Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](https://arxiv.org/abs/2612.26639) (Methods)
+- **2026-12-17** · [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114) (Data & Environments)
+- **2026-12-17** · [XR-Harness: Unified Embodiment Primitives for Physical Foundation Models](https://arxiv.org/abs/2612.26417) (Methods)
 - **2026-12-16** · [BART: A Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit) (Methods)
 - **2026-12-16** · [RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](https://arxiv.org/abs/2612.24939) (Methods)
 - **2026-12-16** · [autonomous-ai/physical-ai](https://github.com/autonomous-ai/physical-ai) (Methods)
@@ -27,18 +30,15 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-15** · [InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation](https://arxiv.org/abs/2612.21930) (Data & Environments)
 - **2026-12-15** · [Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954) (Methods)
 - **2026-12-15** · [PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation](https://arxiv.org/abs/2612.22936) (Methods)
-- **2026-12-15** · [Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents](https://arxiv.org/abs/2612.22791) (Methods)
-- **2026-12-15** · [Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System](https://arxiv.org/abs/2612.22178) (Methods)
-- **2026-12-15** · [Emerge-ICL: A Unified Interaction Context for Robot Use Agent System](https://arxiv.org/abs/2612.22199) (In-Context Manipulation)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (174)
+- [🛠️ Methods](#-methods) (176)
   - [In-Context Manipulation](#in-context-manipulation) (8)
   - [Force & Physics Grounding](#force--physics-grounding) (11)
 - [📏 Benchmarks](#-benchmarks) (41)
-- [🌍 Data & Environments](#-data--environments) (22)
+- [🌍 Data & Environments](#-data--environments) (23)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (10)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -125,12 +125,22 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (155)</b></summary>
+<summary><b>General (157)</b></summary>
 
 - **[BART: A Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit)**  
   BerkeleyAutomation · *GitHub* · 2026-12-16 · `💻 code / results`  
   [[Code](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit)] ![GitHub stars](https://img.shields.io/github/stars/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit?style=social)  
   Toolkit that a coding agent sets up from AGENTS.md. It links modules for real-to-sim (RoboSimStudio), code generation (Graph-as-Policy), self-improvement (ARISE, shown rising from 24.7% to 95.0% over 36 policy versions), data curation, gripper design and benchmarking (VABAR, six task classes).
+
+- **[Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](https://arxiv.org/abs/2612.26639)**  
+  Chaser Robotics · *Preprint* · 2026-12-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.26639)]  
+  Represents robot tasks as nested statecharts of pre-compiled parametric code-as-policies built from a shared skill library. Coding agents iterate them offline in a real2sim2real digital twin. On a real mobile manipulator, one program does 240 pick-and-places per hour at a shelf. A 19-subtask table-setting task runs in a kitchen twin.
+
+- **[XR-Harness: Unified Embodiment Primitives for Physical Foundation Models](https://arxiv.org/abs/2612.26417)**  
+  X Square Robot · *Preprint* · 2026-12-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.26417)] [[Code](https://github.com/X-Square-Robot/xr-harness)] [[Project](https://x2robot.com/pages/xr-harness)] ![GitHub stars](https://img.shields.io/github/stars/X-Square-Robot/xr-harness?style=social)  
+  Framework with a Robot Agent Protocol exposing embodiment primitives to VLMs and visuomotor policies, plus an asynchronous runtime for multi-rate reasoning, verification and human intervention. On RoboDojo it scores 75.5 with GPT-6-Astra (69.3% success) and 45.9 with DeepSeek-V4.1-Flash-1214 (37.7% success). Tested across simulators and multi-arm hardware.
 
 - **[RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](https://arxiv.org/abs/2612.24939)**  
   Northwestern University · *Preprint* · 2026-12-15 · `📝 preprint`  
@@ -1232,7 +1242,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Resources for agentic robots.*
 
 <details>
-<summary><b>22 entries</b></summary>
+<summary><b>23 entries</b></summary>
+
+- **[Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114)**  
+  Jin Cao, Wenkun He, Shixun Huang, Haonan Ge, et al. · *Preprint* · 2026-12-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.26114)] [[Project](https://jin-cao-tma.github.io/narcissus/)]  
+  Open-source framework that builds digital twins from robot video and known robot geometry, with rigid and deformable contact physics and real-feedback calibration. An unmodified π0.5 policy runs zero-shot in the twins. A harness-equipped coding agent passes physics and visual checks that the base model fails. Failure-driven rule evolution solves tile assembly in simulation without weight updates.
 
 - **[InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation](https://arxiv.org/abs/2612.21930)**  
   InSpatio Team, Bo Xu, Buqing Nie, Chupeng Liu, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
