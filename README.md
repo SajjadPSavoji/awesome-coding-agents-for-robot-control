@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-263-blue)
+![Entries](https://img.shields.io/badge/entries-267-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,10 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-18** · [HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/abs/2612.29099) (Force & Physics Grounding)
+- **2026-12-18** · [GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?](https://arxiv.org/abs/2612.28344) (Force & Physics Grounding)
+- **2026-12-18** · [Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents](https://arxiv.org/abs/2612.27860) (In-Context Manipulation)
+- **2026-12-18** · [PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072) (Methods)
 - **2026-12-17** · [Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](https://arxiv.org/abs/2612.26639) (Methods)
 - **2026-12-17** · [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114) (Data & Environments)
 - **2026-12-17** · [XR-Harness: Unified Embodiment Primitives for Physical Foundation Models](https://arxiv.org/abs/2612.26417) (Methods)
@@ -26,17 +30,13 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-16** · [autonomous-ai/physical-ai](https://github.com/autonomous-ai/physical-ai) (Methods)
 - **2026-12-15** · [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959) (Methods)
 - **2026-12-15** · [Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment](https://arxiv.org/abs/2612.22941) (Agents vs Trained Policies)
-- **2026-12-15** · [Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation](https://arxiv.org/abs/2612.22108) (Force & Physics Grounding)
-- **2026-12-15** · [InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation](https://arxiv.org/abs/2612.21930) (Data & Environments)
-- **2026-12-15** · [Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954) (Methods)
-- **2026-12-15** · [PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation](https://arxiv.org/abs/2612.22936) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (176)
-  - [In-Context Manipulation](#in-context-manipulation) (8)
-  - [Force & Physics Grounding](#force--physics-grounding) (11)
+- [🛠️ Methods](#-methods) (180)
+  - [In-Context Manipulation](#in-context-manipulation) (9)
+  - [Force & Physics Grounding](#force--physics-grounding) (13)
 - [📏 Benchmarks](#-benchmarks) (41)
 - [🌍 Data & Environments](#-data--environments) (23)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (10)
@@ -125,7 +125,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (157)</b></summary>
+<summary><b>General (158)</b></summary>
+
+- **[PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072)**  
+  National University of Singapore · *Preprint* · 2026-12-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.29072)] [[Code](https://github.com/czg1225/PEAR-Go)] ![GitHub stars](https://img.shields.io/github/stars/czg1225/PEAR-Go?style=social)  
+  Post-training method for robot-use agents built on general-purpose reasoning models. It combines Atomic-Task Training, a Thinking Allowance Reward and Action-aware Context Dropping. On LIBERO it cuts training cost by over 80% and inference token cost by 78%, and raises success from 73.4% to 76.5%. On zero-shot RoboLab success rises from 20.4% to 26.8%.
 
 - **[BART: A Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit)**  
   BerkeleyAutomation · *GitHub* · 2026-12-16 · `💻 code / results`  
@@ -917,7 +922,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="in-context-manipulation"></a>
 
 <details>
-<summary><b>In-Context Manipulation (8)</b></summary>
+<summary><b>In-Context Manipulation (9)</b></summary>
+
+- **[Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents](https://arxiv.org/abs/2612.27860)**  
+  The Hong Kong University of Science and Technology · *Preprint* · 2026-12-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.27860)]  
+  A frozen vision-language model reflects on past observations, actions and outcomes, extracts lessons from successes and failures, and reuses them for later decisions. It also learns in context from video demonstrations. On RoboDojo it improves weighted average task score by 5.8 points over PyRUA-Lean. Video adds 10.15 points after five iterations. Model parameters stay fixed.
 
 - **[Emerge-ICL: A Unified Interaction Context for Robot Use Agent System](https://arxiv.org/abs/2612.22199)**  
   Ziyang Chen, Longfei Li, Fan Du, Qingchi Yu, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
@@ -964,7 +974,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="force--physics-grounding"></a>
 
 <details>
-<summary><b>Force & Physics Grounding (11)</b></summary>
+<summary><b>Force & Physics Grounding (13)</b></summary>
+
+- **[HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/abs/2612.29099)**  
+  ScalaBot · *Preprint* · 2026-12-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.29099)]  
+  WorldRUA models robot embodiment, scene geometry and grasped objects as explicit state in code. It validates trajectories with zero-step dry runs and corrects state through wrist-camera aperture sensing and contact reflexes. It reaches 71.74% on RoboDojo without hints and 74.44% with hints, versus 68.87% for the official leader. It scores 89.7% zero-shot on 126 unseen RoboVoLo tasks.
+
+- **[GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?](https://arxiv.org/abs/2612.28344)**  
+  Sharpa Robotics, Nanyang Technological University · *Preprint* · 2026-12-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.28344)] [[Project](https://oscarhuangwind.github.io/GrimoDex/)]  
+  GrimoDex is a code-as-policy robot-use agent framework for dexterous manipulation. It guides exploration with physical knowledge of each hand and refines policies with tactile feedback. Final policies run as standalone programs without language model calls. It reaches 80.3% success across 26 bimanual tasks and 12 arm-hand configurations in Bench2Dex, ahead of the VLAs, world action models and RUAs on the leaderboard.
 
 - **[Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation](https://arxiv.org/abs/2612.22108)**  
   Dexmal · *Preprint* · 2026-12-14 · `📝 preprint`  
