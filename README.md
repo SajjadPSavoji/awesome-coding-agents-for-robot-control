@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-267-blue)
+![Entries](https://img.shields.io/badge/entries-268-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-19** · [RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://github.com/mll-lab-nu/RoboARC) (Benchmarks)
 - **2026-12-18** · [HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/abs/2612.29099) (Force & Physics Grounding)
 - **2026-12-18** · [GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?](https://arxiv.org/abs/2612.28344) (Force & Physics Grounding)
 - **2026-12-18** · [Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents](https://arxiv.org/abs/2612.27860) (In-Context Manipulation)
@@ -29,7 +30,6 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-16** · [RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](https://arxiv.org/abs/2612.24939) (Methods)
 - **2026-12-16** · [autonomous-ai/physical-ai](https://github.com/autonomous-ai/physical-ai) (Methods)
 - **2026-12-15** · [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959) (Methods)
-- **2026-12-15** · [Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment](https://arxiv.org/abs/2612.22941) (Agents vs Trained Policies)
 
 ## Contents
 
@@ -37,7 +37,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 - [🛠️ Methods](#-methods) (180)
   - [In-Context Manipulation](#in-context-manipulation) (9)
   - [Force & Physics Grounding](#force--physics-grounding) (13)
-- [📏 Benchmarks](#-benchmarks) (41)
+- [📏 Benchmarks](#-benchmarks) (42)
 - [🌍 Data & Environments](#-data--environments) (23)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (10)
 - [Legend](#legend)
@@ -1048,7 +1048,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>41 entries</b></summary>
+<summary><b>42 entries</b></summary>
 
 - **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)**  
   Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, et al. · *Preprint* · 2026-12-09 · `💻 code / results`  
@@ -1199,6 +1199,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Youwei Zhou, Bohan Hou, Yankai Fu, Yaoxu Lyu, et al. · *Preprint* · 2026-10-20 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.28259)]  
   Evaluates GPT-6 Astra in closed-loop manipulation through a lightweight agent framework: depth perception, embodied in-context learning and tactile understanding, then five benchmarks. Scores 26.92% on RoboDojo and 76.0% on RoboTwin 2.0, and 11.1% zero-shot on the new LIBERO-GeoMotion; real-robot tests show precision and latency gaps.
+
+- **[RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://github.com/mll-lab-nu/RoboARC)**  
+  Northwestern University · *GitHub* · 2026-10-19 · `💻 code / results`  
+  [[Code](https://github.com/mll-lab-nu/RoboARC)] ![GitHub stars](https://img.shields.io/github/stars/mll-lab-nu/RoboARC?style=social)  
+  Benchmark of 90 physical-puzzle manipulation tasks under spatial constraints, run on three robots in MuJoCo. Each task has a Privileged and a Standard regime. The release includes benchmark tasks, simulator source, an image recipe and agent runs on Hugging Face. It is a suite of the Embodied First Exam.
 
 - **[Winniechen2002/Embodied-Playground](https://github.com/Winniechen2002/Embodied-Playground)**  
   Winniechen2002 · *GitHub* · 2026-10-16 · `💻 code / results`  
