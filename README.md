@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-271-blue)
+![Entries](https://img.shields.io/badge/entries-274-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-21** · [From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2612.31068) (Methods)
+- **2026-12-21** · [AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles](https://arxiv.org/abs/2612.30173) (Methods)
+- **2026-12-21** · [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) (Methods)
 - **2026-12-20** · [InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980) (Data & Environments)
 - **2026-12-20** · [Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497) (Methods)
 - **2026-12-20** · [mll-lab-nu/embodied-first-exam-realworld](https://github.com/mll-lab-nu/embodied-first-exam-realworld) (Benchmarks)
@@ -27,14 +30,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-18** · [Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents](https://arxiv.org/abs/2612.27860) (In-Context Manipulation)
 - **2026-12-18** · [PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072) (Methods)
 - **2026-12-17** · [Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](https://arxiv.org/abs/2612.26639) (Methods)
-- **2026-12-17** · [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114) (Data & Environments)
-- **2026-12-17** · [XR-Harness: Unified Embodiment Primitives for Physical Foundation Models](https://arxiv.org/abs/2612.26417) (Methods)
-- **2026-12-16** · [BART: A Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (181)
+- [🛠️ Methods](#-methods) (184)
   - [In-Context Manipulation](#in-context-manipulation) (9)
   - [Force & Physics Grounding](#force--physics-grounding) (13)
 - [📏 Benchmarks](#-benchmarks) (43)
@@ -125,7 +125,22 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (159)</b></summary>
+<summary><b>General (162)</b></summary>
+
+- **[From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2612.31068)**  
+  Beihang University; Beijing Institute for General Artificial Intelligence · *Preprint* · 2026-12-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.31068)]  
+  Proposes a persistent agent-robot runtime for tool-using robot-use agents, with shared spatial access, proactive coordination and evidence-backed memory. Across three scenes with eight sequential tasks each, completion rises from 91.7% to 99.2%, with responses cut by 62.3%, tokens by 77.9% and travel by 27.5% versus conventional tool use.
+
+- **[AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles](https://arxiv.org/abs/2612.30173)**  
+  Wei Wang, Xinchen Yu, Junchen Zhu, Chunze Lin, et al. · *Preprint* · 2026-12-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.30173)]  
+  Real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness and five invariants. System 1 handles live speech and safety stops, System 2 manages the role asynchronously. Foundation models are held fixed across comparisons. Reports stable extended on-robot runs, ablations, and a minimal-pair benchmark for proactive social interaction.
+
+- **[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345)**  
+  S-Lab, Nanyang Technological University; ACE Robotics · *Preprint* · 2026-12-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.31345)] [[Project](https://auro-rua.github.io/)]  
+  Robot-use agent built from a VLM with a complementary toolset harness and reflective fine-tuning (ReF²T), which self-trains on mistake-recovery trajectories. Trained in LIBERO simulation, it reaches 80.9% success on all four LIBERO-PRO suites. It generalizes on ManiSkill3 and to real AgileX Piper setups, and runs 5-50× faster than prior methods.
 
 - **[PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072)**  
   National University of Singapore · *Preprint* · 2026-12-17 · `📝 preprint`  
