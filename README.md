@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-268-blue)
+![Entries](https://img.shields.io/badge/entries-271-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-20** · [InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980) (Data & Environments)
+- **2026-12-20** · [Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497) (Methods)
+- **2026-12-20** · [mll-lab-nu/embodied-first-exam-realworld](https://github.com/mll-lab-nu/embodied-first-exam-realworld) (Benchmarks)
 - **2026-12-19** · [RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://github.com/mll-lab-nu/RoboARC) (Benchmarks)
 - **2026-12-18** · [HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/abs/2612.29099) (Force & Physics Grounding)
 - **2026-12-18** · [GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?](https://arxiv.org/abs/2612.28344) (Force & Physics Grounding)
@@ -27,18 +30,15 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-17** · [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114) (Data & Environments)
 - **2026-12-17** · [XR-Harness: Unified Embodiment Primitives for Physical Foundation Models](https://arxiv.org/abs/2612.26417) (Methods)
 - **2026-12-16** · [BART: A Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit) (Methods)
-- **2026-12-16** · [RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](https://arxiv.org/abs/2612.24939) (Methods)
-- **2026-12-16** · [autonomous-ai/physical-ai](https://github.com/autonomous-ai/physical-ai) (Methods)
-- **2026-12-15** · [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (180)
+- [🛠️ Methods](#-methods) (181)
   - [In-Context Manipulation](#in-context-manipulation) (9)
   - [Force & Physics Grounding](#force--physics-grounding) (13)
-- [📏 Benchmarks](#-benchmarks) (42)
-- [🌍 Data & Environments](#-data--environments) (23)
+- [📏 Benchmarks](#-benchmarks) (43)
+- [🌍 Data & Environments](#-data--environments) (24)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (10)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -125,12 +125,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (158)</b></summary>
+<summary><b>General (159)</b></summary>
 
 - **[PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072)**  
   National University of Singapore · *Preprint* · 2026-12-17 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.29072)] [[Code](https://github.com/czg1225/PEAR-Go)] ![GitHub stars](https://img.shields.io/github/stars/czg1225/PEAR-Go?style=social)  
   Post-training method for robot-use agents built on general-purpose reasoning models. It combines Atomic-Task Training, a Thinking Allowance Reward and Action-aware Context Dropping. On LIBERO it cuts training cost by over 80% and inference token cost by 78%, and raises success from 73.4% to 76.5%. On zero-shot RoboLab success rises from 20.4% to 26.8%.
+
+- **[Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497)**  
+  Carnegie Mellon University · *Preprint* · 2026-12-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.29497)]  
+  EdgeRunner is an agentic system where an LLM coding agent uses programmatic exploration to build a graph of candidate sub-MDPs. It then generates RL training environments for unresolved gaps and composes the resulting skills. On two simulated tasks, a tabletop arm and a Unitree G1 humanoid, it matches or beats a human expert. Sim-to-real transfer is shown on a loco-manipulation task.
 
 - **[BART: A Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit)**  
   BerkeleyAutomation · *GitHub* · 2026-12-16 · `💻 code / results`  
@@ -1048,7 +1053,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>42 entries</b></summary>
+<summary><b>43 entries</b></summary>
+
+- **[mll-lab-nu/embodied-first-exam-realworld](https://github.com/mll-lab-nu/embodied-first-exam-realworld)**  
+  mll-lab-nu · *GitHub* · 2026-12-15 · `💻 code / results`  
+  [[Code](https://github.com/mll-lab-nu/embodied-first-exam-realworld)] ![GitHub stars](https://img.shields.io/github/stars/mll-lab-nu/embodied-first-exam-realworld?style=social)  
+  Protocol and SOP-backed tasks for running Embodied First Exam on real robots. Within a time limit, an AI coding agent such as Claude Code or Codex writes its own program and controls the robot through an HTTP API. A lab supplies one robot driver file. The same tasks run in simulation in the Embodied First Exam repo.
 
 - **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)**  
   Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, et al. · *Preprint* · 2026-12-09 · `💻 code / results`  
@@ -1267,7 +1277,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Resources for agentic robots.*
 
 <details>
-<summary><b>23 entries</b></summary>
+<summary><b>24 entries</b></summary>
+
+- **[InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980)**  
+  Yufei Zhu, Runyi Yu, Yinhuai Wang, Xingyu Chen, et al. · *Preprint* · 2026-12-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.29980)]  
+  A simulation harness where a coding agent writes programs over a growing skill library to synthesize humanoid loco-manipulation data. A vision-language critic reviews rollouts and the agent turns critiques into checks. The agent wrote over 60 task programs for G1 and H2 and produced over 70 h of checked G1 data. Hand-object penetration drops from 30-47% to under 1% of frames.
 
 - **[Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114)**  
   Jin Cao, Wenkun He, Shixun Huang, Haonan Ge, et al. · *Preprint* · 2026-12-16 · `📝 preprint`  
