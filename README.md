@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-274-blue)
+![Entries](https://img.shields.io/badge/entries-285-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,27 +18,27 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-22** · [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449) (Methods)
+- **2026-12-22** · [RoboNemesis: Active Testing of Agentic Robotics](https://arxiv.org/abs/2612.35259) (Benchmarks)
+- **2026-12-22** · [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://arxiv.org/abs/2612.35514) (Methods)
+- **2026-12-22** · [Measuring progress in embodied AI for autonomous scientific experimentation](https://arxiv.org/abs/2612.35038) (Benchmarks)
+- **2026-12-22** · [Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment](https://arxiv.org/abs/2612.34431) (Data & Environments)
+- **2026-12-22** · [Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds](https://arxiv.org/abs/2612.33800) (Methods)
+- **2026-12-22** · [HoloAgent-1 Technical Report](https://arxiv.org/abs/2612.35204) (Methods)
+- **2026-12-22** · [LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents](https://arxiv.org/abs/2612.34811) (Methods)
+- **2026-12-22** · [TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement](https://arxiv.org/abs/2612.34417) (Methods)
+- **2026-12-22** · [InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use](https://arxiv.org/abs/2612.32891) (Methods)
+- **2026-12-22** · [CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors](https://arxiv.org/abs/2612.32134) (Data & Environments)
 - **2026-12-21** · [From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2612.31068) (Methods)
-- **2026-12-21** · [AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles](https://arxiv.org/abs/2612.30173) (Methods)
-- **2026-12-21** · [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) (Methods)
-- **2026-12-20** · [InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980) (Data & Environments)
-- **2026-12-20** · [Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497) (Methods)
-- **2026-12-20** · [mll-lab-nu/embodied-first-exam-realworld](https://github.com/mll-lab-nu/embodied-first-exam-realworld) (Benchmarks)
-- **2026-12-19** · [RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://github.com/mll-lab-nu/RoboARC) (Benchmarks)
-- **2026-12-18** · [HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/abs/2612.29099) (Force & Physics Grounding)
-- **2026-12-18** · [GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?](https://arxiv.org/abs/2612.28344) (Force & Physics Grounding)
-- **2026-12-18** · [Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents](https://arxiv.org/abs/2612.27860) (In-Context Manipulation)
-- **2026-12-18** · [PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072) (Methods)
-- **2026-12-17** · [Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](https://arxiv.org/abs/2612.26639) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (184)
+- [🛠️ Methods](#-methods) (191)
   - [In-Context Manipulation](#in-context-manipulation) (9)
   - [Force & Physics Grounding](#force--physics-grounding) (13)
-- [📏 Benchmarks](#-benchmarks) (43)
-- [🌍 Data & Environments](#-data--environments) (24)
+- [📏 Benchmarks](#-benchmarks) (45)
+- [🌍 Data & Environments](#-data--environments) (26)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (10)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -125,7 +125,42 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (162)</b></summary>
+<summary><b>General (169)</b></summary>
+
+- **[DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449)**  
+  Sharpa, Shuai Chen, Yiming Chen, Yiyang Chen, et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.35449)] [[Project](https://dexwla.github.io)]  
+  Two-level architecture: a general VLM for semantic reasoning plus a Dexterous World-Language-Action model for reactive control, linked by an agentic harness with a critic. In a puzzle game with external disturbances it completes 92.1% of puzzles vs 55.6% for a Code as Policy baseline. Real-world platform runs at 25 Hz.
+
+- **[Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://arxiv.org/abs/2612.35514)**  
+  Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu · *Preprint* · 2026-12-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.35514)] [[Project](https://simon-agentic-humanoid.github.io/)]  
+  SIMON uses coding agents to write 50 Hz whole-body motion programs, verify them with a physical tracker, diagnose failures and distill skills without weight updates. It solves 98.4% of 1,856 simulated scenes in one session, vs 76.5% for a learned-walking agent. Reaches 48.3% on 40-task HumanoidDojo.
+
+- **[Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds](https://arxiv.org/abs/2612.33800)**  
+  Xiaowen Qiu, Qinhong Zhou, Diyi Hu, Keyue Jiang, et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.33800)] [[Project](https://umass-embodied-agi.github.io/PRIME/)]  
+  PRIME trains an open-weight 27B VLM with multi-turn RL, using binary success rewards, to write and execute Python for robot control across 512 procedural environments. It reaches 1.8-5.6x the base model's zero-shot success on four held-out benchmarks (56.5% on LIBERO). On a real xArm7 it achieves 92% vs 28% for the base model.
+
+- **[HoloAgent-1 Technical Report](https://arxiv.org/abs/2612.35204)**  
+  Xiaolin Zhou, Tingyang Xiao, Pengna Li, Jialiang Han, et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.35204)]  
+  Robot-Use Agent framework with shared tools and a harness for navigation and manipulation, with multi-robot coordination. On the 2,100-episode RoboDojo benchmark it raises the five-dimension mean success rate from 41.72% to 51.18% over standalone HWM-0. Reaches 93% on R2R-CE Rand100. Real-world laundry workflow with five robots.
+
+- **[LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents](https://arxiv.org/abs/2612.34811)**  
+  Yixiang Zhu, Chenxi Xu, Jiangtao Xu, Yusong Hu, et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.34811)] [[Code](https://github.com/boss-server-ops/LiveRUA)] [[Model](https://huggingface.co/heart666888/LiveRUA-JoyAI-VL-8B-LoRA)] ![GitHub stars](https://img.shields.io/github/stars/boss-server-ops/LiveRUA?style=social)  
+  Asynchronous three-loop framework pairing a frozen planner with a LoRA telemetry monitor and a soft-settle harness, for VLM robot-use agents. On 40 LIBERO-Live tasks it holds 0.0% false-positive rate and reaches 54.2% shift and 55.8% 3D goal-switch success. Real-robot: 100% interrupt success over 90 trials.
+
+- **[TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement](https://arxiv.org/abs/2612.34417)**  
+  Jinfan Liu, Pei Liu, Shikun Huang, Yuru Wang, et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.34417)]  
+  A harness that decomposes tasks into Task, Subtask, Manipulation and Step, and attributes failures to a layer, with search trees reused as experience. On RoboCasa365 with a frozen world action model it reaches 78.7% on the official protocol and 75.6% in unseen kitchens, above the policy alone and other agent harnesses.
+
+- **[InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use](https://arxiv.org/abs/2612.32891)**  
+  Yihan Xia, Lele Geng, Zibin Lin, Deen Ma, et al. · *Preprint* · 2026-12-20 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.32891)]  
+  A runtime that separates working memory from completed-task history and summarizes older records in the background for a robot-use agent. In ten-hour LIBERO sessions both hierarchical configurations solved 56 of the first 80 matched instances vs 49 for flat ones. It used 13.4% fewer logical tokens per success than Flat APEC.
 
 - **[From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2612.31068)**  
   Beihang University; Beijing Institute for General Artificial Intelligence · *Preprint* · 2026-12-18 · `📝 preprint`  
@@ -1068,7 +1103,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>43 entries</b></summary>
+<summary><b>45 entries</b></summary>
+
+- **[RoboNemesis: Active Testing of Agentic Robotics](https://arxiv.org/abs/2612.35259)**  
+  NVIDIA Research · *Preprint* · 2026-12-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.35259)] [[Project](https://research.nvidia.com/labs/agentic-robot-intelligence-lab/projects/robneme/)]  
+  Active testing system where a coding agent inspects a robot program and its rollouts, builds valid failing instances, and an independent solver validates them. In preliminary experiments on LIBERO-Plus and KinDER, it breaks most programs that have 100% success; failures rarely transfer across programs.
+
+- **[Measuring progress in embodied AI for autonomous scientific experimentation](https://arxiv.org/abs/2612.35038)**  
+  Yuming Fu, Yiming Luo, Lirong Zeng, Feifei Chen, et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.35038)] [[Code](https://github.com/CSU-JPG/LabAtlas)] ![GitHub stars](https://img.shields.io/github/stars/CSU-JPG/LabAtlas?style=social)  
+  LabAtlas is a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines with diverse robots. Eight frontier coding agents were evaluated; the leading system completes 57.8% of protocols (26 of 45). 29.6% of trials meeting object-handling and apparatus-control criteria lack a required observation.
 
 - **[mll-lab-nu/embodied-first-exam-realworld](https://github.com/mll-lab-nu/embodied-first-exam-realworld)**  
   mll-lab-nu · *GitHub* · 2026-12-15 · `💻 code / results`  
@@ -1292,7 +1337,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Resources for agentic robots.*
 
 <details>
-<summary><b>24 entries</b></summary>
+<summary><b>26 entries</b></summary>
+
+- **[Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment](https://arxiv.org/abs/2612.34431)**  
+  Yongzheng Lai, Tao Wang, Kaiyuan Liu, Hengyu Zhang, et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.34431)] [[Code](https://github.com/unisis-lab/unisis)] ![GitHub stars](https://img.shields.io/github/stars/unisis-lab/unisis?style=social)  
+  Open-source platform for coding agents and robotics researchers with a shared Python API, a JSON command line and five domain skills. In a Franka reaching test, final end-effector positions differed by at most 0.17 mm across Genesis, MuJoCo and Newton. SolverSteel cut arm tracking RMSE by 24.4% vs SolverXPBD on Newton.
+
+- **[CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors](https://arxiv.org/abs/2612.32134)**  
+  Hyun Bin Kim, Xinying Guo, Zhe Li, Xichen Yuan, et al. · *Preprint* · 2026-12-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.32134)]  
+  An LLM coding agent splits a task into sub-tasks, prompts a human-motion model, searches for contacts, and writes a program on a whole-body tracker; successful episodes become training data. On SIMPLE and LocoManiLab, policies trained on this data match or outperform policies trained on the same number of teleoperated episodes.
 
 - **[InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980)**  
   Yufei Zhu, Runyi Yu, Yinhuai Wang, Xingyu Chen, et al. · *Preprint* · 2026-12-18 · `📝 preprint`  
