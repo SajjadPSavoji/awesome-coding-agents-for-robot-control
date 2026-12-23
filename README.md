@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-285-blue)
+![Entries](https://img.shields.io/badge/entries-291-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,26 +18,26 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-23** · [Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225) (Force & Physics Grounding)
+- **2026-12-23** · [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604) (Benchmarks)
+- **2026-12-23** · [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) (Methods)
+- **2026-12-23** · [TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics](https://arxiv.org/abs/2612.36513) (Methods)
+- **2026-12-23** · [TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation](https://arxiv.org/abs/2612.37035) (In-Context Manipulation)
+- **2026-12-23** · [ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting](https://arxiv.org/abs/2612.36391) (Force & Physics Grounding)
 - **2026-12-22** · [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449) (Methods)
 - **2026-12-22** · [RoboNemesis: Active Testing of Agentic Robotics](https://arxiv.org/abs/2612.35259) (Benchmarks)
 - **2026-12-22** · [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://arxiv.org/abs/2612.35514) (Methods)
 - **2026-12-22** · [Measuring progress in embodied AI for autonomous scientific experimentation](https://arxiv.org/abs/2612.35038) (Benchmarks)
 - **2026-12-22** · [Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment](https://arxiv.org/abs/2612.34431) (Data & Environments)
 - **2026-12-22** · [Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds](https://arxiv.org/abs/2612.33800) (Methods)
-- **2026-12-22** · [HoloAgent-1 Technical Report](https://arxiv.org/abs/2612.35204) (Methods)
-- **2026-12-22** · [LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents](https://arxiv.org/abs/2612.34811) (Methods)
-- **2026-12-22** · [TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement](https://arxiv.org/abs/2612.34417) (Methods)
-- **2026-12-22** · [InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use](https://arxiv.org/abs/2612.32891) (Methods)
-- **2026-12-22** · [CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors](https://arxiv.org/abs/2612.32134) (Data & Environments)
-- **2026-12-21** · [From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2612.31068) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (191)
-  - [In-Context Manipulation](#in-context-manipulation) (9)
-  - [Force & Physics Grounding](#force--physics-grounding) (13)
-- [📏 Benchmarks](#-benchmarks) (45)
+- [🛠️ Methods](#-methods) (196)
+  - [In-Context Manipulation](#in-context-manipulation) (10)
+  - [Force & Physics Grounding](#force--physics-grounding) (15)
+- [📏 Benchmarks](#-benchmarks) (46)
 - [🌍 Data & Environments](#-data--environments) (26)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (10)
 - [Legend](#legend)
@@ -125,7 +125,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (169)</b></summary>
+<summary><b>General (171)</b></summary>
+
+- **[AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328)**  
+  National University of Singapore · *Preprint* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.37328)]  
+  A coding agent builds a library of closed-loop code policies for dexterous grasping through iterative code generation and simulation feedback. Geometry-conditioned policies are reported to generalize zero-shot to unseen hands, arms and mounting configurations, with optional few-shot adaptation. The paper includes a comparison with learning-based methods and real-world experiments.
+
+- **[TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics](https://arxiv.org/abs/2612.36513)**  
+  Zhe Liu, Huanbo Jin, Mingjian Luo, Zhe Wang, et al. · *Preprint* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.36513)] [[Project](https://github.com/hbhuiyou/TempoPlan)]  
+  A high-capability coding agent synthesizes task programs through simulation feedback. The first passing program is frozen, and lower-cost agents execute it on held-out layouts. On 11 tasks across LabUtopia, AutoBio and Pipette, GPT-6-luna (high) and DeepSeek4.1-Flash (high) reach macro-average success of 50.8% and 72.0%.
 
 - **[DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449)**  
   Sharpa, Shuai Chen, Yiming Chen, Yiyang Chen, et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
@@ -977,7 +987,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="in-context-manipulation"></a>
 
 <details>
-<summary><b>In-Context Manipulation (9)</b></summary>
+<summary><b>In-Context Manipulation (10)</b></summary>
+
+- **[TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation](https://arxiv.org/abs/2612.37035)**  
+  Jiawen Wen, Yichi Zhang, Xidong Zhang, Xuewei Huang, et al. · *Preprint* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.37035)] [[Project](https://jeffry-wen.github.io/TouchICL-Project-Page/)]  
+  A training-free framework for VLM robot-use agents that builds contact-aware tactile demonstration context, adapts action granularity, and interrupts on tactile anomalies using a self-evolving skill library. Evaluated on GPT-6 Astra across UniVTAC, OpenViTac, TacMind and real-world tasks, it outperforms tactile in-context learning baselines.
 
 - **[Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents](https://arxiv.org/abs/2612.27860)**  
   The Hong Kong University of Science and Technology · *Preprint* · 2026-12-17 · `📝 preprint`  
@@ -1029,7 +1044,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="force--physics-grounding"></a>
 
 <details>
-<summary><b>Force & Physics Grounding (13)</b></summary>
+<summary><b>Force & Physics Grounding (15)</b></summary>
+
+- **[Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225)**  
+  Korea Institute of Machinery and Materials · *Preprint* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.37225)]  
+  A general-purpose coding agent with shell access, a device description, safety rules and natural-language instructions writes perception, calibration and force-control code for robotic ultrasound. On an upper-abdominal phantom, it met the success criteria in 12 of 15 runs (80%) across three tasks. Approved procedures accumulate in a skill plugin.
+
+- **[ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting](https://arxiv.org/abs/2612.36391)**  
+  Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences · *Preprint* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.36391)]  
+  A VLM steers a fast local controller through versioned, revocable commands while language, vision and force feedback enter the same context. Across 432 paired MuJoCo tasks, full ForceDuplex achieves 90.0% completion versus 38.9% for a half-duplex agent and 49.3% for an admittance baseline. A UR5 hardware trial is included.
 
 - **[HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/abs/2612.29099)**  
   ScalaBot · *Preprint* · 2026-12-17 · `📝 preprint`  
@@ -1103,7 +1128,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>45 entries</b></summary>
+<summary><b>46 entries</b></summary>
+
+- **[Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604)**  
+  Carnegie Mellon University · *Preprint* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.37604)]  
+  BoTBench has 20 humanoid task domains with coupled spatial, geometric and dynamic constraints, non-prehensile manipulation and tool use. Coding agents are evaluated under a fixed budget with varying access to tools, abstractions and simulator source. BoTSys, a ROS2 stack for the Unitree G1, uses real-world feedback for iterative refinement on hardware.
 
 - **[RoboNemesis: Active Testing of Agentic Robotics](https://arxiv.org/abs/2612.35259)**  
   NVIDIA Research · *Preprint* · 2026-12-21 · `📝 preprint`  
