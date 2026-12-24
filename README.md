@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-293-blue)
+![Entries](https://img.shields.io/badge/entries-295-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-24** · [OpenXNav: A Generalist Physical Agent for Any Open-World Navigation](https://arxiv.org/abs/2612.39195) (In-Context Manipulation)
+- **2026-12-24** · [Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](https://arxiv.org/abs/2612.39037) (In-Context Manipulation)
 - **2026-12-23** · [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306) (Methods)
 - **2026-12-23** · [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163) (Data & Environments)
 - **2026-12-23** · [Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225) (Force & Physics Grounding)
@@ -28,14 +30,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-23** · [ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting](https://arxiv.org/abs/2612.36391) (Force & Physics Grounding)
 - **2026-12-22** · [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449) (Methods)
 - **2026-12-22** · [RoboNemesis: Active Testing of Agentic Robotics](https://arxiv.org/abs/2612.35259) (Benchmarks)
-- **2026-12-22** · [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://arxiv.org/abs/2612.35514) (Methods)
-- **2026-12-22** · [Measuring progress in embodied AI for autonomous scientific experimentation](https://arxiv.org/abs/2612.35038) (Benchmarks)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (197)
-  - [In-Context Manipulation](#in-context-manipulation) (10)
+- [🛠️ Methods](#-methods) (199)
+  - [In-Context Manipulation](#in-context-manipulation) (12)
   - [Force & Physics Grounding](#force--physics-grounding) (15)
 - [📏 Benchmarks](#-benchmarks) (46)
 - [🌍 Data & Environments](#-data--environments) (27)
@@ -992,7 +992,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="in-context-manipulation"></a>
 
 <details>
-<summary><b>In-Context Manipulation (10)</b></summary>
+<summary><b>In-Context Manipulation (12)</b></summary>
+
+- **[OpenXNav: A Generalist Physical Agent for Any Open-World Navigation](https://arxiv.org/abs/2612.39195)**  
+  Han Zheng, Zhe Chen, Yijian Li, Guli Zhang, et al. · *Preprint* · 2026-12-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.39195)] [[Project](https://zyt-aim.github.io/OpenXNav)]  
+  A generalist physical agent for open-world navigation. It uses a history of panoramic views and robot poses as context, queries digital maps and guides motion through pixel goals. Across 16 field trials totalling 5.270 km, it completed a 1.723-km indoor-outdoor meal delivery, among other tasks.
+
+- **[Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](https://arxiv.org/abs/2612.39037)**  
+  Jiaji Rao, Shengbang Liu, Yixian Zhang, Xinyu Shi, et al. · *Preprint* · 2026-12-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.39037)]  
+  SKIM scores visual observations, textual plans, action feedback and experience memory to build compact decision states for frozen embodied agents. In simulation it cuts input tokens by 53.0% and latency by 24.4% and raises average success by 8.3 points. Real-world success rises from 58.3% to 71.7%.
 
 - **[TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation](https://arxiv.org/abs/2612.37035)**  
   Jiawen Wen, Yichi Zhang, Xidong Zhang, Xuewei Huang, et al. · *Preprint* · 2026-12-22 · `📝 preprint`  
