@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-291-blue)
+![Entries](https://img.shields.io/badge/entries-293-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-23** · [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306) (Methods)
+- **2026-12-23** · [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163) (Data & Environments)
 - **2026-12-23** · [Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225) (Force & Physics Grounding)
 - **2026-12-23** · [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604) (Benchmarks)
 - **2026-12-23** · [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) (Methods)
@@ -28,17 +30,15 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-22** · [RoboNemesis: Active Testing of Agentic Robotics](https://arxiv.org/abs/2612.35259) (Benchmarks)
 - **2026-12-22** · [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://arxiv.org/abs/2612.35514) (Methods)
 - **2026-12-22** · [Measuring progress in embodied AI for autonomous scientific experimentation](https://arxiv.org/abs/2612.35038) (Benchmarks)
-- **2026-12-22** · [Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment](https://arxiv.org/abs/2612.34431) (Data & Environments)
-- **2026-12-22** · [Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds](https://arxiv.org/abs/2612.33800) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (196)
+- [🛠️ Methods](#-methods) (197)
   - [In-Context Manipulation](#in-context-manipulation) (10)
   - [Force & Physics Grounding](#force--physics-grounding) (15)
 - [📏 Benchmarks](#-benchmarks) (46)
-- [🌍 Data & Environments](#-data--environments) (26)
+- [🌍 Data & Environments](#-data--environments) (27)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (10)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -125,7 +125,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (171)</b></summary>
+<summary><b>General (172)</b></summary>
+
+- **[WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306)**  
+  Guangyang Wu, Zhibin Qin, Wenting Luan, Xiufeng Song, et al. · *Preprint* · 2026-12-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.38306)] [[Project](https://wuro-ai.github.io/WorldRUA/)]  
+  A robot-use agent in which an off-the-shelf language-model agent grows a foveated, persistent world model. It rehearses each program there and runs only certified steps on the robot. It succeeds in 90.6% of RoboTwin 2.0 episodes versus 85.0% for the strongest robot-use agent. On a real dual-arm robot it completes 8 of 12 trials versus 5.
 
 - **[AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328)**  
   National University of Singapore · *Preprint* · 2026-12-22 · `📝 preprint`  
@@ -1367,7 +1372,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Resources for agentic robots.*
 
 <details>
-<summary><b>26 entries</b></summary>
+<summary><b>27 entries</b></summary>
+
+- **[Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163)**  
+  Litchi AI Team · *Preprint* · 2026-12-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.38163)]  
+  An agentic simulator in which coding agents build worlds, add physics, calibrate against measurements and develop policies. It has three environment suites (Litchi-Pangea, Litchi-Agora, Litchi-Forge) on the LitchiCore engine. Over 75 tasks, the share needing a new solver fell from 68% to 24%. Sim-trained policies succeeded in 30/30, 19/20 and 8/10 held-out real-world trials.
 
 - **[Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment](https://arxiv.org/abs/2612.34431)**  
   Yongzheng Lai, Tao Wang, Kaiyuan Liu, Hengyu Zhang, et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
