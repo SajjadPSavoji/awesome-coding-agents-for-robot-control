@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-295-blue)
+![Entries](https://img.shields.io/badge/entries-299-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,10 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-25** · [LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549) (Methods)
+- **2026-12-25** · [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437) (Methods)
+- **2026-12-25** · [STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330) (Methods)
+- **2026-12-25** · [Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://arxiv.org/abs/2612.40783) (Force & Physics Grounding)
 - **2026-12-24** · [OpenXNav: A Generalist Physical Agent for Any Open-World Navigation](https://arxiv.org/abs/2612.39195) (In-Context Manipulation)
 - **2026-12-24** · [Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](https://arxiv.org/abs/2612.39037) (In-Context Manipulation)
 - **2026-12-23** · [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306) (Methods)
@@ -26,17 +30,13 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-23** · [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604) (Benchmarks)
 - **2026-12-23** · [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) (Methods)
 - **2026-12-23** · [TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics](https://arxiv.org/abs/2612.36513) (Methods)
-- **2026-12-23** · [TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation](https://arxiv.org/abs/2612.37035) (In-Context Manipulation)
-- **2026-12-23** · [ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting](https://arxiv.org/abs/2612.36391) (Force & Physics Grounding)
-- **2026-12-22** · [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449) (Methods)
-- **2026-12-22** · [RoboNemesis: Active Testing of Agentic Robotics](https://arxiv.org/abs/2612.35259) (Benchmarks)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (199)
+- [🛠️ Methods](#-methods) (203)
   - [In-Context Manipulation](#in-context-manipulation) (12)
-  - [Force & Physics Grounding](#force--physics-grounding) (15)
+  - [Force & Physics Grounding](#force--physics-grounding) (16)
 - [📏 Benchmarks](#-benchmarks) (46)
 - [🌍 Data & Environments](#-data--environments) (27)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (10)
@@ -125,7 +125,22 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (172)</b></summary>
+<summary><b>General (175)</b></summary>
+
+- **[LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549)**  
+  Dexmate and National University of Singapore · *Preprint* · 2026-12-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.40549)]  
+  A coding agent with fixed weights improves a robot program, its tools and its memory through recursive self-improvement. It tests hypotheses on simulated robots under human supervision. Task: two mobile manipulators dress a seated manikin in a T-shirt. It won Phase 1 of ICRA 2027 PhyRC, with the full 50 points on every hidden layout at 0.39 points per second, against 0.16 for the only other team with full points.
+
+- **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437)**  
+  Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, et al. · *Preprint* · 2026-12-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.41437)] [[Code](https://github.com/RLinf/RLinf/tree/reproduce/rua-r1)] [[Project](https://rua-r1.github.io)] [[Model](https://huggingface.co/RLinf/RUA-R1)]  
+  A generalist robot-use agent trained from Qwen3.8-27B by online RL across 13,890 scenarios, seven simulators and ten embodiments, using RUA-Harness and DAGPO. It reaches 80.0% average success across LIBERO, LIBERO-PRO, RoboLab-120 and RoboTwin 2.0 (+60.1 points over the base model). It transfers zero-shot to four physical robot platforms, matching GPT-6 Astra in paired trials.
+
+- **[STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330)**  
+  Texas A&M University · *Preprint* · 2026-12-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.40330)]  
+  A staged agentic system for motherboard disassembly on a real robot without simulation. GPT-6.2 Astra writes and recursively revises a library of notes and code routines, and code-based skills come from one human demonstration. Start-pose approach succeeds in 100% on the source board and 64.6% on five unseen boards, using 50% fewer tokens per successful task than direct control.
 
 - **[WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306)**  
   Guangyang Wu, Zhibin Qin, Wenting Luan, Xiufeng Song, et al. · *Preprint* · 2026-12-23 · `📝 preprint`  
@@ -1059,7 +1074,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="force--physics-grounding"></a>
 
 <details>
-<summary><b>Force & Physics Grounding (15)</b></summary>
+<summary><b>Force & Physics Grounding (16)</b></summary>
+
+- **[Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://arxiv.org/abs/2612.40783)**  
+  Institute of Trustworthy Embodied AI, Fudan University · *Preprint* · 2026-12-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.40783)]  
+  A co-evolution framework with a text memory for task strategies and validated executable perception tools, linked by a shared Blackboard. Across three real-robot tasks, three co-evolution rounds raise overall success by 40 percentage points and cut amortized tokens per successful trial by 44.3% against a text-memory baseline. Frozen stores raise Qwen3.8 Flash Next success by 60 points on contact-rich insertion.
 
 - **[Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225)**  
   Korea Institute of Machinery and Materials · *Preprint* · 2026-12-22 · `📝 preprint`  
