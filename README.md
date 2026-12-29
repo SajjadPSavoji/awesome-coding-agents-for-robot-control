@@ -144,7 +144,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306)**  
   Guangyang Wu, Zhibin Qin, Wenting Luan, Xiufeng Song, et al. · *Preprint* · 2026-12-23 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.38306)] [[Project](https://wuro-ai.github.io/WorldRUA/)]  
+  [[Paper](https://arxiv.org/abs/2612.38306)] [[Code](https://github.com/WURO-AI/WorldRUA)] [[Project](https://wuro-ai.github.io/WorldRUA/)] ![GitHub stars](https://img.shields.io/github/stars/WURO-AI/WorldRUA?style=social)  
   A robot-use agent in which an off-the-shelf language-model agent grows a foveated, persistent world model. It rehearses each program there and runs only certified steps on the robot. It succeeds in 90.6% of RoboTwin 2.0 episodes versus 85.0% for the strongest robot-use agent. On a real dual-arm robot it completes 8 of 12 trials versus 5.
 
 - **[AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328)**  
@@ -204,7 +204,7 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 - **[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345)**  
   S-Lab, Nanyang Technological University; ACE Robotics · *Preprint* · 2026-12-18 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.31345)] [[Project](https://auro-rua.github.io/)]  
+  [[Paper](https://arxiv.org/abs/2612.31345)] [[Code](https://github.com/ruili3/auro-rua)] [[Project](https://auro-rua.github.io/)] ![GitHub stars](https://img.shields.io/github/stars/ruili3/auro-rua?style=social)  
   Robot-use agent built from a VLM with a complementary toolset harness and reflective fine-tuning (ReF²T), which self-trains on mistake-recovery trajectories. Trained in LIBERO simulation, it reaches 80.9% success on all four LIBERO-PRO suites. It generalizes on ManiSkill3 and to real AgileX Piper setups, and runs 5-50× faster than prior methods.
 
 - **[PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072)**  
