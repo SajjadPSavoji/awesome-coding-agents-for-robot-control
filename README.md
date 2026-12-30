@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-305-blue)
+![Entries](https://img.shields.io/badge/entries-307-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-30** · [Code-Guided Policy Learning](https://arxiv.org/abs/2612.46251) (Methods)
+- **2026-12-30** · [Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement](https://arxiv.org/abs/2612.46234) (Methods)
 - **2026-12-29** · [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377) (Methods)
 - **2026-12-29** · [$η_0$-RL Towards General Embodied Intelligence](https://arxiv.org/abs/2612.45317) (Methods)
 - **2026-12-29** · [ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](https://arxiv.org/abs/2612.45193) (Methods)
@@ -28,13 +30,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-25** · [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437) (Methods)
 - **2026-12-25** · [STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330) (Methods)
 - **2026-12-25** · [Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://arxiv.org/abs/2612.40783) (Force & Physics Grounding)
-- **2026-12-24** · [OpenXNav: A Generalist Physical Agent for Any Open-World Navigation](https://arxiv.org/abs/2612.39195) (In-Context Manipulation)
-- **2026-12-24** · [Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](https://arxiv.org/abs/2612.39037) (In-Context Manipulation)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (207)
+- [🛠️ Methods](#-methods) (209)
   - [In-Context Manipulation](#in-context-manipulation) (12)
   - [Force & Physics Grounding](#force--physics-grounding) (16)
 - [📏 Benchmarks](#-benchmarks) (47)
@@ -125,7 +125,17 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (179)</b></summary>
+<summary><b>General (181)</b></summary>
+
+- **[Code-Guided Policy Learning](https://arxiv.org/abs/2612.46251)**  
+  The University of Hong Kong · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.46251)] [[Project](https://yutong021.github.io/CGPL)]  
+  Coding agents write closed-loop programmatic teachers using privileged simulator states. These teachers supervise RGB policies through on-policy distillation, and agents revise the teacher programs after diagnosing student failures. Reported success is 98.4% on DexJoCo and 94.4% on EmbodiedSWE, with zero-shot sim-to-real transfer on three real manipulation tasks.
+
+- **[Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement](https://arxiv.org/abs/2612.46234)**  
+  Hanjiang Hu, Silong Yong, Cheng Yang, Menglei Chai, et al. · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.46234)] [[Post](https://persimlabs.ai/blog/announcement/#closing-loop)]  
+  LLM coding agents run a loop that alternates safe residual RL in simulation with re-fitting simulator physics to real robot runs. On a bimanual robot with two 20-DoF hands, Turkish March goes from 245 note errors to none. A code-as-policy baseline gets no lower than 38 errors in 22 versions.
 
 - **[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377)**  
   Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, Sijia Liu · *Preprint* · 2026-12-28 · `📝 preprint`  
