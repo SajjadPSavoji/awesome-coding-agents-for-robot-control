@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-299-blue)
+![Entries](https://img.shields.io/badge/entries-305-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,28 +18,28 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-29** · [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377) (Methods)
+- **2026-12-29** · [$η_0$-RL Towards General Embodied Intelligence](https://arxiv.org/abs/2612.45317) (Methods)
+- **2026-12-29** · [ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](https://arxiv.org/abs/2612.45193) (Methods)
+- **2026-12-29** · [MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps](https://arxiv.org/abs/2612.45578) (Benchmarks)
+- **2026-12-29** · [RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves](https://arxiv.org/abs/2612.43061) (Methods)
+- **2026-12-29** · [CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object](https://arxiv.org/abs/2612.42946) (Agents vs Trained Policies)
 - **2026-12-25** · [LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549) (Methods)
 - **2026-12-25** · [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437) (Methods)
 - **2026-12-25** · [STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330) (Methods)
 - **2026-12-25** · [Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://arxiv.org/abs/2612.40783) (Force & Physics Grounding)
 - **2026-12-24** · [OpenXNav: A Generalist Physical Agent for Any Open-World Navigation](https://arxiv.org/abs/2612.39195) (In-Context Manipulation)
 - **2026-12-24** · [Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](https://arxiv.org/abs/2612.39037) (In-Context Manipulation)
-- **2026-12-23** · [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306) (Methods)
-- **2026-12-23** · [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163) (Data & Environments)
-- **2026-12-23** · [Agentic Robotic Ultrasound with an LLM Coding Agent](https://arxiv.org/abs/2612.37225) (Force & Physics Grounding)
-- **2026-12-23** · [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604) (Benchmarks)
-- **2026-12-23** · [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) (Methods)
-- **2026-12-23** · [TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics](https://arxiv.org/abs/2612.36513) (Methods)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (203)
+- [🛠️ Methods](#-methods) (207)
   - [In-Context Manipulation](#in-context-manipulation) (12)
   - [Force & Physics Grounding](#force--physics-grounding) (16)
-- [📏 Benchmarks](#-benchmarks) (46)
+- [📏 Benchmarks](#-benchmarks) (47)
 - [🌍 Data & Environments](#-data--environments) (27)
-- [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (10)
+- [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (11)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -125,7 +125,27 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (175)</b></summary>
+<summary><b>General (179)</b></summary>
+
+- **[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377)**  
+  Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, Sijia Liu · *Preprint* · 2026-12-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.45377)]  
+  A 2B VLM robot-use agent writes a Python cell each turn that predicts 2D positions and 3D offsets as arguments to 9 harness primitives. Training data is generated from simulator rollouts by code engines. Across 82 tasks it reaches 90.2% on LIBERO, 58.7% on LIBERO-PRO and 30.1% on RoboDojo (π0.5: 6.9%). It reaches 84.4% on a real Franka arm.
+
+- **[$η_0$-RL Towards General Embodied Intelligence](https://arxiv.org/abs/2612.45317)**  
+  OpenETA Team · *Preprint* · 2026-12-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.45317)] [[Code](https://github.com/OpenMOSS/OpenETA-RL)] [[Project](https://openmoss.ai/OpenETA-RL/)] ![GitHub stars](https://img.shields.io/github/stars/OpenMOSS/OpenETA-RL?style=social)  
+  A general robot-use agent trained from Qwen3.8-27B purely through simulation reinforcement learning with verifiable rewards, with no human demonstrations. It uses coding harnesses with trajectory and environment auditing. Multi-simulator success rises from 11.2% to 79.3%. It transfers zero-shot to unseen simulators and physical robots, including a dual-arm platform.
+
+- **[ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](https://arxiv.org/abs/2612.45193)**  
+  Yuanbo Yang, Yulun Wu, Shaoxiong Duan, Quanquan Peng, et al. · *Preprint* · 2026-12-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.45193)] [[Code](https://github.com/fast-rua/ORA)] [[Project](https://fastrua.ai/ora)] ![GitHub stars](https://img.shields.io/github/stars/fast-rua/ORA?style=social)  
+  ORA is an open modular robot-use harness for studying what open-weight models need from a harness and at what action abstraction they act. Open models need calibrated 3D measurements and act best through short programs over tools. An open model solves 40% on RoboDojo, 80% on RoboTwin 2.0 and 88% on LIBERO-Pro, and controls a two-arm robot without training.
+
+- **[RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves](https://arxiv.org/abs/2612.43061)**  
+  Yunbei Zhang, Janet Wang, Yue Yang, Peilin Meng, et al. · *Preprint* · 2026-12-26 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.43061)] [[Project](https://RUA-RSI.github.io)]  
+  The agent turns first frames into a physics simulation, rehearses the task there and in perturbed copies, and writes a harness of steps, checks and repairs for the real robot. On 640 held-out LIBERO-based scenes, Claude Opus 5.5 rises from 63.3% (program written once) and 67.8% (live agent) to 79.7%, against 72.7% for a fine-tuned π0.5. On a Franka arm it succeeds in 10 of 10 trials.
 
 - **[LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549)**  
   Dexmate and National University of Singapore · *Preprint* · 2026-12-24 · `📝 preprint`  
@@ -1163,7 +1183,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Evaluating agents on embodied tasks.*
 
 <details>
-<summary><b>46 entries</b></summary>
+<summary><b>47 entries</b></summary>
+
+- **[MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps](https://arxiv.org/abs/2612.45578)**  
+  Muxin Zhou, Lechen Zhang, Dezhen Song · *Preprint* · 2026-12-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.45578)] [[Project](https://muxin-zhou.github.io/MapNavBench)]  
+  A benchmark of 75 ladder maps, 68 worlds and nine robot embodiments for measuring the map-to-world gap in VLM navigation. An agentic harness using the Model Context Protocol gives every model the same atomic tools. Across 1,120 episodes, success falls from 90% on M1 to 52% on M5, and returns to 98% when the model is told its map position.
 
 - **[Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604)**  
   Carnegie Mellon University · *Preprint* · 2026-12-22 · `📝 preprint`  
@@ -1546,7 +1571,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Head-to-head studies.*
 
 <details>
-<summary><b>10 entries</b></summary>
+<summary><b>11 entries</b></summary>
+
+- **[CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object](https://arxiv.org/abs/2612.42946)**  
+  Sunny Raj, Sumit Kumar Jha · *Preprint* · 2026-12-26 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.42946)] [[Code](https://github.com/sunnyraj10411/CRANE)] ![GitHub stars](https://img.shields.io/github/stars/sunnyraj10411/CRANE?style=social)  
+  An off-the-shelf VLM controls an SO-101 arm through an agent harness of high-level functions, using one wrist camera and one demonstration per object. On the ten VLA-REPLICA tasks it succeeds in 120 of 150 trials (0.80), against 0.53 for the best fine-tuned VLA. It transfers to a second arm and a new site without retraining.
 
 - **[Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment](https://arxiv.org/abs/2612.22941)**  
   Manyuan Zhang, Pingrui Zhang, Jinjia Lin, Guanglu Wan, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
