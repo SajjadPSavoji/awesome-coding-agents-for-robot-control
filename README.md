@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-307-blue)
+![Entries](https://img.shields.io/badge/entries-313-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,25 +18,25 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2026-12-31** · [VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731) (Force & Physics Grounding)
+- **2026-12-31** · [Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](https://arxiv.org/abs/2612.48653) (Methods)
+- **2026-12-31** · [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935) (Methods)
+- **2026-12-31** · [PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation](https://arxiv.org/abs/2612.47921) (Methods)
+- **2026-12-31** · [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917) (Methods)
+- **2026-12-31** · [RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations](https://arxiv.org/abs/2612.48582) (In-Context Manipulation)
 - **2026-12-30** · [Code-Guided Policy Learning](https://arxiv.org/abs/2612.46251) (Methods)
 - **2026-12-30** · [Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement](https://arxiv.org/abs/2612.46234) (Methods)
 - **2026-12-29** · [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377) (Methods)
 - **2026-12-29** · [$η_0$-RL Towards General Embodied Intelligence](https://arxiv.org/abs/2612.45317) (Methods)
 - **2026-12-29** · [ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](https://arxiv.org/abs/2612.45193) (Methods)
 - **2026-12-29** · [MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps](https://arxiv.org/abs/2612.45578) (Benchmarks)
-- **2026-12-29** · [RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves](https://arxiv.org/abs/2612.43061) (Methods)
-- **2026-12-29** · [CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object](https://arxiv.org/abs/2612.42946) (Agents vs Trained Policies)
-- **2026-12-25** · [LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549) (Methods)
-- **2026-12-25** · [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437) (Methods)
-- **2026-12-25** · [STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330) (Methods)
-- **2026-12-25** · [Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://arxiv.org/abs/2612.40783) (Force & Physics Grounding)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (209)
-  - [In-Context Manipulation](#in-context-manipulation) (12)
-  - [Force & Physics Grounding](#force--physics-grounding) (16)
+- [🛠️ Methods](#-methods) (215)
+  - [In-Context Manipulation](#in-context-manipulation) (13)
+  - [Force & Physics Grounding](#force--physics-grounding) (17)
 - [📏 Benchmarks](#-benchmarks) (47)
 - [🌍 Data & Environments](#-data--environments) (27)
 - [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (11)
@@ -125,7 +125,27 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (181)</b></summary>
+<summary><b>General (185)</b></summary>
+
+- **[Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](https://arxiv.org/abs/2612.48653)**  
+  Jiachen Zeng, Xiaoxiao Long · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.48653)] [[Code](https://github.com/giogio444/heuristic-learning)] ![GitHub stars](https://img.shields.io/github/stars/giogio444/heuristic-learning?style=social)  
+  A coding agent studies execution traces and encodes feedback in the solver, applied to motion retargeting, robot arm planning, multi-object tracking and camera motion estimation. Adds joint optimization across modules and incremental module replacement, packaged as an agent Skill. A 758-line camera motion solver had 34.25% lower mean absolute trajectory error than WildPose at 6.42 times the speed.
+
+- **[Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935)**  
+  Weifeng Lin, Xuecheng Wu, Ruiqi Yan, Chaojun Ni, et al. · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.47935)]  
+  Hierarchical robot use agent pairing a frontier VLM with a fast world-action policy (ReflexWAM), plus a learnable two-VLM wrapper and offline co-evolution of harness strategies. On RoboDojo, Reflex-RUA-Turbo reaches 80.1% success and 83.5 progress score, cutting API cost by 86.9% over RoboProbe and 31.9% over HexaShell.
+
+- **[PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation](https://arxiv.org/abs/2612.47921)**  
+  Yizhuo Wu, Bingxuan Li, Huan Zhang · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.47921)] [[Project](https://premo-motion.github.io/)]  
+  Decodes arm trajectories from a frozen VLM's hidden states using PreMo-Tok, a prefix-executable B-spline tokenization, with a lightweight policy refining finer levels. On LIBERO, success rises 8.8 percentage points over the text-generating agent on the same VLM and harness, with 54% less time to success. Real robot: 93.3% across four tasks.
+
+- **[RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917)**  
+  Dooyeol Koh, Yeong Sang Park, Jieyeon Woo, Yerin Kim, et al. · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.47917)]  
+  Hierarchical framework where LLMs/VLMs handle recognition, planning and monitoring over a hybrid skill library (conventional robotics plus VLA/IL/RL policies), guarded by an agentic physical harness. In simulated mobile manipulation it outperforms end-to-end visuomotor policies; on a physical mobile bimanual robot it achieves over 90% success on long-horizon tasks.
 
 - **[Code-Guided Policy Learning](https://arxiv.org/abs/2612.46251)**  
   The University of Hong Kong · *Preprint* · 2026-12-29 · `📝 preprint`  
@@ -1037,7 +1057,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="in-context-manipulation"></a>
 
 <details>
-<summary><b>In-Context Manipulation (12)</b></summary>
+<summary><b>In-Context Manipulation (13)</b></summary>
+
+- **[RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations](https://arxiv.org/abs/2612.48582)**  
+  Wenqi Jiang, Qi Wen · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.48582)]  
+  RoboDB cleans and indexes robot episodes from more than 11K Hugging Face datasets. A robot-use agent queries it with the task instruction and a scene photo, selects retrieved episodes from other robots, and reasons about transfer. On real-world SO-101 arm tasks, success rises from 47% to 67% and mean progress from 70 to 84.
 
 - **[OpenXNav: A Generalist Physical Agent for Any Open-World Navigation](https://arxiv.org/abs/2612.39195)**  
   Han Zheng, Zhe Chen, Yijian Li, Guli Zhang, et al. · *Preprint* · 2026-12-23 · `📝 preprint`  
@@ -1104,7 +1129,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="force--physics-grounding"></a>
 
 <details>
-<summary><b>Force & Physics Grounding (16)</b></summary>
+<summary><b>Force & Physics Grounding (17)</b></summary>
+
+- **[VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731)**  
+  Hongcheng Gao, Zelin Zheng, Alex Zhou, Jay Zhu, et al. · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.48731)]  
+  Code as Generator: an MLLM reconstructs an interactive 3D object from video as an executable simulation program checked in a physics engine. Trained from Qwen4-35B-A3B with self-bootstrapped SFT and agentic RL on VisionCoder-Sim (6,311 objects). Improves manipulation on RoboTwin 2.0, RoboDojo and RoboCasa365 by up to 5.2 points.
 
 - **[Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://arxiv.org/abs/2612.40783)**  
   Institute of Trustworthy Embodied AI, Fudan University · *Preprint* · 2026-12-24 · `📝 preprint`  
