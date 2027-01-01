@@ -5,7 +5,7 @@
 **Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-agentic-robotics?color=green)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/commits/main)
-![Entries](https://img.shields.io/badge/entries-313-blue)
+![Entries](https://img.shields.io/badge/entries-318-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-agentic-robotics/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,11 @@ Robot control by frontier coding or agentic models that write code, call percept
 
 ## 🔥 Recently Added
 
+- **2027-01-01** · [Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models](https://arxiv.org/abs/2612.50692) (Agents vs Trained Policies)
+- **2027-01-01** · [TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents](https://arxiv.org/abs/2612.50648) (Methods)
+- **2027-01-01** · [DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation](https://arxiv.org/abs/2612.50100) (In-Context Manipulation)
+- **2027-01-01** · [Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent](https://arxiv.org/abs/2612.49170) (Methods)
+- **2027-01-01** · [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803) (Methods)
 - **2026-12-31** · [VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731) (Force & Physics Grounding)
 - **2026-12-31** · [Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](https://arxiv.org/abs/2612.48653) (Methods)
 - **2026-12-31** · [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935) (Methods)
@@ -25,21 +30,16 @@ Robot control by frontier coding or agentic models that write code, call percept
 - **2026-12-31** · [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917) (Methods)
 - **2026-12-31** · [RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations](https://arxiv.org/abs/2612.48582) (In-Context Manipulation)
 - **2026-12-30** · [Code-Guided Policy Learning](https://arxiv.org/abs/2612.46251) (Methods)
-- **2026-12-30** · [Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement](https://arxiv.org/abs/2612.46234) (Methods)
-- **2026-12-29** · [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377) (Methods)
-- **2026-12-29** · [$η_0$-RL Towards General Embodied Intelligence](https://arxiv.org/abs/2612.45317) (Methods)
-- **2026-12-29** · [ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](https://arxiv.org/abs/2612.45193) (Methods)
-- **2026-12-29** · [MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps](https://arxiv.org/abs/2612.45578) (Benchmarks)
 
 ## Contents
 
 - [🧭 Position & Foundations](#-position--foundations) (13)
-- [🛠️ Methods](#-methods) (215)
-  - [In-Context Manipulation](#in-context-manipulation) (13)
+- [🛠️ Methods](#-methods) (219)
+  - [In-Context Manipulation](#in-context-manipulation) (14)
   - [Force & Physics Grounding](#force--physics-grounding) (17)
 - [📏 Benchmarks](#-benchmarks) (47)
 - [🌍 Data & Environments](#-data--environments) (27)
-- [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (11)
+- [⚖️ Agents vs Trained Policies](#-agents-vs-trained-policies) (12)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -125,7 +125,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Code-as-policy, in-context and harnessed control.*
 
 <details>
-<summary><b>General (185)</b></summary>
+<summary><b>General (188)</b></summary>
+
+- **[TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents](https://arxiv.org/abs/2612.50648)**  
+  The Hong Kong Polytechnic University · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.50648)]  
+  TaskJev is a streaming verifier that scores continued execution, subgoal completion and failure from visual history. It replaces periodic VLM monitoring in a hierarchical robotic agent. It was tested on three simulation benchmarks and reduced VLM calls. On an AgileX Piper arm it gave a 58.3% relative success-rate improvement over periodic VLM monitoring.
 
 - **[Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](https://arxiv.org/abs/2612.48653)**  
   Jiachen Zeng, Xiaoxiao Long · *Preprint* · 2026-12-30 · `📝 preprint`  
@@ -147,6 +152,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   [[Paper](https://arxiv.org/abs/2612.47917)]  
   Hierarchical framework where LLMs/VLMs handle recognition, planning and monitoring over a hybrid skill library (conventional robotics plus VLA/IL/RL policies), guarded by an agentic physical harness. In simulated mobile manipulation it outperforms end-to-end visuomotor policies; on a physical mobile bimanual robot it achieves over 90% success on long-horizon tasks.
 
+- **[Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent](https://arxiv.org/abs/2612.49170)**  
+  MolinX Team · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.49170)]  
+  Neso-Flash is a robot-use agent in which a Thinker agent spawns an Actor subagent for one subtask at a time. It is trained from Neso-27B with hierarchical reinforcement learning. On LIBERO it gives 4.17x higher action throughput than Neso-27B, 79.1% fewer tokens per action and a 2.18x wall-clock speedup on successful episodes.
+
 - **[Code-Guided Policy Learning](https://arxiv.org/abs/2612.46251)**  
   The University of Hong Kong · *Preprint* · 2026-12-29 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.46251)] [[Project](https://yutong021.github.io/CGPL)]  
@@ -156,6 +166,11 @@ Robot control by frontier coding or agentic models that write code, call percept
   Hanjiang Hu, Silong Yong, Cheng Yang, Menglei Chai, et al. · *Preprint* · 2026-12-29 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.46234)] [[Post](https://persimlabs.ai/blog/announcement/#closing-loop)]  
   LLM coding agents run a loop that alternates safe residual RL in simulation with re-fitting simulator physics to real robot runs. On a bimanual robot with two 20-DoF hands, Turkish March goes from 245 note errors to none. A code-as-policy baseline gets no lower than 38 errors in 22 versions.
+
+- **[DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803)**  
+  Yicheng Shi, Zhe Wu, Shiyuan Dong, Jianrong Cai et al. · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.46803)] [[Project](https://wire-byte.github.io/DuoRUA/)]  
+  DuoRUA is a full-duplex robot-use agent that turns a request into a list of steps and announces each step before carrying it out, while listening for interruptions. Tested with simulated people in LIBERO and RoboTwin: announcing the next step raises on-time success from 67.8% to 85.8% when the first choice is wrong. When the person changes the step in progress, it raises success from 37.5% to 86.0%.
 
 - **[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377)**  
   Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, Sijia Liu · *Preprint* · 2026-12-28 · `📝 preprint`  
@@ -1057,7 +1072,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 <a id="in-context-manipulation"></a>
 
 <details>
-<summary><b>In-Context Manipulation (13)</b></summary>
+<summary><b>In-Context Manipulation (14)</b></summary>
+
+- **[DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation](https://arxiv.org/abs/2612.50100)**  
+  Shuaijie Li, Zezhi Liu, Jiaxing Yin, Hanqian Luo et al. · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.50100)]  
+  A framework for visuotactile in-context learning with closed-source multimodal agents. An offline agent turns demonstrations into a task package of instructions, references and tools, and an online agent uses it to interpret live tactile feedback. It reaches 88.5% success on 78 Bench2Dex episodes against 25.6% reported for RoboRSI. On 220 DexJoCo2 episodes it scores 90.5% against 87.3% for visual in-context learning.
 
 - **[RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations](https://arxiv.org/abs/2612.48582)**  
   Wenqi Jiang, Qi Wen · *Preprint* · 2026-12-30 · `📝 preprint`  
@@ -1611,7 +1631,12 @@ Robot control by frontier coding or agentic models that write code, call percept
 *Head-to-head studies.*
 
 <details>
-<summary><b>11 entries</b></summary>
+<summary><b>12 entries</b></summary>
+
+- **[Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models](https://arxiv.org/abs/2612.50692)**  
+  University of Minnesota Twin Cities · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.50692)] [[Project](https://rpm-lab-umn.github.io/graspprog/)]  
+  A coding agent writes GraspProg, a neural-network-free grasp program (about 140 tuned parameters) that fits superquadrics and ranks antipodal grasps. It is compared with the learned GraspGen. On FetchBench clutter fetching it succeeds on 58.0% of tasks against 53.4%. It is level with GraspGen on a real robot (25 placements). The agent-written SuperQProg reaches IoU 0.843 against 0.718 for SuperFlex.
 
 - **[CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object](https://arxiv.org/abs/2612.42946)**  
   Sunny Raj, Sumit Kumar Jha · *Preprint* · 2026-12-26 · `📝 preprint`  
